@@ -1,5 +1,5 @@
 {
- "uretildi": "2026-12-03T07:06:33+00:00",
+ "uretildi": "2026-12-03T07:50:13+00:00",
  "kaynak": "borsapy-tv",
  "saglik": {
   "durum": "OK",
@@ -18,9 +18,9 @@
   "bolunme_duzeltme": []
  },
  "endeks": {
-  "deger": 11107.6,
-  "degisim_yuzde": -0.3,
-  "tarih": "2026-12-02",
+  "deger": 11130.79,
+  "degisim_yuzde": 0.21,
+  "tarih": "2026-12-03",
   "seri": [
    [
     "2025-12-03",
@@ -1021,10 +1021,13 @@
    [
     "2026-12-02",
     11107.6
+   ],
+   [
+    "2026-12-03",
+    11130.79
    ]
   ],
   "seri_son": [
-   14110.1,
    14132.2,
    14172.3,
    14132.1,
@@ -1103,7 +1106,8 @@
    10977.0,
    10944.9,
    11140.6,
-   11107.6
+   11107.6,
+   11130.79
   ]
  },
  "makro": {
@@ -1111,13 +1115,13 @@
    "gram-altin": {
     "ad": "GRAM ALTIN",
     "birim": "TL/gram",
-    "fiyat": 6028.9,
+    "fiyat": 5990.15,
     "capraz": 5996.544,
-    "fark_yuzde": -0.54,
+    "fark_yuzde": 0.11,
     "uyari": false,
     "kaynak": "ons/31,1034768 × USD/TL",
     "ons_kaynak": "spot",
-    "degisim": 0.73
+    "degisim": 0.39
    },
    "USD": {
     "ad": "DOLAR/TL",
@@ -1146,10 +1150,10 @@
    "ons-altin": {
     "ad": "ONS ALTIN",
     "birim": "USD/ons",
-    "fiyat": 3686.98,
-    "degisim": 0.69,
+    "fiyat": 3663.28,
+    "degisim": 0.35,
     "kaynak": "spot",
-    "vadeli_fiyat": 3705.0
+    "vadeli_fiyat": 3692.4
    },
    "^VIX": {
     "ad": "VIX KORKU",
@@ -1161,22 +1165,22 @@
    "NG=F": {
     "ad": "DOĞALGAZ",
     "birim": "USD",
-    "fiyat": 3.5,
-    "degisim": -1.55,
+    "fiyat": 3.49,
+    "degisim": -1.83,
     "ters": false
    },
    "HG=F": {
     "ad": "BAKIR",
     "birim": "USD/lb",
-    "fiyat": 5.7,
-    "degisim": 1.99,
+    "fiyat": 5.69,
+    "degisim": 1.82,
     "ters": false
    },
    "ZW=F": {
     "ad": "BUĞDAY",
     "birim": "USc/buşel",
-    "fiyat": 595.75,
-    "degisim": 5.54,
+    "fiyat": 594.25,
+    "degisim": 5.27,
     "ters": false
    }
   },
@@ -1186,8 +1190,8 @@
    "karar_tarihi": "22.10.2026"
   },
   "tufe": {
-   "tarih": "10-2026",
-   "yillik": 29.77
+   "tarih": "11-2026",
+   "yillik": 30.08
   }
  },
  "reel_bist": {
@@ -2198,6 +2202,10 @@
    [
     "2026-12-02",
     11107.6
+   ],
+   [
+    "2026-12-03",
+    11130.79
    ]
   ],
   "usd": [
@@ -3200,6 +3208,10 @@
    [
     "2026-12-02",
     218.4149
+   ],
+   [
+    "2026-12-03",
+    218.7449
    ]
   ],
   "altin": [
@@ -4202,77 +4214,81 @@
    [
     "2026-12-02",
     1.8463
+   ],
+   [
+    "2026-12-03",
+    1.8426
    ]
   ],
   "bas": "2025-12-03",
-  "son": "2026-12-02",
+  "son": "2026-12-03",
   "hizalama": {
-   "eslesen_gun": 250,
+   "eslesen_gun": 251,
    "yontem": "tarihe göre en yakın önceki gün",
    "tolerans_gun": 7
   },
   "getiriler": {
    "durum": "ok",
-   "son_tarih": "2026-12-02",
+   "son_tarih": "2026-12-03",
    "donemler": {
     "1h": {
      "bar": 5,
-     "hedef_tarih": "2026-11-25",
+     "hedef_tarih": "2026-11-26",
      "not": "1y için 252 bar ≈ takvim yılı",
-     "tl": 4.241,
-     "tl_bas_tarih": "2026-11-25",
-     "usd": 3.854,
-     "usd_bas_tarih": "2026-11-25",
-     "altin": -0.2,
-     "altin_bas_tarih": "2026-11-25",
-     "bas_tarih": "2026-11-25"
+     "tl": 3.609,
+     "tl_bas_tarih": "2026-11-26",
+     "usd": 3.184,
+     "usd_bas_tarih": "2026-11-26",
+     "altin": -1.196,
+     "altin_bas_tarih": "2026-11-26",
+     "bas_tarih": "2026-11-26"
     },
     "1a": {
      "bar": 21,
-     "hedef_tarih": "2026-11-02",
+     "hedef_tarih": "2026-11-03",
      "not": "1y için 252 bar ≈ takvim yılı",
-     "tl": 1.331,
-     "tl_bas_tarih": "2026-11-02",
-     "usd": -0.442,
-     "usd_bas_tarih": "2026-11-02",
-     "altin": 7.405,
-     "altin_bas_tarih": "2026-11-02",
-     "bas_tarih": "2026-11-02"
+     "tl": 0.972,
+     "tl_bas_tarih": "2026-11-03",
+     "usd": -0.809,
+     "usd_bas_tarih": "2026-11-03",
+     "altin": 5.854,
+     "altin_bas_tarih": "2026-11-03",
+     "bas_tarih": "2026-11-03"
     },
     "3a": {
      "bar": 63,
-     "hedef_tarih": "2026-09-04",
+     "hedef_tarih": "2026-09-05",
      "not": "1y için 252 bar ≈ takvim yılı",
-     "tl": -20.73,
+     "tl": -20.565,
      "tl_bas_tarih": "2026-09-04",
-     "usd": -24.511,
+     "usd": -24.397,
      "usd_bas_tarih": "2026-09-04",
-     "altin": -8.158,
+     "altin": -8.342,
      "altin_bas_tarih": "2026-09-04",
      "bas_tarih": "2026-09-04"
     },
     "1y": {
      "bar": 252,
-     "hedef_tarih": "2025-12-14",
+     "hedef_tarih": "2025-12-15",
      "not": "1y için 252 bar ≈ takvim yılı",
-     "tl": -1.801,
-     "tl_bas_tarih": "2025-12-12",
-     "usd": -17.679,
-     "usd_bas_tarih": "2025-12-12",
-     "altin": -3.163,
-     "altin_bas_tarih": "2025-12-12",
-     "bas_tarih": "2025-12-12"
+     "tl": -2.841,
+     "tl_bas_tarih": "2025-12-15",
+     "usd": -18.503,
+     "usd_bas_tarih": "2025-12-15",
+     "altin": -4.315,
+     "altin_bas_tarih": "2025-12-15",
+     "bas_tarih": "2025-12-15"
     },
     "ybb": {
      "bar": null,
      "hedef_tarih": "2026-01-01",
      "yilbasi": true,
      "bas_tarih": "2026-01-02",
-     "tl": -3.399,
+     "tl": -3.197,
      "tl_bas_tarih": "2026-01-02",
-     "usd": -18.332,
+     "usd": -18.208,
      "usd_bas_tarih": "2026-01-02",
-     "altin": -3.904,
+     "altin": -4.096,
      "altin_bas_tarih": "2026-01-02",
      "yilbasi_str": "2026-01-02"
     }
@@ -4280,41 +4296,41 @@
    "tutarlilik": [
     {
      "donem": "1h",
-     "beklenen_usd_pct": 3.854,
-     "usd_pct": 3.854,
-     "fark_pct": 0.0004,
+     "beklenen_usd_pct": 3.184,
+     "usd_pct": 3.184,
+     "fark_pct": 0.0001,
      "esik_pct": 0.1,
      "ok": true
     },
     {
      "donem": "1a",
-     "beklenen_usd_pct": -0.442,
-     "usd_pct": -0.442,
-     "fark_pct": 0.0003,
+     "beklenen_usd_pct": -0.809,
+     "usd_pct": -0.809,
+     "fark_pct": 0.0001,
      "esik_pct": 0.1,
      "ok": true
     },
     {
      "donem": "3a",
-     "beklenen_usd_pct": -24.511,
-     "usd_pct": -24.511,
-     "fark_pct": 0.0002,
-     "esik_pct": 0.1,
-     "ok": true
-    },
-    {
-     "donem": "1y",
-     "beklenen_usd_pct": -17.679,
-     "usd_pct": -17.679,
+     "beklenen_usd_pct": -24.397,
+     "usd_pct": -24.397,
      "fark_pct": -0.0003,
      "esik_pct": 0.1,
      "ok": true
     },
     {
+     "donem": "1y",
+     "beklenen_usd_pct": -18.503,
+     "usd_pct": -18.503,
+     "fark_pct": 0.0,
+     "esik_pct": 0.1,
+     "ok": true
+    },
+    {
      "donem": "ybb",
-     "beklenen_usd_pct": -18.332,
-     "usd_pct": -18.332,
-     "fark_pct": -0.0001,
+     "beklenen_usd_pct": -18.208,
+     "usd_pct": -18.208,
+     "fark_pct": -0.0004,
      "esik_pct": 0.1,
      "ok": true
     }
@@ -4322,7 +4338,7 @@
   }
  },
  "tr_risk": {
-  "uretildi": "2026-12-03T07:01:21+00:00",
+  "uretildi": "2026-12-03T07:47:00+00:00",
   "tahvil": {
    "2Y": 41.69,
    "10Y": 37.72,
@@ -4336,12 +4352,12 @@
    "durum": "ok"
   },
   "tufe": {
-   "yillik": 29.77,
-   "tarih": "10-2026",
+   "yillik": 30.08,
+   "tarih": "11-2026",
    "durum": "ok"
   },
   "reel_faiz": {
-   "deger": 6.23,
+   "deger": 5.92,
    "formul": "politika faizi − yıllık TÜFE",
    "durum": "ok",
    "yorum": "POZİTİF reel faiz → TL mevduat cazip, altın/dövize baskı"
@@ -4571,22 +4587,21 @@
   "al": [
    {
     "sembol": "ALARK",
-    "fiyat": 109.2,
-    "skor": 3,
-    "sinyal": "DİKKAT_AL",
+    "fiyat": 109.0,
+    "skor": 4,
+    "sinyal": "AL",
     "trend": "YUKARI",
-    "rsi": 59.7,
-    "mfi": 53.2,
+    "rsi": 59.3,
+    "mfi": 48.4,
     "para": "NÖTR",
-    "s1": 107.77,
-    "r1": 111.07,
-    "stop": 100.91,
-    "hedef": 121.64,
+    "s1": 108.2,
+    "r1": 109.6,
+    "stop": 101.1,
+    "hedef": 120.85,
     "squeeze": "SQUEEZE",
-    "ay_oncesi": 15.25,
-    "macd_hist": 0.722,
+    "ay_oncesi": 14.8,
+    "macd_hist": 0.814,
     "spark": [
-     104.3,
      102.8,
      101.3,
      98.65,
@@ -4615,117 +4630,47 @@
      105.2,
      102.9,
      109.0,
-     109.2
+     109.2,
+     109.0
     ],
     "nedenler": [
-     "RSI 60 → güçlü ama aşırı değil, sağlıklı bölge",
-     "MACD sinyal çizgisinin üzerinde (hist 0.722) → alım momentumu",
-     "MFI 53 → nötr para akışı",
-     "PİVOT: fiyat pivot (109.63 TL) altında, 1. Destek (S1) 107.77 TL'ye marj var",
-     "ICT: direnç 111.00 TL kırıldı ama kapanış altına döndü (109.20 TL) → yukarı tuzak — satıcı kontrolü ele aldı"
+     "RSI 59 → güçlü ama aşırı değil, sağlıklı bölge",
+     "MACD sinyal çizgisinin üzerinde (hist 0.814) → alım momentumu",
+     "MFI 48 → nötr para akışı",
+     "PİVOT: fiyat pivot (108.80 TL) üzerinde, 1. Direnç (R1) 109.60 TL'ye marj var"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 311639400.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 296273783.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": 12.84,
-    "RS60": 23.15,
-    "HACIM_ORAN": 1.25,
+    "RS20": 9.56,
+    "RS60": 22.14,
+    "HACIM_ORAN": 0.1,
     "VOL20": 2.69,
-    "ZIRVE_UZAK": -6.98,
-    "TREND_ATR": 1.4,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "BRSAN",
-    "fiyat": 670.5,
-    "skor": 3,
-    "sinyal": "DİKKAT_AL",
-    "trend": "YUKARI",
-    "rsi": 54.3,
-    "mfi": 67.2,
-    "para": "GİRİŞ",
-    "s1": 658.17,
-    "r1": 694.67,
-    "stop": 616.69,
-    "hedef": 751.21,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 1.06,
-    "macd_hist": 5.181,
-    "spark": [
-     646.5,
-     636.0,
-     632.0,
-     620.5,
-     618.0,
-     646.0,
-     639.5,
-     663.5,
-     650.0,
-     667.5,
-     649.0,
-     682.0,
-     685.0,
-     655.0,
-     637.5,
-     639.0,
-     637.5,
-     648.0,
-     654.0,
-     641.0,
-     625.5,
-     616.0,
-     642.0,
-     645.0,
-     637.0,
-     641.0,
-     668.5,
-     673.5,
-     695.0,
-     670.5
-    ],
-    "nedenler": [
-     "RSI 54 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 5.181) → alım momentumu",
-     "MFI 67 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (682.33 TL) altında, 1. Destek (S1) 658.17 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 1193863327.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 3.8,
-    "RS60": 19.36,
-    "HACIM_ORAN": 0.86,
-    "VOL20": 2.69,
-    "ZIRVE_UZAK": -12.87,
-    "TREND_ATR": 0.59,
+    "ZIRVE_UZAK": -7.16,
+    "TREND_ATR": 1.42,
     "kilit": null,
     "riskli": null,
     "taban_10g": 0
    },
    {
     "sembol": "ENERY",
-    "fiyat": 14.9,
-    "skor": 3,
-    "sinyal": "DİKKAT_AL",
+    "fiyat": 14.98,
+    "skor": 4,
+    "sinyal": "AL",
     "trend": "YUKARI",
-    "rsi": 61.8,
-    "mfi": 63.0,
+    "rsi": 62.8,
+    "mfi": 60.6,
     "para": "GİRİŞ",
-    "s1": 14.62,
-    "r1": 15.06,
-    "stop": 13.97,
-    "hedef": 16.29,
+    "s1": 14.92,
+    "r1": 15.03,
+    "stop": 14.1,
+    "hedef": 16.3,
     "squeeze": "SQUEEZE",
-    "ay_oncesi": 9.16,
-    "macd_hist": -0.009,
+    "ay_oncesi": 8.95,
+    "macd_hist": 0.01,
     "spark": [
-     12.79,
      12.12,
      12.25,
      12.72,
@@ -4754,47 +4699,117 @@
      14.36,
      14.57,
      14.76,
-     14.9
+     14.9,
+     14.98
     ],
     "nedenler": [
-     "RSI 62 → güçlü ama aşırı değil, sağlıklı bölge",
-     "MACD sinyal çizgisinin altında (hist -0.009) → satış baskısı",
-     "MFI 63 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (14.79 TL) üzerinde, 1. Direnç (R1) 15.06 TL'ye marj var"
+     "RSI 63 → güçlü ama aşırı değil, sağlıklı bölge",
+     "MACD sinyal çizgisinin üzerinde (hist 0.010) → alım momentumu",
+     "MFI 61 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (14.97 TL) üzerinde, 1. Direnç (R1) 15.03 TL'ye marj var",
+     "ICT: fiyat 2 bar önceki yükseğin (14.90 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 376992393.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 353939846.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": 8.51,
-    "RS60": 78.59,
-    "HACIM_ORAN": 1.01,
-    "VOL20": 1.58,
+    "RS20": 10.53,
+    "RS60": 76.03,
+    "HACIM_ORAN": 0.13,
+    "VOL20": 1.41,
     "ZIRVE_UZAK": 0.0,
-    "TREND_ATR": 2.2,
+    "TREND_ATR": 2.42,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "BRSAN",
+    "fiyat": 672.0,
+    "skor": 3,
+    "sinyal": "DİKKAT_AL",
+    "trend": "YUKARI",
+    "rsi": 54.7,
+    "mfi": 70.9,
+    "para": "GİRİŞ",
+    "s1": 668.5,
+    "r1": 676.5,
+    "stop": 620.89,
+    "hedef": 748.66,
+    "squeeze": "KIRILIM_YUKARI",
+    "ay_oncesi": 3.38,
+    "macd_hist": 4.73,
+    "spark": [
+     636.0,
+     632.0,
+     620.5,
+     618.0,
+     646.0,
+     639.5,
+     663.5,
+     650.0,
+     667.5,
+     649.0,
+     682.0,
+     685.0,
+     655.0,
+     637.5,
+     639.0,
+     637.5,
+     648.0,
+     654.0,
+     641.0,
+     625.5,
+     616.0,
+     642.0,
+     645.0,
+     637.0,
+     641.0,
+     668.5,
+     673.5,
+     695.0,
+     670.5,
+     672.0
+    ],
+    "nedenler": [
+     "RSI 55 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 4.730) → alım momentumu",
+     "MFI 71 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (673.00 TL) altında, 1. Destek (S1) 668.50 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 1147198850.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 5.43,
+    "RS60": 22.4,
+    "HACIM_ORAN": 0.13,
+    "VOL20": 2.6,
+    "ZIRVE_UZAK": -12.67,
+    "TREND_ATR": 0.68,
     "kilit": null,
     "riskli": null,
     "taban_10g": 0
    },
    {
     "sembol": "KTLEV",
-    "fiyat": 8.32,
+    "fiyat": 9.04,
     "skor": 3,
     "sinyal": "DİKKAT_AL",
     "trend": "YATAY",
-    "rsi": 53.8,
-    "mfi": 72.4,
+    "rsi": 57.6,
+    "mfi": 71.6,
     "para": "GİRİŞ",
-    "s1": 7.9,
-    "r1": 8.67,
-    "stop": 6.52,
-    "hedef": 11.02,
+    "s1": 8.69,
+    "r1": 9.21,
+    "stop": 7.27,
+    "hedef": 11.7,
     "squeeze": "SQUEEZE",
-    "ay_oncesi": 149.85,
-    "macd_hist": 0.464,
+    "ay_oncesi": 146.99,
+    "macd_hist": 0.488,
     "spark": [
-     4.94,
      4.45,
      4.07,
      4.1,
@@ -4823,672 +4838,48 @@
      8.01,
      7.39,
      8.12,
-     8.32
+     8.32,
+     9.04
     ],
     "nedenler": [
-     "RSI 54 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.464) → alım momentumu",
+     "RSI 58 → güçlü ama aşırı değil, sağlıklı bölge",
+     "MACD sinyal çizgisinin üzerinde (hist 0.488) → alım momentumu",
      "MFI 72 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (8.25 TL) üzerinde, 1. Direnç (R1) 8.67 TL'ye marj var"
+     "PİVOT: fiyat pivot (8.87 TL) üzerinde, 1. Direnç (R1) 9.21 TL'ye marj var",
+     "ICT: fiyat 2 bar önceki yükseğin (8.12 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 3983094824.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 4048252154.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": 113.87,
-    "RS60": -68.8,
-    "HACIM_ORAN": 1.72,
-    "VOL20": 8.2,
-    "ZIRVE_UZAK": -87.94,
-    "TREND_ATR": 1.26,
+    "RS20": 108.25,
+    "RS60": -69.01,
+    "HACIM_ORAN": 0.29,
+    "VOL20": 8.15,
+    "ZIRVE_UZAK": -86.9,
+    "TREND_ATR": 2.26,
     "kilit": null,
     "riskli": null,
     "taban_10g": 2
    },
    {
-    "sembol": "CCOLA",
-    "fiyat": 82.65,
-    "skor": 2,
+    "sembol": "TAVHL",
+    "fiyat": 304.5,
+    "skor": 3,
     "sinyal": "DİKKAT_AL",
     "trend": "YATAY",
-    "rsi": 62.4,
-    "mfi": 64.3,
+    "rsi": 63.3,
+    "mfi": 67.9,
     "para": "GİRİŞ",
-    "s1": 80.93,
-    "r1": 83.53,
-    "stop": 76.86,
-    "hedef": 91.34,
-    "squeeze": "NORMAL",
-    "ay_oncesi": 9.69,
-    "macd_hist": 0.482,
-    "spark": [
-     76.7,
-     74.2,
-     74.75,
-     73.7,
-     74.55,
-     75.65,
-     73.1,
-     75.35,
-     74.0,
-     71.85,
-     70.25,
-     73.25,
-     75.25,
-     74.65,
-     76.2,
-     76.15,
-     80.3,
-     80.05,
-     79.0,
-     79.95,
-     79.2,
-     78.55,
-     78.05,
-     77.3,
-     73.6,
-     75.5,
-     76.6,
-     77.5,
-     80.25,
-     82.65
-    ],
-    "nedenler": [
-     "RSI 62 → güçlü ama aşırı değil, sağlıklı bölge",
-     "MACD sinyal çizgisinin üzerinde (hist 0.482) → alım momentumu",
-     "MFI 64 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (81.82 TL) üzerinde, 1. Direnç (R1) 83.53 TL'ye marj var",
-     "ICT: fiyat 2 bar önceki yükseğin (79.70 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 316784661.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 18.87,
-    "RS60": 31.2,
-    "HACIM_ORAN": 1.13,
-    "VOL20": 2.46,
-    "ZIRVE_UZAK": -10.5,
-    "TREND_ATR": 1.78,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   }
-  ],
-  "tut": [
-   {
-    "sembol": "ALTNY",
-    "fiyat": 10.48,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "ASAĞI",
-    "rsi": 45.3,
-    "mfi": 65.8,
-    "para": "GİRİŞ",
-    "s1": 10.23,
-    "r1": 10.88,
-    "stop": 9.47,
-    "hedef": 11.99,
+    "s1": 301.67,
+    "r1": 307.67,
+    "stop": 284.91,
+    "hedef": 333.89,
     "squeeze": "SQUEEZE",
-    "ay_oncesi": 4.28,
-    "macd_hist": 0.044,
+    "ay_oncesi": 13.94,
+    "macd_hist": 0.602,
     "spark": [
-     11.11,
-     10.97,
-     10.42,
-     10.44,
-     10.13,
-     10.28,
-     10.07,
-     10.05,
-     10.11,
-     10.85,
-     10.7,
-     10.97,
-     10.83,
-     11.09,
-     10.98,
-     11.3,
-     11.45,
-     11.56,
-     11.34,
-     11.0,
-     10.8,
-     10.53,
-     10.25,
-     9.9,
-     9.65,
-     9.97,
-     10.21,
-     9.98,
-     10.24,
-     10.48
-    ],
-    "nedenler": [
-     "RSI 45 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.044) → alım momentumu",
-     "MFI 66 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (10.62 TL) altında, 1. Destek (S1) 10.23 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 103805880.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": -0.19,
-    "RS60": -25.24,
-    "HACIM_ORAN": 3.93,
-    "VOL20": 2.39,
-    "ZIRVE_UZAK": -46.2,
-    "TREND_ATR": -1.86,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "ASELS",
-    "fiyat": 333.75,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "ASAĞI",
-    "rsi": 48.3,
-    "mfi": 55.7,
-    "para": "GİRİŞ",
-    "s1": 330.17,
-    "r1": 340.67,
-    "stop": 306.18,
-    "hedef": 375.11,
-    "squeeze": "NORMAL",
-    "ay_oncesi": -2.48,
-    "macd_hist": 0.8,
-    "spark": [
-     345.75,
-     338.25,
-     338.0,
-     335.0,
-     340.75,
-     358.5,
-     347.0,
-     342.25,
-     342.5,
-     353.75,
-     329.0,
-     331.75,
-     337.75,
-     337.0,
-     343.25,
-     344.75,
-     345.5,
-     353.0,
-     341.5,
-     343.75,
-     337.0,
-     327.0,
-     325.5,
-     322.5,
-     313.75,
-     315.0,
-     332.0,
-     330.5,
-     337.5,
-     333.75
-    ],
-    "nedenler": [
-     "RSI 48 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.800) → alım momentumu",
-     "MFI 56 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (337.08 TL) altında, 1. Destek (S1) 330.17 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 11192338668.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": -2.51,
-    "RS60": 10.98,
-    "HACIM_ORAN": 0.88,
-    "VOL20": 2.59,
-    "ZIRVE_UZAK": -23.1,
-    "TREND_ATR": -0.76,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "DAPGM",
-    "fiyat": 2.47,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "ASAĞI",
-    "rsi": 43.0,
-    "mfi": 59.3,
-    "para": "GİRİŞ",
-    "s1": 2.39,
-    "r1": 2.6,
-    "stop": 2.05,
-    "hedef": 3.11,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 26.67,
-    "macd_hist": 0.03,
-    "spark": [
-     2.45,
-     2.39,
-     2.33,
-     2.36,
-     2.34,
-     2.24,
-     2.06,
-     1.95,
-     1.99,
-     2.14,
-     2.28,
-     2.44,
-     2.44,
-     2.4,
-     2.49,
-     2.73,
-     2.84,
-     3.12,
-     3.09,
-     2.87,
-     2.82,
-     2.69,
-     2.59,
-     2.44,
-     2.35,
-     2.41,
-     2.41,
-     2.33,
-     2.56,
-     2.47
-    ],
-    "nedenler": [
-     "RSI 43 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.030) → alım momentumu",
-     "MFI 59 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (2.51 TL) altında, 1. Destek (S1) 2.39 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 129487683.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 19.27,
-    "RS60": -60.7,
-    "HACIM_ORAN": 0.74,
-    "VOL20": 5.45,
-    "ZIRVE_UZAK": -83.96,
-    "TREND_ATR": -1.41,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "DSTKF",
-    "fiyat": 91.95,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "ASAĞI",
-    "rsi": 27.8,
-    "mfi": 51.8,
-    "para": "NÖTR",
-    "s1": 85.25,
-    "r1": 95.3,
-    "stop": 54.27,
-    "hedef": 148.47,
-    "squeeze": "NORMAL",
-    "ay_oncesi": 8.24,
-    "macd_hist": 28.713,
-    "spark": [
-     177.2,
-     159.5,
-     143.6,
-     129.3,
-     116.4,
-     104.8,
-     94.35,
-     84.95,
-     76.5,
-     68.85,
-     68.0,
-     70.6,
-     72.1,
-     70.2,
-     69.3,
-     76.2,
-     83.8,
-     92.15,
-     101.3,
-     111.4,
-     122.5,
-     134.7,
-     121.3,
-     109.2,
-     98.3,
-     91.1,
-     82.0,
-     76.0,
-     83.6,
-     91.95
-    ],
-    "nedenler": [
-     "RSI 28 → AŞIRI SATIM, dip fırsatı olabilir",
-     "MACD sinyal çizgisinin üzerinde (hist 28.713) → alım momentumu",
-     "MFI 52 → nötr para akışı",
-     "PİVOT: fiyat pivot (88.60 TL) üzerinde, 1. Direnç (R1) 95.30 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 286186795.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 38.01,
-    "RS60": -95.15,
-    "HACIM_ORAN": 1.04,
-    "VOL20": 8.47,
-    "ZIRVE_UZAK": -97.65,
-    "TREND_ATR": -11.81,
-    "kilit": "TAVAN",
-    "riskli": "son 10 günde 4 taban kilidi",
-    "taban_10g": 4
-   },
-   {
-    "sembol": "ENKAI",
-    "fiyat": 81.5,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "YATAY",
-    "rsi": 56.5,
-    "mfi": 40.7,
-    "para": "ÇIKIŞ",
-    "s1": 80.88,
-    "r1": 81.93,
-    "stop": 76.92,
-    "hedef": 88.36,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 1.81,
-    "macd_hist": 0.272,
-    "spark": [
-     75.8,
-     73.5,
-     74.5,
-     75.45,
-     77.05,
-     78.45,
-     76.65,
-     80.05,
-     80.2,
-     81.25,
-     81.1,
-     80.85,
-     80.6,
-     81.0,
-     81.0,
-     82.35,
-     83.4,
-     82.7,
-     81.9,
-     80.0,
-     79.25,
-     77.25,
-     77.7,
-     76.0,
-     75.55,
-     76.55,
-     78.0,
-     78.45,
-     81.65,
-     81.5
-    ],
-    "nedenler": [
-     "RSI 57 → güçlü ama aşırı değil, sağlıklı bölge",
-     "MACD sinyal çizgisinin üzerinde (hist 0.272) → alım momentumu",
-     "MFI 41 → PARA ÇIKIŞI, satış baskısı hakim",
-     "PİVOT: fiyat pivot (81.32 TL) üzerinde, 1. Direnç (R1) 81.93 TL'ye marj var",
-     "ICT: fiyat 2 bar önceki yükseğin (79.05 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 766976668.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 3.65,
-    "RS60": 17.9,
-    "HACIM_ORAN": 0.63,
-    "VOL20": 1.57,
-    "ZIRVE_UZAK": -26.84,
-    "TREND_ATR": 0.55,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "GENIL",
-    "fiyat": 4.26,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "ASAĞI",
-    "rsi": 44.8,
-    "mfi": 56.5,
-    "para": "GİRİŞ",
-    "s1": 4.18,
-    "r1": 4.4,
-    "stop": 3.57,
-    "hedef": 5.3,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 27.93,
-    "macd_hist": 0.044,
-    "spark": [
-     4.17,
-     4.02,
-     4.0,
-     3.95,
-     3.72,
-     3.7,
-     3.49,
-     3.33,
-     3.66,
-     4.02,
-     4.28,
-     4.3,
-     4.47,
-     4.41,
-     4.39,
-     4.61,
-     5.04,
-     4.93,
-     4.71,
-     4.83,
-     4.35,
-     4.25,
-     4.2,
-     4.22,
-     4.54,
-     4.5,
-     4.34,
-     4.05,
-     4.42,
-     4.26
-    ],
-    "nedenler": [
-     "RSI 45 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.044) → alım momentumu",
-     "MFI 57 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (4.32 TL) altında, 1. Destek (S1) 4.18 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 245349914.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 9.5,
-    "RS60": -52.54,
-    "HACIM_ORAN": 0.7,
-    "VOL20": 5.22,
-    "ZIRVE_UZAK": -67.89,
-    "TREND_ATR": -1.23,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 1
-   },
-   {
-    "sembol": "GESAN",
-    "fiyat": 31.68,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "ASAĞI",
-    "rsi": 43.7,
-    "mfi": 67.3,
-    "para": "GİRİŞ",
-    "s1": 31.19,
-    "r1": 32.23,
-    "stop": 27.49,
-    "hedef": 37.97,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 1.6,
-    "macd_hist": 0.315,
-    "spark": [
-     31.4,
-     30.3,
-     30.12,
-     33.12,
-     32.72,
-     32.68,
-     31.12,
-     31.18,
-     32.34,
-     35.56,
-     35.1,
-     36.1,
-     37.92,
-     34.14,
-     31.72,
-     33.74,
-     35.8,
-     34.72,
-     34.3,
-     32.5,
-     32.26,
-     31.04,
-     31.14,
-     30.6,
-     29.72,
-     30.16,
-     31.32,
-     30.4,
-     31.4,
-     31.68
-    ],
-    "nedenler": [
-     "RSI 44 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.315) → alım momentumu",
-     "MFI 67 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (31.75 TL) altında, 1. Destek (S1) 31.19 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 268734345.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": -7.94,
-    "RS60": -33.19,
-    "HACIM_ORAN": 0.61,
-    "VOL20": 4.35,
-    "ZIRVE_UZAK": -66.15,
-    "TREND_ATR": -2.0,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "PATEK",
-    "fiyat": 8.38,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "ASAĞI",
-    "rsi": 41.6,
-    "mfi": 61.6,
-    "para": "GİRİŞ",
-    "s1": 8.09,
-    "r1": 8.72,
-    "stop": 6.86,
-    "hedef": 10.66,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 26.02,
-    "macd_hist": 0.15,
-    "spark": [
-     10.5,
-     10.06,
-     9.61,
-     9.72,
-     9.1,
-     8.19,
-     7.38,
-     6.65,
-     7.1,
-     7.81,
-     8.59,
-     8.79,
-     8.51,
-     8.08,
-     8.12,
-     8.93,
-     9.41,
-     10.21,
-     10.0,
-     9.15,
-     9.18,
-     8.78,
-     8.55,
-     8.2,
-     7.9,
-     8.05,
-     7.96,
-     7.92,
-     8.23,
-     8.38
-    ],
-    "nedenler": [
-     "RSI 42 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.150) → alım momentumu",
-     "MFI 62 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (8.44 TL) altında, 1. Destek (S1) 8.09 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 133925684.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 10.88,
-    "RS60": -49.22,
-    "HACIM_ORAN": 0.99,
-    "VOL20": 5.1,
-    "ZIRVE_UZAK": -71.26,
-    "TREND_ATR": -3.05,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "TAVHL",
-    "fiyat": 303.0,
-    "skor": 1,
-    "sinyal": "TUT",
-    "trend": "YATAY",
-    "rsi": 62.4,
-    "mfi": 62.7,
-    "para": "GİRİŞ",
-    "s1": 296.25,
-    "r1": 307.0,
-    "stop": 282.82,
-    "hedef": 333.26,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 15.65,
-    "macd_hist": -0.018,
-    "spark": [
-     287.0,
      267.0,
      265.0,
      266.5,
@@ -5517,48 +4908,536 @@
      287.75,
      286.5,
      298.25,
-     303.0
+     303.0,
+     304.5
     ],
     "nedenler": [
-     "RSI 62 → güçlü ama aşırı değil, sağlıklı bölge",
-     "MACD sinyal çizgisinin altında (hist -0.018) → satış baskısı",
-     "MFI 63 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (300.25 TL) üzerinde, 1. Direnç (R1) 307.00 TL'ye marj var",
-     "ICT: fiyat 2 bar önceki yükseğin (291.75 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
+     "RSI 63 → güçlü ama aşırı değil, sağlıklı bölge",
+     "MACD sinyal çizgisinin üzerinde (hist 0.602) → alım momentumu",
+     "MFI 68 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (304.83 TL) altında, 1. Destek (S1) 301.67 TL'ye marj var",
+     "ICT: fiyat 2 bar önceki yükseğin (300.25 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 971170142.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 867642052.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": 12.33,
-    "RS60": 42.76,
-    "HACIM_ORAN": 0.94,
-    "VOL20": 2.09,
-    "ZIRVE_UZAK": -17.38,
-    "TREND_ATR": 2.33,
+    "RS20": 6.54,
+    "RS60": 43.78,
+    "HACIM_ORAN": 0.21,
+    "VOL20": 1.87,
+    "ZIRVE_UZAK": -16.97,
+    "TREND_ATR": 2.5,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "CCOLA",
+    "fiyat": 83.45,
+    "skor": 2,
+    "sinyal": "DİKKAT_AL",
+    "trend": "YATAY",
+    "rsi": 63.8,
+    "mfi": 59.1,
+    "para": "GİRİŞ",
+    "s1": 82.28,
+    "r1": 84.18,
+    "stop": 77.8,
+    "hedef": 91.93,
+    "squeeze": "NORMAL",
+    "ay_oncesi": 12.77,
+    "macd_hist": 0.681,
+    "spark": [
+     74.2,
+     74.75,
+     73.7,
+     74.55,
+     75.65,
+     73.1,
+     75.35,
+     74.0,
+     71.85,
+     70.25,
+     73.25,
+     75.25,
+     74.65,
+     76.2,
+     76.15,
+     80.3,
+     80.05,
+     79.0,
+     79.95,
+     79.2,
+     78.55,
+     78.05,
+     77.3,
+     73.6,
+     75.5,
+     76.6,
+     77.5,
+     80.25,
+     82.65,
+     83.45
+    ],
+    "nedenler": [
+     "RSI 64 → güçlü ama aşırı değil, sağlıklı bölge",
+     "MACD sinyal çizgisinin üzerinde (hist 0.681) → alım momentumu",
+     "MFI 59 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (83.02 TL) üzerinde, 1. Direnç (R1) 84.18 TL'ye marj var",
+     "ICT: fiyat 2 bar önceki yükseğin (81.75 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 265258042.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 20.95,
+    "RS60": 35.94,
+    "HACIM_ORAN": 0.13,
+    "VOL20": 2.36,
+    "ZIRVE_UZAK": -9.64,
+    "TREND_ATR": 2.06,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   }
+  ],
+  "tut": [
+   {
+    "sembol": "ALTNY",
+    "fiyat": 10.38,
+    "skor": 1,
+    "sinyal": "TUT",
+    "trend": "ASAĞI",
+    "rsi": 44.0,
+    "mfi": 60.6,
+    "para": "GİRİŞ",
+    "s1": 10.29,
+    "r1": 10.48,
+    "stop": 9.42,
+    "hedef": 11.82,
+    "squeeze": "SQUEEZE",
+    "ay_oncesi": 2.67,
+    "macd_hist": 0.061,
+    "spark": [
+     10.97,
+     10.42,
+     10.44,
+     10.13,
+     10.28,
+     10.07,
+     10.05,
+     10.11,
+     10.85,
+     10.7,
+     10.97,
+     10.83,
+     11.09,
+     10.98,
+     11.3,
+     11.45,
+     11.56,
+     11.34,
+     11.0,
+     10.8,
+     10.53,
+     10.25,
+     9.9,
+     9.65,
+     9.97,
+     10.21,
+     9.98,
+     10.24,
+     10.48,
+     10.38
+    ],
+    "nedenler": [
+     "RSI 44 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 0.061) → alım momentumu",
+     "MFI 61 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (10.40 TL) altında, 1. Destek (S1) 10.29 TL'ye marj var",
+     "ICT: fiyat 2 bar önceki yükseğin (10.26 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 97653401.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": -1.23,
+    "RS60": -25.43,
+    "HACIM_ORAN": 0.26,
+    "VOL20": 2.38,
+    "ZIRVE_UZAK": -46.71,
+    "TREND_ATR": -2.02,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "ASELS",
+    "fiyat": 336.75,
+    "skor": 1,
+    "sinyal": "TUT",
+    "trend": "ASAĞI",
+    "rsi": 50.1,
+    "mfi": 60.4,
+    "para": "GİRİŞ",
+    "s1": 333.92,
+    "r1": 338.17,
+    "stop": 310.54,
+    "hedef": 376.07,
+    "squeeze": "NORMAL",
+    "ay_oncesi": -1.68,
+    "macd_hist": 1.251,
+    "spark": [
+     338.25,
+     338.0,
+     335.0,
+     340.75,
+     358.5,
+     347.0,
+     342.25,
+     342.5,
+     353.75,
+     329.0,
+     331.75,
+     337.75,
+     337.0,
+     343.25,
+     344.75,
+     345.5,
+     353.0,
+     341.5,
+     343.75,
+     337.0,
+     327.0,
+     325.5,
+     322.5,
+     313.75,
+     315.0,
+     332.0,
+     330.5,
+     337.5,
+     333.75,
+     336.75
+    ],
+    "nedenler": [
+     "RSI 50 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 1.251) → alım momentumu",
+     "MFI 60 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (335.33 TL) üzerinde, 1. Direnç (R1) 338.17 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 10421319328.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 4.22,
+    "RS60": 9.1,
+    "HACIM_ORAN": 0.13,
+    "VOL20": 2.05,
+    "ZIRVE_UZAK": -22.41,
+    "TREND_ATR": -0.5,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "ASTOR",
+    "fiyat": 167.1,
+    "skor": 1,
+    "sinyal": "TUT",
+    "trend": "ASAĞI",
+    "rsi": 52.1,
+    "mfi": 58.9,
+    "para": "GİRİŞ",
+    "s1": 163.73,
+    "r1": 169.03,
+    "stop": 143.4,
+    "hedef": 202.64,
+    "squeeze": "SQUEEZE",
+    "ay_oncesi": 7.46,
+    "macd_hist": 3.409,
+    "spark": [
+     150.0,
+     142.6,
+     156.8,
+     172.4,
+     176.5,
+     158.9,
+     153.0,
+     155.5,
+     165.7,
+     149.3,
+     161.5,
+     155.1,
+     157.1,
+     161.1,
+     177.2,
+     163.8,
+     163.2,
+     160.0,
+     152.1,
+     152.9,
+     145.6,
+     145.9,
+     149.7,
+     152.4,
+     146.3,
+     160.9,
+     155.0,
+     162.0,
+     162.5,
+     167.1
+    ],
+    "nedenler": [
+     "RSI 52 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 3.409) → alım momentumu",
+     "MFI 59 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (165.67 TL) üzerinde, 1. Direnç (R1) 169.03 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 6577742884.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 13.96,
+    "RS60": -27.35,
+    "HACIM_ORAN": 0.17,
+    "VOL20": 4.91,
+    "ZIRVE_UZAK": -54.03,
+    "TREND_ATR": -0.61,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "ENKAI",
+    "fiyat": 81.15,
+    "skor": 1,
+    "sinyal": "TUT",
+    "trend": "YATAY",
+    "rsi": 55.2,
+    "mfi": 35.9,
+    "para": "ÇIKIŞ",
+    "s1": 80.77,
+    "r1": 81.67,
+    "stop": 76.77,
+    "hedef": 87.72,
+    "squeeze": "SQUEEZE",
+    "ay_oncesi": 1.18,
+    "macd_hist": 0.356,
+    "spark": [
+     73.5,
+     74.5,
+     75.45,
+     77.05,
+     78.45,
+     76.65,
+     80.05,
+     80.2,
+     81.25,
+     81.1,
+     80.85,
+     80.6,
+     81.0,
+     81.0,
+     82.35,
+     83.4,
+     82.7,
+     81.9,
+     80.0,
+     79.25,
+     77.25,
+     77.7,
+     76.0,
+     75.55,
+     76.55,
+     78.0,
+     78.45,
+     81.65,
+     81.5,
+     81.15
+    ],
+    "nedenler": [
+     "RSI 55 → güçlü ama aşırı değil, sağlıklı bölge",
+     "MACD sinyal çizgisinin üzerinde (hist 0.356) → alım momentumu",
+     "MFI 36 → PARA ÇIKIŞI, satış baskısı hakim",
+     "PİVOT: fiyat pivot (81.28 TL) altında, 1. Destek (S1) 80.77 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 725736206.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 1.88,
+    "RS60": 17.05,
+    "HACIM_ORAN": 0.09,
+    "VOL20": 1.57,
+    "ZIRVE_UZAK": -27.15,
+    "TREND_ATR": 0.48,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "GESAN",
+    "fiyat": 31.8,
+    "skor": 1,
+    "sinyal": "TUT",
+    "trend": "ASAĞI",
+    "rsi": 44.2,
+    "mfi": 58.8,
+    "para": "GİRİŞ",
+    "s1": 31.53,
+    "r1": 32.01,
+    "stop": 27.84,
+    "hedef": 37.74,
+    "squeeze": "SQUEEZE",
+    "ay_oncesi": -1.67,
+    "macd_hist": 0.371,
+    "spark": [
+     30.3,
+     30.12,
+     33.12,
+     32.72,
+     32.68,
+     31.12,
+     31.18,
+     32.34,
+     35.56,
+     35.1,
+     36.1,
+     37.92,
+     34.14,
+     31.72,
+     33.74,
+     35.8,
+     34.72,
+     34.3,
+     32.5,
+     32.26,
+     31.04,
+     31.14,
+     30.6,
+     29.72,
+     30.16,
+     31.32,
+     30.4,
+     31.4,
+     31.68,
+     31.8
+    ],
+    "nedenler": [
+     "RSI 44 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 0.371) → alım momentumu",
+     "MFI 59 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (31.73 TL) üzerinde, 1. Direnç (R1) 32.01 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 251944887.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": -7.75,
+    "RS60": -34.64,
+    "HACIM_ORAN": 0.08,
+    "VOL20": 4.35,
+    "ZIRVE_UZAK": -66.03,
+    "TREND_ATR": -1.89,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "QUAGR",
+    "fiyat": 1.84,
+    "skor": 1,
+    "sinyal": "TUT",
+    "trend": "YATAY",
+    "rsi": 64.6,
+    "mfi": 51.5,
+    "para": "NÖTR",
+    "s1": 1.77,
+    "r1": 1.97,
+    "stop": 1.6,
+    "hedef": 2.19,
+    "squeeze": "KIRILIM_ASAGI",
+    "ay_oncesi": 39.39,
+    "macd_hist": 0.061,
+    "spark": [
+     1.36,
+     1.3,
+     1.36,
+     1.39,
+     1.35,
+     1.27,
+     1.26,
+     1.32,
+     1.41,
+     1.47,
+     1.47,
+     1.5,
+     1.52,
+     1.56,
+     1.61,
+     1.65,
+     1.59,
+     1.58,
+     1.51,
+     1.51,
+     1.47,
+     1.42,
+     1.4,
+     1.33,
+     1.43,
+     1.4,
+     1.54,
+     1.69,
+     1.85,
+     1.84
+    ],
+    "nedenler": [
+     "RSI 65 → güçlü ama aşırı değil, sağlıklı bölge",
+     "MACD sinyal çizgisinin üzerinde (hist 0.061) → alım momentumu",
+     "MFI 52 → nötr para akışı",
+     "PİVOT: fiyat pivot (1.90 TL) altında, 1. Destek (S1) 1.77 TL'ye marj var",
+     "ICT: direnç 1.85 TL kırıldı ama kapanış altına döndü (1.84 TL) → yukarı tuzak — satıcı kontrolü ele aldı"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 68372433.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 27.45,
+    "RS60": -20.34,
+    "HACIM_ORAN": 2.93,
+    "VOL20": 4.72,
+    "ZIRVE_UZAK": -59.11,
+    "TREND_ATR": 1.77,
     "kilit": null,
     "riskli": null,
     "taban_10g": 0
    },
    {
     "sembol": "TKFEN",
-    "fiyat": 190.9,
+    "fiyat": 192.2,
     "skor": 1,
     "sinyal": "TUT",
     "trend": "ASAĞI",
-    "rsi": 47.8,
-    "mfi": 56.5,
+    "rsi": 48.9,
+    "mfi": 64.5,
     "para": "GİRİŞ",
-    "s1": 187.3,
-    "r1": 197.1,
-    "stop": 170.26,
-    "hedef": 221.86,
+    "s1": 191.07,
+    "r1": 193.17,
+    "stop": 172.73,
+    "hedef": 221.4,
     "squeeze": "SQUEEZE",
-    "ay_oncesi": -4.26,
-    "macd_hist": 1.412,
+    "ay_oncesi": 0.68,
+    "macd_hist": 1.571,
     "spark": [
-     175.7,
      170.3,
      174.8,
      178.7,
@@ -5587,25 +5466,233 @@
      189.2,
      187.0,
      191.1,
-     190.9
+     190.9,
+     192.2
     ],
     "nedenler": [
-     "RSI 48 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 1.412) → alım momentumu",
-     "MFI 57 → net PARA GİRİŞİ (kurumsal alım izi)",
-     "PİVOT: fiyat pivot (193.50 TL) altında, 1. Destek (S1) 187.30 TL'ye marj var"
+     "RSI 49 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 1.571) → alım momentumu",
+     "MFI 65 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (192.03 TL) üzerinde, 1. Direnç (R1) 193.17 TL'ye marj var"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 625410626.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 584949692.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": 3.39,
-    "RS60": 14.57,
-    "HACIM_ORAN": 0.78,
-    "VOL20": 2.97,
-    "ZIRVE_UZAK": -31.21,
-    "TREND_ATR": -1.88,
+    "RS20": -0.66,
+    "RS60": 19.27,
+    "HACIM_ORAN": 0.09,
+    "VOL20": 2.88,
+    "ZIRVE_UZAK": -30.74,
+    "TREND_ATR": -1.71,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "TRMET",
+    "fiyat": 107.6,
+    "skor": 1,
+    "sinyal": "TUT",
+    "trend": "ASAĞI",
+    "rsi": 49.1,
+    "mfi": 59.7,
+    "para": "GİRİŞ",
+    "s1": 106.67,
+    "r1": 108.87,
+    "stop": 96.95,
+    "hedef": 123.58,
+    "squeeze": "SQUEEZE",
+    "ay_oncesi": 7.6,
+    "macd_hist": 0.774,
+    "spark": [
+     106.2,
+     103.1,
+     100.5,
+     102.5,
+     104.5,
+     94.05,
+     98.9,
+     100.0,
+     107.3,
+     109.1,
+     111.9,
+     115.9,
+     112.2,
+     112.0,
+     108.3,
+     110.8,
+     115.2,
+     113.5,
+     109.9,
+     110.4,
+     105.3,
+     106.7,
+     102.4,
+     95.3,
+     96.8,
+     101.4,
+     101.4,
+     107.2,
+     107.0,
+     107.6
+    ],
+    "nedenler": [
+     "RSI 49 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 0.774) → alım momentumu",
+     "MFI 60 → net PARA GİRİŞİ (kurumsal alım izi)",
+     "PİVOT: fiyat pivot (107.93 TL) altında, 1. Destek (S1) 106.67 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 541566349.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 0.42,
+    "RS60": -1.25,
+    "HACIM_ORAN": 0.12,
+    "VOL20": 3.4,
+    "ZIRVE_UZAK": -36.26,
+    "TREND_ATR": -1.47,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "GARAN",
+    "fiyat": 142.4,
+    "skor": 1,
+    "sinyal": "TUT",
+    "trend": "YUKARI",
+    "rsi": 52.2,
+    "mfi": 33.4,
+    "para": "ÇIKIŞ",
+    "s1": 140.83,
+    "r1": 143.83,
+    "stop": 133.45,
+    "hedef": 155.82,
+    "squeeze": "NORMAL",
+    "ay_oncesi": 10.56,
+    "macd_hist": -0.977,
+    "spark": [
+     128.5,
+     126.5,
+     128.8,
+     127.3,
+     126.7,
+     125.2,
+     129.3,
+     128.8,
+     137.5,
+     142.0,
+     144.3,
+     153.1,
+     155.4,
+     154.8,
+     152.6,
+     150.3,
+     150.1,
+     148.7,
+     145.7,
+     146.4,
+     144.2,
+     145.7,
+     143.3,
+     137.9,
+     140.1,
+     138.1,
+     140.2,
+     140.8,
+     143.0,
+     142.4
+    ],
+    "nedenler": [
+     "RSI 52 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin altında (hist -0.977) → satış baskısı",
+     "MFI 33 → PARA ÇIKIŞI, satış baskısı hakim",
+     "PİVOT: fiyat pivot (142.27 TL) üzerinde, 1. Direnç (R1) 143.83 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 4142787227.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 2.11,
+    "RS60": 38.18,
+    "HACIM_ORAN": 0.16,
+    "VOL20": 2.07,
+    "ZIRVE_UZAK": -13.7,
+    "TREND_ATR": 1.36,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "BERA",
+    "fiyat": 9.72,
+    "skor": 0,
+    "sinyal": "TUT",
+    "trend": "ASAĞI",
+    "rsi": 45.7,
+    "mfi": 46.3,
+    "para": "NÖTR",
+    "s1": 9.66,
+    "r1": 9.77,
+    "stop": 8.93,
+    "hedef": 10.9,
+    "squeeze": "SQUEEZE",
+    "ay_oncesi": 5.08,
+    "macd_hist": 0.043,
+    "spark": [
+     10.04,
+     9.8,
+     9.85,
+     9.7,
+     9.55,
+     9.17,
+     9.07,
+     9.25,
+     9.79,
+     9.79,
+     9.93,
+     10.06,
+     10.27,
+     10.11,
+     10.27,
+     10.2,
+     10.25,
+     10.46,
+     10.22,
+     10.1,
+     9.81,
+     9.57,
+     9.45,
+     9.21,
+     9.29,
+     9.42,
+     9.38,
+     9.77,
+     9.61,
+     9.72
+    ],
+    "nedenler": [
+     "RSI 46 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 0.043) → alım momentumu",
+     "MFI 46 → nötr para akışı",
+     "PİVOT: fiyat pivot (9.70 TL) üzerinde, 1. Direnç (R1) 9.77 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 47944114.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": 1.09,
+    "RS60": -9.78,
+    "HACIM_ORAN": 0.07,
+    "VOL20": 1.93,
+    "ZIRVE_UZAK": -53.93,
+    "TREND_ATR": -1.78,
     "kilit": null,
     "riskli": null,
     "taban_10g": 0
@@ -5613,162 +5700,91 @@
   ],
   "sat": [
    {
-    "sembol": "BTCIM",
-    "fiyat": 1.6,
+    "sembol": "GUBRF",
+    "fiyat": 285.5,
     "skor": -2,
     "sinyal": "DİKKAT_SAT",
     "trend": "ASAĞI",
-    "rsi": 39.1,
-    "mfi": 44.2,
-    "para": "ÇIKIŞ",
-    "s1": 1.56,
-    "r1": 1.68,
-    "stop": 1.32,
-    "hedef": 2.01,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 10.34,
-    "macd_hist": 0.001,
-    "spark": [
-     1.63,
-     1.6,
-     1.56,
-     1.59,
-     1.54,
-     1.51,
-     1.47,
-     1.45,
-     1.58,
-     1.73,
-     1.89,
-     1.88,
-     1.92,
-     1.9,
-     2.0,
-     1.91,
-     1.86,
-     1.99,
-     1.92,
-     1.85,
-     1.8,
-     1.86,
-     1.71,
-     1.68,
-     1.63,
-     1.66,
-     1.82,
-     1.79,
-     1.7,
-     1.6
-    ],
-    "nedenler": [
-     "RSI 39 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.001) → alım momentumu",
-     "MFI 44 → PARA ÇIKIŞI, satış baskısı hakim",
-     "PİVOT: fiyat pivot (1.64 TL) altında, 1. Destek (S1) 1.56 TL'ye marj var",
-     "ICT: fiyat 2 bar önceki düşüğün (1.79 TL) altında boşluk bıraktı — kurumsal satış izi"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 368991151.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": -4.43,
-    "RS60": -44.22,
-    "HACIM_ORAN": 0.79,
-    "VOL20": 4.99,
-    "ZIRVE_UZAK": -76.91,
-    "TREND_ATR": -1.7,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "FROTO",
-    "fiyat": 68.85,
-    "skor": -2,
-    "sinyal": "DİKKAT_SAT",
-    "trend": "ASAĞI",
-    "rsi": 46.1,
-    "mfi": 48.6,
+    "rsi": 44.9,
+    "mfi": 52.2,
     "para": "NÖTR",
-    "s1": 68.32,
-    "r1": 69.72,
-    "stop": 63.64,
-    "hedef": 76.67,
-    "squeeze": "NORMAL",
-    "ay_oncesi": 3.07,
-    "macd_hist": -0.174,
+    "s1": 283.67,
+    "r1": 288.42,
+    "stop": 258.97,
+    "hedef": 325.29,
+    "squeeze": "SQUEEZE",
+    "ay_oncesi": 4.67,
+    "macd_hist": 5.504,
     "spark": [
-     66.85,
-     66.55,
-     65.05,
-     67.95,
-     69.9,
-     69.2,
-     65.45,
-     66.8,
-     66.1,
-     68.65,
-     67.85,
-     73.15,
-     74.45,
-     75.9,
-     73.35,
-     73.35,
-     73.75,
-     73.0,
-     71.7,
-     72.6,
-     71.7,
-     70.2,
-     71.15,
-     69.9,
-     66.9,
-     65.8,
-     68.25,
-     68.35,
-     70.4,
-     68.85
+     331.5,
+     298.5,
+     274.25,
+     278.75,
+     278.0,
+     250.25,
+     275.25,
+     272.75,
+     283.5,
+     289.75,
+     289.25,
+     307.0,
+     288.0,
+     280.5,
+     280.5,
+     284.5,
+     290.25,
+     282.75,
+     276.25,
+     273.75,
+     268.75,
+     277.0,
+     272.0,
+     267.0,
+     277.0,
+     286.5,
+     283.5,
+     289.5,
+     286.0,
+     285.5
     ],
     "nedenler": [
-     "RSI 46 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin altında (hist -0.174) → satış baskısı",
-     "MFI 49 → nötr para akışı",
-     "PİVOT: fiyat pivot (69.18 TL) altında, 1. Destek (S1) 68.32 TL'ye marj var"
+     "RSI 45 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 5.504) → alım momentumu",
+     "MFI 52 → nötr para akışı",
+     "PİVOT: fiyat pivot (286.58 TL) altında, 1. Destek (S1) 283.67 TL'ye marj var"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 1204891555.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 708143052.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": 3.64,
-    "RS60": 7.84,
-    "HACIM_ORAN": 0.62,
-    "VOL20": 2.78,
-    "ZIRVE_UZAK": -48.73,
-    "TREND_ATR": -0.93,
+    "RS20": 0.33,
+    "RS60": -27.33,
+    "HACIM_ORAN": 0.1,
+    "VOL20": 2.85,
+    "ZIRVE_UZAK": -53.77,
+    "TREND_ATR": -3.46,
     "kilit": null,
     "riskli": null,
     "taban_10g": 0
    },
    {
     "sembol": "HEKTS",
-    "fiyat": 1.47,
+    "fiyat": 1.48,
     "skor": -2,
     "sinyal": "DİKKAT_SAT",
     "trend": "ASAĞI",
-    "rsi": 37.3,
-    "mfi": 50.7,
+    "rsi": 38.2,
+    "mfi": 52.2,
     "para": "NÖTR",
-    "s1": 1.4,
-    "r1": 1.59,
-    "stop": 1.26,
+    "s1": 1.46,
+    "r1": 1.49,
+    "stop": 1.28,
     "hedef": 1.78,
     "squeeze": "NORMAL",
-    "ay_oncesi": -13.53,
+    "ay_oncesi": -12.43,
     "macd_hist": 0.011,
     "spark": [
-     1.89,
      1.83,
      1.75,
      1.7,
@@ -5797,47 +5813,48 @@
      1.56,
      1.49,
      1.58,
-     1.47
+     1.47,
+     1.48
     ],
     "nedenler": [
-     "RSI 37 → nötr, yön belirsiz",
+     "RSI 38 → nötr, yön belirsiz",
      "MACD sinyal çizgisinin üzerinde (hist 0.011) → alım momentumu",
-     "MFI 51 → nötr para akışı",
-     "PİVOT: fiyat pivot (1.53 TL) altında, 1. Destek (S1) 1.40 TL'ye marj var"
+     "MFI 52 → nötr para akışı",
+     "PİVOT: fiyat pivot (1.48 TL) altında, 1. Destek (S1) 1.46 TL'ye marj var",
+     "ICT: fiyat 2 bar önceki düşüğün (1.50 TL) altında boşluk bıraktı — kurumsal satış izi"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 254646042.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 234466212.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": -16.99,
-    "RS60": -36.45,
-    "HACIM_ORAN": 1.76,
-    "VOL20": 3.96,
-    "ZIRVE_UZAK": -69.57,
-    "TREND_ATR": -3.49,
+    "RS20": -17.2,
+    "RS60": -32.56,
+    "HACIM_ORAN": 0.26,
+    "VOL20": 3.98,
+    "ZIRVE_UZAK": -69.36,
+    "TREND_ATR": -3.41,
     "kilit": null,
     "riskli": null,
     "taban_10g": 0
    },
    {
     "sembol": "ISMEN",
-    "fiyat": 25.14,
+    "fiyat": 25.12,
     "skor": -2,
     "sinyal": "DİKKAT_SAT",
     "trend": "ASAĞI",
-    "rsi": 37.1,
-    "mfi": 51.9,
+    "rsi": 37.0,
+    "mfi": 48.6,
     "para": "NÖTR",
-    "s1": 24.93,
-    "r1": 25.43,
-    "stop": 23.43,
-    "hedef": 27.71,
+    "s1": 25.01,
+    "r1": 25.23,
+    "stop": 23.5,
+    "hedef": 27.55,
     "squeeze": "NORMAL",
-    "ay_oncesi": -1.49,
-    "macd_hist": -0.029,
+    "ay_oncesi": -2.33,
+    "macd_hist": -0.009,
     "spark": [
-     27.96,
      27.16,
      26.24,
      25.96,
@@ -5866,24 +5883,25 @@
      25.22,
      24.84,
      25.38,
-     25.14
+     25.14,
+     25.12
     ],
     "nedenler": [
      "RSI 37 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin altında (hist -0.029) → satış baskısı",
-     "MFI 52 → nötr para akışı",
-     "PİVOT: fiyat pivot (25.21 TL) altında, 1. Destek (S1) 24.93 TL'ye marj var"
+     "MACD sinyal çizgisinin altında (hist -0.009) → satış baskısı",
+     "MFI 49 → nötr para akışı",
+     "PİVOT: fiyat pivot (25.11 TL) üzerinde, 1. Direnç (R1) 25.23 TL'ye marj var"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 93259633.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 85043472.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": -5.19,
-    "RS60": -11.16,
-    "HACIM_ORAN": 0.58,
-    "VOL20": 1.73,
-    "ZIRVE_UZAK": -52.57,
+    "RS20": -4.06,
+    "RS60": -12.42,
+    "HACIM_ORAN": 0.07,
+    "VOL20": 1.65,
+    "ZIRVE_UZAK": -52.6,
     "TREND_ATR": -3.14,
     "kilit": null,
     "riskli": null,
@@ -5891,22 +5909,21 @@
    },
    {
     "sembol": "KUYAS",
-    "fiyat": 10.05,
+    "fiyat": 10.25,
     "skor": -2,
     "sinyal": "DİKKAT_SAT",
     "trend": "ASAĞI",
-    "rsi": 35.7,
-    "mfi": 53.3,
+    "rsi": 37.4,
+    "mfi": 48.1,
     "para": "NÖTR",
-    "s1": 9.6,
-    "r1": 10.48,
-    "stop": 7.89,
-    "hedef": 13.29,
+    "s1": 10.08,
+    "r1": 10.33,
+    "stop": 8.21,
+    "hedef": 13.31,
     "squeeze": "SQUEEZE",
-    "ay_oncesi": 9.24,
-    "macd_hist": 0.53,
+    "ay_oncesi": 17.82,
+    "macd_hist": 0.508,
     "spark": [
-     10.08,
      9.08,
      8.83,
      9.37,
@@ -5935,324 +5952,117 @@
      10.13,
      10.18,
      9.98,
-     10.05
+     10.05,
+     10.25
     ],
     "nedenler": [
-     "RSI 36 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.530) → alım momentumu",
-     "MFI 53 → nötr para akışı",
-     "PİVOT: fiyat pivot (10.02 TL) üzerinde, 1. Direnç (R1) 10.48 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 323810946.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 26.03,
-    "RS60": -81.66,
-    "HACIM_ORAN": 0.58,
-    "VOL20": 5.72,
-    "ZIRVE_UZAK": -89.33,
-    "TREND_ATR": -3.77,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "MIATK",
-    "fiyat": 20.92,
-    "skor": -2,
-    "sinyal": "DİKKAT_SAT",
-    "trend": "ASAĞI",
-    "rsi": 34.9,
-    "mfi": 40.7,
-    "para": "ÇIKIŞ",
-    "s1": 20.69,
-    "r1": 21.39,
-    "stop": 18.29,
-    "hedef": 24.87,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": -9.04,
-    "macd_hist": -0.172,
-    "spark": [
-     23.64,
-     26.0,
-     26.9,
-     24.42,
-     23.8,
-     23.72,
-     24.04,
-     23.0,
-     23.0,
-     24.28,
-     24.0,
-     24.16,
-     24.68,
-     24.18,
-     23.68,
-     23.94,
-     23.82,
-     25.12,
-     24.36,
-     23.66,
-     23.46,
-     23.1,
-     22.84,
-     22.96,
-     22.04,
-     21.78,
-     21.54,
-     21.02,
-     21.34,
-     20.92
-    ],
-    "nedenler": [
-     "RSI 35 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin altında (hist -0.172) → satış baskısı",
-     "MFI 41 → PARA ÇIKIŞI, satış baskısı hakim",
-     "PİVOT: fiyat pivot (21.15 TL) altında, 1. Destek (S1) 20.69 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 271972758.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": -10.96,
-    "RS60": -26.91,
-    "HACIM_ORAN": 0.58,
-    "VOL20": 2.16,
-    "ZIRVE_UZAK": -62.84,
-    "TREND_ATR": -2.65,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "ODINE",
-    "fiyat": 66.0,
-    "skor": -2,
-    "sinyal": "DİKKAT_SAT",
-    "trend": "ASAĞI",
-    "rsi": 32.0,
-    "mfi": 48.8,
-    "para": "NÖTR",
-    "s1": 64.47,
-    "r1": 68.87,
-    "stop": 40.89,
-    "hedef": 103.66,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 16.4,
-    "macd_hist": 11.48,
-    "spark": [
-     96.85,
-     106.5,
-     95.85,
-     86.3,
-     77.7,
-     69.95,
-     63.0,
-     56.7,
-     51.7,
-     52.95,
-     58.2,
-     60.1,
-     63.8,
-     61.9,
-     68.05,
-     74.85,
-     82.3,
-     90.5,
-     99.55,
-     89.6,
-     81.5,
-     75.3,
-     72.0,
-     67.5,
-     61.95,
-     68.1,
-     66.65,
-     62.8,
-     68.45,
-     66.0
-    ],
-    "nedenler": [
-     "RSI 32 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 11.480) → alım momentumu",
-     "MFI 49 → nötr para akışı",
-     "PİVOT: fiyat pivot (67.33 TL) altında, 1. Destek (S1) 64.47 TL'ye marj var"
-    ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 614331443.0,
-    "ipo_yeni": false,
-    "tedbir": null,
-    "RS20": 28.8,
-    "RS60": -92.01,
-    "HACIM_ORAN": 0.98,
-    "VOL20": 7.98,
-    "ZIRVE_UZAK": -98.01,
-    "TREND_ATR": -3.17,
-    "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
-   },
-   {
-    "sembol": "OTKAR",
-    "fiyat": 305.25,
-    "skor": -2,
-    "sinyal": "DİKKAT_SAT",
-    "trend": "ASAĞI",
-    "rsi": 46.1,
-    "mfi": 48.3,
-    "para": "NÖTR",
-    "s1": 302.92,
-    "r1": 309.42,
-    "stop": 282.28,
-    "hedef": 339.7,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": 0.41,
-    "macd_hist": -0.907,
-    "spark": [
-     308.0,
-     303.0,
-     304.75,
-     295.25,
-     303.0,
-     307.5,
-     300.0,
-     304.0,
-     301.0,
-     316.0,
-     307.0,
-     306.5,
-     306.25,
-     308.0,
-     317.75,
-     328.0,
-     320.0,
-     332.0,
-     322.5,
-     320.25,
-     324.75,
-     317.0,
-     310.25,
-     297.5,
-     302.0,
-     301.5,
-     304.0,
-     309.0,
-     310.0,
-     305.25
-    ],
-    "nedenler": [
-     "RSI 46 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin altında (hist -0.907) → satış baskısı",
+     "RSI 37 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 0.508) → alım momentumu",
      "MFI 48 → nötr para akışı",
-     "PİVOT: fiyat pivot (307.08 TL) altında, 1. Destek (S1) 302.92 TL'ye marj var"
+     "PİVOT: fiyat pivot (10.17 TL) üzerinde, 1. Direnç (R1) 10.33 TL'ye marj var"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 107282840.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 311035897.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": -0.18,
-    "RS60": 19.96,
-    "HACIM_ORAN": 0.45,
-    "VOL20": 2.23,
-    "ZIRVE_UZAK": -42.41,
-    "TREND_ATR": -0.74,
+    "RS20": 17.53,
+    "RS60": -81.6,
+    "HACIM_ORAN": 0.03,
+    "VOL20": 5.52,
+    "ZIRVE_UZAK": -89.12,
+    "TREND_ATR": -3.27,
     "kilit": null,
     "riskli": null,
     "taban_10g": 0
    },
    {
-    "sembol": "SASA",
-    "fiyat": 1.38,
+    "sembol": "MAGEN",
+    "fiyat": 2.82,
     "skor": -2,
     "sinyal": "DİKKAT_SAT",
     "trend": "ASAĞI",
-    "rsi": 32.9,
-    "mfi": 39.5,
+    "rsi": 23.7,
+    "mfi": 26.6,
     "para": "ÇIKIŞ",
-    "s1": 1.33,
-    "r1": 1.46,
-    "stop": 1.23,
-    "hedef": 1.61,
-    "squeeze": "SQUEEZE",
-    "ay_oncesi": -6.76,
-    "macd_hist": 0.006,
+    "s1": 2.73,
+    "r1": 2.9,
+    "stop": 1.63,
+    "hedef": 4.6,
+    "squeeze": "NORMAL",
+    "ay_oncesi": -35.76,
+    "macd_hist": 0.05,
     "spark": [
-     1.66,
-     1.64,
-     1.6,
-     1.56,
-     1.52,
-     1.49,
-     1.45,
-     1.48,
-     1.5,
-     1.65,
-     1.63,
-     1.58,
-     1.63,
-     1.59,
-     1.56,
-     1.6,
-     1.59,
-     1.59,
-     1.56,
-     1.5,
-     1.5,
-     1.44,
-     1.45,
-     1.43,
-     1.39,
-     1.44,
-     1.45,
-     1.45,
-     1.47,
-     1.38
+     5.54,
+     5.17,
+     5.3,
+     4.77,
+     4.49,
+     4.25,
+     4.15,
+     4.39,
+     4.82,
+     5.2,
+     5.36,
+     5.53,
+     5.63,
+     5.78,
+     6.35,
+     6.98,
+     6.77,
+     6.31,
+     5.69,
+     5.13,
+     4.62,
+     5.08,
+     4.58,
+     4.13,
+     3.72,
+     3.35,
+     3.11,
+     3.05,
+     2.87,
+     2.82
     ],
     "nedenler": [
-     "RSI 33 → nötr, yön belirsiz",
-     "MACD sinyal çizgisinin üzerinde (hist 0.006) → alım momentumu",
-     "MFI 40 → PARA ÇIKIŞI, satış baskısı hakim",
-     "PİVOT: fiyat pivot (1.41 TL) altında, 1. Destek (S1) 1.33 TL'ye marj var",
-     "ICT: kapanış son 20 barın dibini (1.39 TL) kırdı"
+     "RSI 24 → AŞIRI SATIM, dip fırsatı olabilir",
+     "MACD sinyal çizgisinin üzerinde (hist 0.050) → alım momentumu",
+     "MFI 27 → PARA ÇIKIŞI, satış baskısı hakim",
+     "PİVOT: fiyat pivot (2.82 TL) altında, 1. Destek (S1) 2.73 TL'ye marj var",
+     "ICT: destek 2.80 TL kırıldı ama kapanış üstüne geldi (2.82 TL) → stoplar süpürüldü, aşağı tuzak — alıcı kontrolü ele aldı"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 2274206697.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 203120836.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": -13.57,
-    "RS60": -35.16,
-    "HACIM_ORAN": 1.99,
-    "VOL20": 2.51,
-    "ZIRVE_UZAK": -61.02,
-    "TREND_ATR": -3.85,
+    "RS20": -44.78,
+    "RS60": -90.12,
+    "HACIM_ORAN": 0.26,
+    "VOL20": 7.27,
+    "ZIRVE_UZAK": -95.87,
+    "TREND_ATR": -6.62,
     "kilit": null,
-    "riskli": null,
-    "taban_10g": 0
+    "riskli": "son 10 günde 5 taban kilidi",
+    "taban_10g": 5
    },
    {
     "sembol": "SOKM",
-    "fiyat": 36.66,
+    "fiyat": 36.96,
     "skor": -2,
     "sinyal": "DİKKAT_SAT",
     "trend": "ASAĞI",
-    "rsi": 18.7,
+    "rsi": 20.6,
     "mfi": 0.0,
     "para": "ÇIKIŞ",
-    "s1": 36.33,
-    "r1": 37.31,
-    "stop": 33.13,
-    "hedef": 41.95,
+    "s1": 36.77,
+    "r1": 37.11,
+    "stop": 33.63,
+    "hedef": 41.96,
     "squeeze": "NORMAL",
-    "ay_oncesi": -30.7,
-    "macd_hist": -0.267,
+    "ay_oncesi": -29.53,
+    "macd_hist": -0.162,
     "spark": [
-     57.65,
      57.4,
      57.4,
      57.6,
@@ -6281,25 +6091,304 @@
      39.24,
      36.5,
      37.28,
-     36.66
+     36.66,
+     36.96
     ],
     "nedenler": [
-     "RSI 19 → AŞIRI SATIM, dip fırsatı olabilir",
-     "MACD sinyal çizgisinin altında (hist -0.267) → satış baskısı",
+     "RSI 21 → AŞIRI SATIM, dip fırsatı olabilir",
+     "MACD sinyal çizgisinin altında (hist -0.162) → satış baskısı",
      "MFI 0 → PARA ÇIKIŞI, satış baskısı hakim",
-     "PİVOT: fiyat pivot (36.97 TL) altında, 1. Destek (S1) 36.33 TL'ye marj var"
+     "PİVOT: fiyat pivot (36.91 TL) üzerinde, 1. Direnç (R1) 37.11 TL'ye marj var"
     ],
-    "tarih": "2026-12-02",
-    "durum": "kesin",
-    "likidite_tl": 399420966.0,
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 390238951.0,
     "ipo_yeni": false,
     "tedbir": null,
-    "RS20": -30.23,
-    "RS60": -19.42,
-    "HACIM_ORAN": 0.61,
-    "VOL20": 2.76,
-    "ZIRVE_UZAK": -47.63,
+    "RS20": -29.99,
+    "RS60": -20.26,
+    "HACIM_ORAN": 0.12,
+    "VOL20": 2.82,
+    "ZIRVE_UZAK": -47.2,
+    "TREND_ATR": -8.17,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "TURSG",
+    "fiyat": 2.76,
+    "skor": -2,
+    "sinyal": "DİKKAT_SAT",
+    "trend": "ASAĞI",
+    "rsi": 26.2,
+    "mfi": 34.8,
+    "para": "ÇIKIŞ",
+    "s1": 2.75,
+    "r1": 2.77,
+    "stop": 2.44,
+    "hedef": 3.25,
+    "squeeze": "NORMAL",
+    "ay_oncesi": -20.0,
+    "macd_hist": 0.048,
+    "spark": [
+     4.09,
+     4.17,
+     3.78,
+     3.41,
+     3.07,
+     3.29,
+     3.31,
+     3.45,
+     3.55,
+     3.53,
+     3.35,
+     3.46,
+     3.37,
+     3.23,
+     3.26,
+     3.29,
+     3.33,
+     3.25,
+     3.1,
+     3.09,
+     2.93,
+     2.84,
+     2.89,
+     2.79,
+     2.74,
+     2.81,
+     2.81,
+     2.82,
+     2.75,
+     2.76
+    ],
+    "nedenler": [
+     "RSI 26 → AŞIRI SATIM, dip fırsatı olabilir",
+     "MACD sinyal çizgisinin üzerinde (hist 0.048) → alım momentumu",
+     "MFI 35 → PARA ÇIKIŞI, satış baskısı hakim",
+     "PİVOT: fiyat pivot (2.76 TL) altında, 1. Destek (S1) 2.75 TL'ye marj var",
+     "ICT: fiyat 2 bar önceki düşüğün (2.79 TL) altında boşluk bıraktı — kurumsal satış izi"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 587610261.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": -20.39,
+    "RS60": -42.63,
+    "HACIM_ORAN": 0.03,
+    "VOL20": 2.62,
+    "ZIRVE_UZAK": -62.9,
     "TREND_ATR": -8.13,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "ZOREN",
+    "fiyat": 1.27,
+    "skor": -2,
+    "sinyal": "DİKKAT_SAT",
+    "trend": "ASAĞI",
+    "rsi": 37.9,
+    "mfi": 46.6,
+    "para": "NÖTR",
+    "s1": 1.26,
+    "r1": 1.27,
+    "stop": 1.11,
+    "hedef": 1.51,
+    "squeeze": "NORMAL",
+    "ay_oncesi": 4.1,
+    "macd_hist": 0.003,
+    "spark": [
+     1.49,
+     1.36,
+     1.27,
+     1.23,
+     1.2,
+     1.13,
+     1.11,
+     1.22,
+     1.34,
+     1.42,
+     1.33,
+     1.36,
+     1.34,
+     1.34,
+     1.47,
+     1.49,
+     1.58,
+     1.59,
+     1.44,
+     1.42,
+     1.38,
+     1.34,
+     1.32,
+     1.29,
+     1.29,
+     1.32,
+     1.27,
+     1.29,
+     1.27,
+     1.27
+    ],
+    "nedenler": [
+     "RSI 38 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin üzerinde (hist 0.003) → alım momentumu",
+     "MFI 47 → nötr para akışı",
+     "PİVOT: fiyat pivot (1.27 TL) altında, 1. Destek (S1) 1.26 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 61613504.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": -8.94,
+    "RS60": -33.26,
+    "HACIM_ORAN": 0.04,
+    "VOL20": 4.07,
+    "ZIRVE_UZAK": -65.58,
+    "TREND_ATR": -3.23,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "AKBNK",
+    "fiyat": 60.45,
+    "skor": -3,
+    "sinyal": "DİKKAT_SAT",
+    "trend": "ASAĞI",
+    "rsi": 34.2,
+    "mfi": 18.7,
+    "para": "ÇIKIŞ",
+    "s1": 59.77,
+    "r1": 61.12,
+    "stop": 56.33,
+    "hedef": 66.63,
+    "squeeze": "NORMAL",
+    "ay_oncesi": -2.89,
+    "macd_hist": -0.616,
+    "spark": [
+     64.6,
+     63.35,
+     65.0,
+     64.3,
+     63.0,
+     60.9,
+     63.3,
+     62.25,
+     66.2,
+     67.2,
+     68.65,
+     70.95,
+     70.7,
+     70.8,
+     70.1,
+     69.95,
+     69.9,
+     69.05,
+     67.1,
+     66.85,
+     65.15,
+     65.2,
+     63.95,
+     60.65,
+     60.65,
+     59.95,
+     59.45,
+     59.6,
+     60.7,
+     60.45
+    ],
+    "nedenler": [
+     "RSI 34 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin altında (hist -0.616) → satış baskısı",
+     "MFI 19 → PARA ÇIKIŞI, satış baskısı hakim",
+     "PİVOT: fiyat pivot (60.43 TL) üzerinde, 1. Direnç (R1) 61.12 TL'ye marj var"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 6924872836.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": -8.41,
+    "RS60": 7.99,
+    "HACIM_ORAN": 0.19,
+    "VOL20": 1.83,
+    "ZIRVE_UZAK": -34.97,
+    "TREND_ATR": -2.87,
+    "kilit": null,
+    "riskli": null,
+    "taban_10g": 0
+   },
+   {
+    "sembol": "ANSGR",
+    "fiyat": 20.98,
+    "skor": -3,
+    "sinyal": "DİKKAT_SAT",
+    "trend": "ASAĞI",
+    "rsi": 43.2,
+    "mfi": 30.6,
+    "para": "ÇIKIŞ",
+    "s1": 20.79,
+    "r1": 21.23,
+    "stop": 19.47,
+    "hedef": 23.24,
+    "squeeze": "NORMAL",
+    "ay_oncesi": -4.2,
+    "macd_hist": -0.005,
+    "spark": [
+     20.72,
+     20.82,
+     20.1,
+     20.38,
+     22.0,
+     22.18,
+     22.22,
+     21.9,
+     22.7,
+     23.02,
+     22.88,
+     22.9,
+     22.02,
+     21.58,
+     22.46,
+     22.58,
+     22.52,
+     21.82,
+     21.5,
+     21.8,
+     22.04,
+     21.48,
+     20.62,
+     21.06,
+     20.72,
+     20.74,
+     20.14,
+     20.82,
+     20.9,
+     20.98
+    ],
+    "nedenler": [
+     "RSI 43 → nötr, yön belirsiz",
+     "MACD sinyal çizgisinin altında (hist -0.005) → satış baskısı",
+     "MFI 31 → PARA ÇIKIŞI, satış baskısı hakim",
+     "PİVOT: fiyat pivot (21.05 TL) altında, 1. Destek (S1) 20.79 TL'ye marj var",
+     "ICT: fiyat 2 bar önceki yükseğin (20.82 TL) üzerinde boşluk bıraktı — kurumsal alım izi"
+    ],
+    "tarih": "2026-12-03",
+    "durum": "gecici",
+    "likidite_tl": 55202917.0,
+    "ipo_yeni": false,
+    "tedbir": null,
+    "RS20": -7.2,
+    "RS60": 3.25,
+    "HACIM_ORAN": 0.08,
+    "VOL20": 2.26,
+    "ZIRVE_UZAK": -32.32,
+    "TREND_ATR": -1.96,
     "kilit": null,
     "riskli": null,
     "taban_10g": 0
@@ -6310,20 +6399,6 @@
   "tarama": {
    "asiri_satim": [
     {
-     "sembol": "DSTKF",
-     "fiyat": 91.95,
-     "rsi": 27.8,
-     "sinyal": "TUT",
-     "skor": 1
-    },
-    {
-     "sembol": "IEYHO",
-     "fiyat": 9.98,
-     "rsi": 29.1,
-     "sinyal": "TUT",
-     "skor": 0
-    },
-    {
      "sembol": "RALYH",
      "fiyat": 4.26,
      "rsi": 13.1,
@@ -6331,23 +6406,23 @@
      "skor": 0
     },
     {
-     "sembol": "TURSG",
-     "fiyat": 2.75,
-     "rsi": 25.6,
-     "sinyal": "TUT",
-     "skor": 0
-    },
-    {
      "sembol": "MAGEN",
-     "fiyat": 2.87,
-     "rsi": 23.9,
-     "sinyal": "TUT",
-     "skor": -1
+     "fiyat": 2.82,
+     "rsi": 23.7,
+     "sinyal": "DİKKAT_SAT",
+     "skor": -2
     },
     {
      "sembol": "SOKM",
-     "fiyat": 36.66,
-     "rsi": 18.7,
+     "fiyat": 36.96,
+     "rsi": 20.6,
+     "sinyal": "DİKKAT_SAT",
+     "skor": -2
+    },
+    {
+     "sembol": "TURSG",
+     "fiyat": 2.76,
+     "rsi": 26.2,
      "sinyal": "DİKKAT_SAT",
      "skor": -2
     }
@@ -6356,37 +6431,51 @@
    "macd_guclu": [
     {
      "sembol": "ALARK",
-     "fiyat": 109.2,
-     "rsi": 59.7,
-     "sinyal": "DİKKAT_AL",
-     "skor": 3
+     "fiyat": 109.0,
+     "rsi": 59.3,
+     "sinyal": "AL",
+     "skor": 4
+    },
+    {
+     "sembol": "ENERY",
+     "fiyat": 14.98,
+     "rsi": 62.8,
+     "sinyal": "AL",
+     "skor": 4
     },
     {
      "sembol": "BRSAN",
-     "fiyat": 670.5,
-     "rsi": 54.3,
+     "fiyat": 672.0,
+     "rsi": 54.7,
      "sinyal": "DİKKAT_AL",
      "skor": 3
     },
     {
      "sembol": "KTLEV",
-     "fiyat": 8.32,
-     "rsi": 53.8,
+     "fiyat": 9.04,
+     "rsi": 57.6,
+     "sinyal": "DİKKAT_AL",
+     "skor": 3
+    },
+    {
+     "sembol": "TAVHL",
+     "fiyat": 304.5,
+     "rsi": 63.3,
      "sinyal": "DİKKAT_AL",
      "skor": 3
     },
     {
      "sembol": "CCOLA",
-     "fiyat": 82.65,
-     "rsi": 62.4,
+     "fiyat": 83.45,
+     "rsi": 63.8,
      "sinyal": "DİKKAT_AL",
      "skor": 2
     }
    ]
   },
   "toplam": 100,
-  "durum": "kesin",
-  "hesap_tarihi": "03.12.2026 07:01",
+  "durum": "gecici",
+  "hesap_tarihi": "03.12.2026 07:47",
   "filtre_esikleri": {
    "kilit_pct": 9.5,
    "likidite_tl": 50000000,
@@ -6394,18 +6483,18 @@
    "taban_10g": 3
   },
   "skor_istatistik": {
-   "kapsam": 94,
-   "haric": 6,
-   "ort_skor": -1.38
+   "kapsam": 95,
+   "haric": 5,
+   "ort_skor": -1.26
   }
  },
  "test_senaryolari": {
   "pazartesi_acilis": {
    "ad": "Pazartesi sinyalleri (yeni kurallar)",
-   "islem": 400,
+   "islem": 399,
    "ortalama": -0.1,
-   "kazanan": 189,
-   "kaybeden": 211,
+   "kazanan": 187,
+   "kaybeden": 212,
    "en_iyi": {
     "sembol": "ODINE",
     "tarih": "2026-03-16",
@@ -6733,6 +6822,31 @@
      "alfa_yuzde": 10.5
     },
     {
+     "sembol": "CVKMD",
+     "tarih": "2025-10-06",
+     "sinyal_tarih": "2025-10-06",
+     "giris_tarih": "2025-10-07",
+     "cikis_tarih": "2025-10-13",
+     "giris": 6.67,
+     "cikis": 7.56,
+     "bugun": 7.56,
+     "getiri_yuzde": 13.0,
+     "brut_getiri_yuzde": 13.3,
+     "maliyet_yuzde": 0.2,
+     "stop_getiri_yuzde": -9.0,
+     "stop_calismis": false,
+     "kaydirildi": false,
+     "kilit": null,
+     "skor": 3,
+     "cikis_neden": "hedef",
+     "vade_gun": 5,
+     "atr": 0.295,
+     "stop_fiyat": 6.08,
+     "hedef_fiyat": 7.56,
+     "xu100_getiri_yuzde": null,
+     "alfa_yuzde": null
+    },
+    {
      "sembol": "ODINE",
      "tarih": "2026-04-27",
      "sinyal_tarih": "2026-04-27",
@@ -6764,9 +6878,9 @@
      "giris_tarih": "2025-09-30",
      "cikis_tarih": "2025-10-06",
      "giris": 12.2,
-     "cikis": 13.73,
-     "bugun": 13.73,
-     "getiri_yuzde": 12.3,
+     "cikis": 13.72,
+     "bugun": 13.72,
+     "getiri_yuzde": 12.2,
      "brut_getiri_yuzde": 12.5,
      "maliyet_yuzde": 0.2,
      "stop_getiri_yuzde": -8.5,
@@ -6776,9 +6890,9 @@
      "skor": 2,
      "cikis_neden": "hedef",
      "vade_gun": 5,
-     "atr": 0.51,
-     "stop_fiyat": 11.18,
-     "hedef_fiyat": 13.73,
+     "atr": 0.507,
+     "stop_fiyat": 11.19,
+     "hedef_fiyat": 13.72,
      "xu100_getiri_yuzde": null,
      "alfa_yuzde": null
     },
@@ -6806,91 +6920,91 @@
      "hedef_fiyat": 119.92,
      "xu100_getiri_yuzde": -0.6,
      "alfa_yuzde": 12.7
-    },
-    {
-     "sembol": "ASTOR",
-     "tarih": "2026-02-09",
-     "sinyal_tarih": "2026-02-09",
-     "giris_tarih": "2026-02-10",
-     "cikis_tarih": "2026-02-12",
-     "giris": 162.0,
-     "cikis": 181.97,
-     "bugun": 181.97,
-     "getiri_yuzde": 12.1,
-     "brut_getiri_yuzde": 12.3,
-     "maliyet_yuzde": 0.2,
-     "stop_getiri_yuzde": -8.4,
-     "stop_calismis": false,
-     "kaydirildi": false,
-     "kilit": null,
-     "skor": 2,
-     "cikis_neden": "hedef",
-     "vade_gun": 3,
-     "atr": 6.657,
-     "stop_fiyat": 148.69,
-     "hedef_fiyat": 181.97,
-     "xu100_getiri_yuzde": 2.8,
-     "alfa_yuzde": 9.3
     }
    ]
   },
   "ertesi_gun_acilis": {
    "ad": "Sinyal ertesi gün açılışında al",
-   "islem": 1863,
-   "ortalama": -0.0,
-   "kazanan": 885,
-   "kaybeden": 978,
+   "islem": 1826,
+   "ortalama": 0.1,
+   "kazanan": 880,
+   "kaybeden": 946,
    "en_iyi": {
-    "sembol": "ODINE",
-    "tarih": "2026-08-07",
-    "sinyal_tarih": "2026-08-07",
-    "giris_tarih": "2026-08-10",
-    "cikis_tarih": "2026-08-13",
-    "giris": 2747.5,
-    "cikis": 3353.76,
-    "bugun": 3353.76,
-    "getiri_yuzde": 21.8,
-    "brut_getiri_yuzde": 22.1,
+    "sembol": "PASEU",
+    "tarih": "2026-08-18",
+    "sinyal_tarih": "2026-08-18",
+    "giris_tarih": "2026-08-19",
+    "cikis_tarih": "2026-08-25",
+    "giris": 180.1,
+    "cikis": 222.28,
+    "bugun": 222.28,
+    "getiri_yuzde": 23.2,
+    "brut_getiri_yuzde": 23.4,
     "maliyet_yuzde": 0.2,
-    "stop_getiri_yuzde": -14.9,
+    "stop_getiri_yuzde": -15.8,
     "stop_calismis": false,
     "kaydirildi": false,
     "kilit": null,
     "skor": 3,
     "cikis_neden": "hedef",
-    "vade_gun": 4,
-    "atr": 202.086,
-    "stop_fiyat": 2343.33,
-    "hedef_fiyat": 3353.76,
-    "xu100_getiri_yuzde": 2.3,
-    "alfa_yuzde": 19.5
+    "vade_gun": 5,
+    "atr": 14.06,
+    "stop_fiyat": 151.98,
+    "hedef_fiyat": 222.28,
+    "xu100_getiri_yuzde": 0.1,
+    "alfa_yuzde": 23.1
    },
    "en_kotu": {
-    "sembol": "KLRHO",
-    "tarih": "2026-02-16",
-    "sinyal_tarih": "2026-02-16",
-    "giris_tarih": "2026-02-17",
-    "cikis_tarih": "2026-02-24",
-    "giris": 264.03,
-    "cikis": 204.9,
-    "bugun": 204.9,
-    "getiri_yuzde": -22.5,
-    "brut_getiri_yuzde": -22.4,
+    "sembol": "PASEU",
+    "tarih": "2026-08-26",
+    "sinyal_tarih": "2026-08-26",
+    "giris_tarih": "2026-08-27",
+    "cikis_tarih": "2026-09-30",
+    "giris": 242.8,
+    "cikis": 28.3,
+    "bugun": 28.3,
+    "getiri_yuzde": -88.4,
+    "brut_getiri_yuzde": -88.3,
     "maliyet_yuzde": 0.2,
-    "stop_getiri_yuzde": -22.5,
-    "stop_calismis": true,
+    "stop_getiri_yuzde": -13.1,
+    "stop_calismis": false,
     "kaydirildi": false,
     "kilit": null,
-    "skor": 2,
-    "cikis_neden": "stop",
-    "vade_gun": 6,
-    "atr": 29.564,
-    "stop_fiyat": 204.9,
-    "hedef_fiyat": 352.72,
-    "xu100_getiri_yuzde": -1.2,
-    "alfa_yuzde": -21.3
+    "skor": 3,
+    "cikis_neden": "vade",
+    "vade_gun": 25,
+    "atr": 15.751,
+    "stop_fiyat": 211.3,
+    "hedef_fiyat": 290.05,
+    "xu100_getiri_yuzde": -18.0,
+    "alfa_yuzde": -70.4
    },
    "islemler": [
+    {
+     "sembol": "PASEU",
+     "tarih": "2026-08-18",
+     "sinyal_tarih": "2026-08-18",
+     "giris_tarih": "2026-08-19",
+     "cikis_tarih": "2026-08-25",
+     "giris": 180.1,
+     "cikis": 222.28,
+     "bugun": 222.28,
+     "getiri_yuzde": 23.2,
+     "brut_getiri_yuzde": 23.4,
+     "maliyet_yuzde": 0.2,
+     "stop_getiri_yuzde": -15.8,
+     "stop_calismis": false,
+     "kaydirildi": false,
+     "kilit": null,
+     "skor": 3,
+     "cikis_neden": "hedef",
+     "vade_gun": 5,
+     "atr": 14.06,
+     "stop_fiyat": 151.98,
+     "hedef_fiyat": 222.28,
+     "xu100_getiri_yuzde": 0.1,
+     "alfa_yuzde": 23.1
+    },
     {
      "sembol": "ODINE",
      "tarih": "2026-08-07",
@@ -6998,21 +7112,21 @@
      "giris_tarih": "2025-10-08",
      "cikis_tarih": "2025-10-13",
      "giris": 65.89,
-     "cikis": 78.42,
-     "bugun": 78.42,
-     "getiri_yuzde": 18.8,
+     "cikis": 78.39,
+     "bugun": 78.39,
+     "getiri_yuzde": 18.7,
      "brut_getiri_yuzde": 19.0,
      "maliyet_yuzde": 0.2,
-     "stop_getiri_yuzde": -12.9,
+     "stop_getiri_yuzde": -12.8,
      "stop_calismis": false,
      "kaydirildi": false,
      "kilit": null,
      "skor": 2,
      "cikis_neden": "hedef",
      "vade_gun": 4,
-     "atr": 4.177,
-     "stop_fiyat": 57.53,
-     "hedef_fiyat": 78.42,
+     "atr": 4.167,
+     "stop_fiyat": 57.56,
+     "hedef_fiyat": 78.39,
      "xu100_getiri_yuzde": null,
      "alfa_yuzde": null
     },
@@ -7036,7 +7150,7 @@
      "cikis_neden": "hedef",
      "vade_gun": 3,
      "atr": 6.217,
-     "stop_fiyat": 86.45,
+     "stop_fiyat": 86.46,
      "hedef_fiyat": 117.54,
      "xu100_getiri_yuzde": 0.0,
      "alfa_yuzde": 18.6
@@ -7098,9 +7212,9 @@
      "giris_tarih": "2025-10-16",
      "cikis_tarih": "2025-10-22",
      "giris": 77.67,
-     "cikis": 91.65,
-     "bugun": 91.65,
-     "getiri_yuzde": 17.8,
+     "cikis": 91.63,
+     "bugun": 91.63,
+     "getiri_yuzde": 17.7,
      "brut_getiri_yuzde": 18.0,
      "maliyet_yuzde": 0.2,
      "stop_getiri_yuzde": -12.2,
@@ -7110,9 +7224,9 @@
      "skor": 3,
      "cikis_neden": "hedef",
      "vade_gun": 5,
-     "atr": 4.662,
-     "stop_fiyat": 68.34,
-     "hedef_fiyat": 91.65,
+     "atr": 4.655,
+     "stop_fiyat": 68.36,
+     "hedef_fiyat": 91.63,
      "xu100_getiri_yuzde": null,
      "alfa_yuzde": null
     },
@@ -7135,8 +7249,8 @@
      "skor": 3,
      "cikis_neden": "hedef",
      "vade_gun": 4,
-     "atr": 8.953,
-     "stop_fiyat": 132.09,
+     "atr": 8.952,
+     "stop_fiyat": 132.1,
      "hedef_fiyat": 176.86,
      "xu100_getiri_yuzde": 0.3,
      "alfa_yuzde": 17.4
@@ -7240,40 +7354,15 @@
      "hedef_fiyat": 2698.68,
      "xu100_getiri_yuzde": 0.9,
      "alfa_yuzde": 16.2
-    },
-    {
-     "sembol": "KTLEV",
-     "tarih": "2026-04-15",
-     "sinyal_tarih": "2026-04-15",
-     "giris_tarih": "2026-04-16",
-     "cikis_tarih": "2026-04-21",
-     "giris": 24.69,
-     "cikis": 28.9,
-     "bugun": 28.9,
-     "getiri_yuzde": 16.8,
-     "brut_getiri_yuzde": 17.0,
-     "maliyet_yuzde": 0.2,
-     "stop_getiri_yuzde": -11.5,
-     "stop_calismis": false,
-     "kaydirildi": false,
-     "kilit": null,
-     "skor": 2,
-     "cikis_neden": "hedef",
-     "vade_gun": 4,
-     "atr": 1.401,
-     "stop_fiyat": 21.89,
-     "hedef_fiyat": 28.9,
-     "xu100_getiri_yuzde": 1.2,
-     "alfa_yuzde": 15.6
     }
    ]
   },
   "stop_losslu": {
    "ad": "ATR stop ile kapanan işlemler",
-   "islem": 368,
+   "islem": 352,
    "ortalama": -8.1,
    "kazanan": 0,
-   "kaybeden": 368,
+   "kaybeden": 352,
    "en_iyi": {
     "sembol": "PETKM",
     "tarih": "2026-01-06",
@@ -7669,7 +7758,7 @@
      "skor": 2,
      "cikis_neden": "stop",
      "vade_gun": 5,
-     "atr": 13.151,
+     "atr": 13.15,
      "stop_fiyat": 502.2,
      "hedef_fiyat": 567.95,
      "xu100_getiri_yuzde": null,
@@ -7705,7 +7794,7 @@
   "hisse_bazli": [
    {
     "sembol": "ODINE",
-    "toplam_getiri": 185.7,
+    "toplam_getiri": 187.4,
     "islem_sayisi": 40,
     "basari_orani": 70,
     "en_kotu_islem": -16.5,
@@ -7720,24 +7809,24 @@
     "max_dusus": -13.5
    },
    {
-    "sembol": "KLRHO",
-    "toplam_getiri": 85.1,
-    "islem_sayisi": 18,
-    "basari_orani": 67,
-    "en_kotu_islem": -22.5,
-    "max_dusus": -22.5
-   },
-   {
     "sembol": "SKBNK",
-    "toplam_getiri": 82.1,
+    "toplam_getiri": 85.7,
     "islem_sayisi": 29,
     "basari_orani": 66,
     "en_kotu_islem": -10.3,
     "max_dusus": -10.3
    },
    {
+    "sembol": "KLRHO",
+    "toplam_getiri": 84.9,
+    "islem_sayisi": 18,
+    "basari_orani": 67,
+    "en_kotu_islem": -22.5,
+    "max_dusus": -22.5
+   },
+   {
     "sembol": "ECILC",
-    "toplam_getiri": 60.4,
+    "toplam_getiri": 65.2,
     "islem_sayisi": 18,
     "basari_orani": 67,
     "en_kotu_islem": -8.7,
@@ -7745,7 +7834,7 @@
    },
    {
     "sembol": "TUPRS",
-    "toplam_getiri": 56.9,
+    "toplam_getiri": 58.3,
     "islem_sayisi": 32,
     "basari_orani": 59,
     "en_kotu_islem": -7.2,
@@ -7769,7 +7858,7 @@
    },
    {
     "sembol": "TRALT",
-    "toplam_getiri": 40.5,
+    "toplam_getiri": 45.5,
     "islem_sayisi": 31,
     "basari_orani": 52,
     "en_kotu_islem": -10.5,
@@ -7790,6 +7879,14 @@
     "basari_orani": 52,
     "en_kotu_islem": -10.3,
     "max_dusus": -10.3
+   },
+   {
+    "sembol": "CVKMD",
+    "toplam_getiri": 36.9,
+    "islem_sayisi": 27,
+    "basari_orani": 52,
+    "en_kotu_islem": -11.6,
+    "max_dusus": -11.6
    },
    {
     "sembol": "KUYAS",
@@ -7816,14 +7913,6 @@
     "max_dusus": -9.8
    },
    {
-    "sembol": "CVKMD",
-    "toplam_getiri": 24.3,
-    "islem_sayisi": 27,
-    "basari_orani": 48,
-    "en_kotu_islem": -11.6,
-    "max_dusus": -11.6
-   },
-   {
     "sembol": "SOKM",
     "toplam_getiri": 23.6,
     "islem_sayisi": 24,
@@ -7832,119 +7921,119 @@
     "max_dusus": -7.4
    },
    {
-    "sembol": "TRENJ",
-    "toplam_getiri": 18.4,
-    "islem_sayisi": 26,
-    "basari_orani": 54,
-    "en_kotu_islem": -9.1,
-    "max_dusus": -9.1
-   },
-   {
-    "sembol": "EREGL",
-    "toplam_getiri": 17.7,
-    "islem_sayisi": 23,
-    "basari_orani": 48,
-    "en_kotu_islem": -6.6,
-    "max_dusus": -6.6
-   },
-   {
     "sembol": "ENJSA",
-    "toplam_getiri": 17.2,
+    "toplam_getiri": 22.0,
     "islem_sayisi": 33,
     "basari_orani": 55,
     "en_kotu_islem": -6.6,
     "max_dusus": -6.6
    },
    {
-    "sembol": "GUBRF",
-    "toplam_getiri": 16.2,
+    "sembol": "CWENE",
+    "toplam_getiri": 19.1,
+    "islem_sayisi": 33,
+    "basari_orani": 55,
+    "en_kotu_islem": -12.4,
+    "max_dusus": -12.4
+   },
+   {
+    "sembol": "MPARK",
+    "toplam_getiri": 18.3,
+    "islem_sayisi": 24,
+    "basari_orani": 50,
+    "en_kotu_islem": -7.1,
+    "max_dusus": -7.1
+   },
+   {
+    "sembol": "TRENJ",
+    "toplam_getiri": 17.7,
     "islem_sayisi": 27,
     "basari_orani": 52,
-    "en_kotu_islem": -9.0,
-    "max_dusus": -9.0
+    "en_kotu_islem": -9.1,
+    "max_dusus": -9.1
    }
   ],
   "sermaye": {
    "pazartesi": {
     "baslangic": 100000.0,
-    "sonuc": 95210.0,
-    "kar_zarar": -4790.0,
-    "islem": 359,
-    "atlanan": 41,
+    "sonuc": 97070.0,
+    "kar_zarar": -2930.0,
+    "islem": 363,
+    "atlanan": 36,
     "tahsis": 10000.0,
-    "gerceklesen_max_dd_yuzde": 21.2,
-    "max_drawdown_yuzde": 21.2,
-    "beklenen_kar": -4790.0,
+    "gerceklesen_max_dd_yuzde": 21.7,
+    "max_drawdown_yuzde": 21.7,
+    "beklenen_kar": -2930.0,
     "mutabakat_fark": 0.0,
     "mutabakat_fark_yuzde": 0.0,
     "strateji": "kronolojik"
    },
    "ertesi": {
     "baslangic": 100000.0,
-    "sonuc": 70600.0,
-    "kar_zarar": -29400.0,
-    "islem": 713,
-    "atlanan": 1150,
+    "sonuc": 80470.0,
+    "kar_zarar": -19530.0,
+    "islem": 721,
+    "atlanan": 1105,
     "tahsis": 10000.0,
-    "gerceklesen_max_dd_yuzde": 41.8,
-    "max_drawdown_yuzde": 41.8,
-    "beklenen_kar": -29400.0,
+    "gerceklesen_max_dd_yuzde": 37.2,
+    "max_drawdown_yuzde": 37.2,
+    "beklenen_kar": -19530.0,
     "mutabakat_fark": 0.0,
     "mutabakat_fark_yuzde": 0.0,
     "strateji": "kronolojik"
    },
    "stop": {
     "baslangic": 100000.0,
-    "sonuc": 9410.0,
-    "kar_zarar": -90590.0,
+    "sonuc": 9650.0,
+    "kar_zarar": -90350.0,
     "islem": 116,
-    "atlanan": 252,
+    "atlanan": 236,
     "tahsis": 10000.0,
-    "gerceklesen_max_dd_yuzde": 89.8,
-    "max_drawdown_yuzde": 89.8,
-    "beklenen_kar": -90590.0,
+    "gerceklesen_max_dd_yuzde": 89.6,
+    "max_drawdown_yuzde": 89.6,
+    "beklenen_kar": -90350.0,
     "mutabakat_fark": 0.0,
     "mutabakat_fark_yuzde": 0.0,
     "strateji": "kronolojik"
    }
   },
   "metrik": {
-   "islem": 1863,
-   "isabet": 0.475,
-   "ortalama": -0.01,
+   "islem": 1826,
+   "isabet": 0.482,
+   "ortalama": 0.08,
    "ortalama_alfa": -0.2,
-   "profit_factor": 0.99,
-   "max_drawdown": 41.8,
-   "devir": 54.8
+   "profit_factor": 1.03,
+   "max_drawdown": 37.2,
+   "devir": 54.5
   },
   "skor_tablosu": [
    {
-    "islem": 644,
-    "isabet": 0.461,
-    "ortalama": -0.21,
-    "ortalama_alfa": -0.4,
-    "profit_factor": 0.92,
-    "max_drawdown": 35.0,
-    "devir": 54.7,
+    "islem": 624,
+    "isabet": 0.471,
+    "ortalama": -0.05,
+    "ortalama_alfa": -0.3,
+    "profit_factor": 0.98,
+    "max_drawdown": 31.3,
+    "devir": 54.4,
     "skor": "2"
    },
    {
-    "islem": 886,
-    "isabet": 0.475,
-    "ortalama": 0.05,
+    "islem": 875,
+    "isabet": 0.485,
+    "ortalama": 0.13,
     "ortalama_alfa": -0.1,
-    "profit_factor": 1.02,
-    "max_drawdown": 27.0,
-    "devir": 54.9,
+    "profit_factor": 1.05,
+    "max_drawdown": 26.0,
+    "devir": 54.6,
     "skor": "3"
    },
    {
-    "islem": 333,
-    "isabet": 0.502,
-    "ortalama": 0.19,
-    "ortalama_alfa": -0.3,
-    "profit_factor": 1.08,
-    "max_drawdown": 13.2,
+    "islem": 327,
+    "isabet": 0.495,
+    "ortalama": 0.21,
+    "ortalama_alfa": -0.4,
+    "profit_factor": 1.09,
+    "max_drawdown": 13.4,
     "devir": 54.5,
     "skor": "≥4"
    }
@@ -7964,17 +8053,19 @@
    "benchmark": "XU100"
   },
   "haric": {
-   "adet": 12,
+   "adet": 14,
    "hisseler": {
+    "BERA": "İZLE (likidite eşiği altı)",
     "BSOKE": "RİSKLİ (son 10 günde 3 taban kilidi)",
     "DSTKF": "RİSKLİ (son 10 günde 4 taban kilidi)",
     "ESEN": "İZLE (likidite eşiği altı)",
     "EUREN": "İZLE (likidite eşiği altı)",
+    "GRSEL": "İZLE (likidite eşiği altı)",
     "GSRAY": "İZLE (likidite eşiği altı)",
     "IEYHO": "RİSKLİ (son 10 günde 5 taban kilidi)",
     "IZENR": "İZLE (likidite eşiği altı)",
-    "MAGEN": "RİSKLİ (son 10 günde 6 taban kilidi)",
-    "PASEU": "RİSKLİ (son 10 günde 3 taban kilidi)",
+    "MAGEN": "RİSKLİ (son 10 günde 5 taban kilidi)",
+    "OBAMS": "İZLE (likidite eşiği altı)",
     "RALYH": "RİSKLİ (son 10 günde 3 taban kilidi)",
     "REEDR": "İZLE (likidite eşiği altı)",
     "SARKY": "İZLE (likidite eşiği altı)"
@@ -7988,13 +8079,13 @@
     "anahtar": "referans",
     "ad": "Varsayılan: ertesi gün açılış + 2×ATR stop + 3×ATR hedef + 5/10/20 vade",
     "kural": {},
-    "islem": 1863,
-    "isabet": 0.475,
-    "ortalama": -0.01,
+    "islem": 1826,
+    "isabet": 0.482,
+    "ortalama": 0.08,
     "ortalama_alfa": -0.2,
-    "profit_factor": 0.99,
-    "max_drawdown": 41.8,
-    "devir": 54.8
+    "profit_factor": 1.03,
+    "max_drawdown": 37.2,
+    "devir": 54.5
    },
    {
     "anahtar": "stop_yok",
@@ -8002,13 +8093,13 @@
     "kural": {
      "stop": false
     },
-    "islem": 1831,
-    "isabet": 0.484,
-    "ortalama": -0.24,
-    "ortalama_alfa": -0.5,
-    "profit_factor": 0.92,
-    "max_drawdown": 42.4,
-    "devir": 51.1
+    "islem": 1795,
+    "isabet": 0.491,
+    "ortalama": -0.14,
+    "ortalama_alfa": -0.4,
+    "profit_factor": 0.95,
+    "max_drawdown": 40.3,
+    "devir": 51.0
    },
    {
     "anahtar": "hedef_yok",
@@ -8016,13 +8107,13 @@
     "kural": {
      "hedef": false
     },
-    "islem": 1826,
-    "isabet": 0.469,
-    "ortalama": 0.04,
-    "ortalama_alfa": -0.3,
-    "profit_factor": 1.01,
-    "max_drawdown": 44.9,
-    "devir": 53.2
+    "islem": 1788,
+    "isabet": 0.476,
+    "ortalama": 0.15,
+    "ortalama_alfa": -0.2,
+    "profit_factor": 1.05,
+    "max_drawdown": 28.9,
+    "devir": 52.9
    },
    {
     "anahtar": "cikis_yok",
@@ -8031,13 +8122,13 @@
      "stop": false,
      "hedef": false
     },
-    "islem": 1798,
-    "isabet": 0.474,
-    "ortalama": -0.22,
+    "islem": 1761,
+    "isabet": 0.48,
+    "ortalama": -0.12,
     "ortalama_alfa": -0.5,
-    "profit_factor": 0.93,
-    "max_drawdown": 43.3,
-    "devir": 49.8
+    "profit_factor": 0.96,
+    "max_drawdown": 42.8,
+    "devir": 49.7
    },
    {
     "anahtar": "vade_5",
@@ -8045,13 +8136,13 @@
     "kural": {
      "vade_gun": 5
     },
-    "islem": 1863,
-    "isabet": 0.475,
-    "ortalama": -0.15,
+    "islem": 1826,
+    "isabet": 0.482,
+    "ortalama": -0.05,
     "ortalama_alfa": -0.4,
-    "profit_factor": 0.95,
-    "max_drawdown": 49.7,
-    "devir": 54.7
+    "profit_factor": 0.98,
+    "max_drawdown": 46.0,
+    "devir": 54.5
    },
    {
     "anahtar": "vade_10",
@@ -8059,13 +8150,13 @@
     "kural": {
      "vade_gun": 10
     },
-    "islem": 1393,
-    "isabet": 0.452,
-    "ortalama": -0.13,
-    "ortalama_alfa": -0.3,
-    "profit_factor": 0.96,
-    "max_drawdown": 33.9,
-    "devir": 34.3
+    "islem": 1364,
+    "isabet": 0.457,
+    "ortalama": -0.04,
+    "ortalama_alfa": -0.2,
+    "profit_factor": 0.99,
+    "max_drawdown": 29.1,
+    "devir": 34.2
    },
    {
     "anahtar": "vade_20",
@@ -8073,13 +8164,13 @@
     "kural": {
      "vade_gun": 20
     },
-    "islem": 1099,
-    "isabet": 0.442,
-    "ortalama": 0.21,
-    "ortalama_alfa": -0.2,
-    "profit_factor": 1.05,
-    "max_drawdown": 24.7,
-    "devir": 25.2
+    "islem": 1081,
+    "isabet": 0.45,
+    "ortalama": 0.32,
+    "ortalama_alfa": -0.1,
+    "profit_factor": 1.07,
+    "max_drawdown": 22.8,
+    "devir": 25.1
    },
    {
     "anahtar": "kapanis_giris",
@@ -8087,13 +8178,13 @@
     "kural": {
      "giris": "kapanis"
     },
-    "islem": 2141,
-    "isabet": 0.48,
-    "ortalama": 0.02,
+    "islem": 2100,
+    "isabet": 0.484,
+    "ortalama": 0.05,
     "ortalama_alfa": -0.3,
-    "profit_factor": 1.01,
-    "max_drawdown": 27.4,
-    "devir": 53.6
+    "profit_factor": 1.02,
+    "max_drawdown": 28.7,
+    "devir": 53.4
    },
    {
     "anahtar": "skor_3",
@@ -8101,13 +8192,13 @@
     "kural": {
      "min_skor": 3
     },
-    "islem": 1501,
-    "isabet": 0.482,
-    "ortalama": 0.11,
-    "ortalama_alfa": -0.3,
-    "profit_factor": 1.04,
-    "max_drawdown": 29.9,
-    "devir": 55.0
+    "islem": 1472,
+    "isabet": 0.487,
+    "ortalama": 0.17,
+    "ortalama_alfa": -0.2,
+    "profit_factor": 1.06,
+    "max_drawdown": 25.2,
+    "devir": 54.9
    },
    {
     "anahtar": "skor_4",
@@ -8115,12 +8206,12 @@
     "kural": {
      "min_skor": 4
     },
-    "islem": 667,
-    "isabet": 0.499,
-    "ortalama": 0.08,
+    "islem": 651,
+    "isabet": 0.501,
+    "ortalama": 0.11,
     "ortalama_alfa": -0.6,
-    "profit_factor": 1.03,
-    "max_drawdown": 11.4,
+    "profit_factor": 1.04,
+    "max_drawdown": 10.2,
     "devir": 53.7
    },
    {
@@ -8129,13 +8220,13 @@
     "kural": {
      "endeks_rejim": 50
     },
-    "islem": 719,
-    "isabet": 0.387,
-    "ortalama": -1.14,
-    "ortalama_alfa": -0.3,
-    "profit_factor": 0.66,
-    "max_drawdown": 19.6,
-    "devir": 55.0
+    "islem": 706,
+    "isabet": 0.392,
+    "ortalama": -1.12,
+    "ortalama_alfa": -0.2,
+    "profit_factor": 0.68,
+    "max_drawdown": 21.1,
+    "devir": 54.7
    },
    {
     "anahtar": "rejim_200",
@@ -8152,13 +8243,13 @@
      "min_skor": 3,
      "endeks_rejim": 50
     },
-    "islem": 567,
-    "isabet": 0.388,
-    "ortalama": -1.05,
+    "islem": 556,
+    "isabet": 0.392,
+    "ortalama": -1.06,
     "ortalama_alfa": -0.3,
-    "profit_factor": 0.68,
-    "max_drawdown": 28.8,
-    "devir": 55.8
+    "profit_factor": 0.69,
+    "max_drawdown": 22.2,
+    "devir": 55.3
    },
    {
     "anahtar": "skor_4_rejim",
@@ -8167,13 +8258,13 @@
      "min_skor": 4,
      "endeks_rejim": 50
     },
-    "islem": 267,
-    "isabet": 0.393,
-    "ortalama": -1.18,
-    "ortalama_alfa": -0.6,
-    "profit_factor": 0.64,
-    "max_drawdown": 19.5,
-    "devir": 54.6
+    "islem": 260,
+    "isabet": 0.392,
+    "ortalama": -1.06,
+    "ortalama_alfa": -0.5,
+    "profit_factor": 0.67,
+    "max_drawdown": 17.9,
+    "devir": 54.2
    }
   ],
   "en_iyi": {
@@ -8182,25 +8273,25 @@
    "kural": {
     "vade_gun": 20
    },
-   "islem": 1099,
-   "isabet": 0.442,
-   "ortalama": 0.21,
-   "ortalama_alfa": -0.2,
-   "profit_factor": 1.05,
-   "max_drawdown": 24.7,
-   "devir": 25.2
+   "islem": 1081,
+   "isabet": 0.45,
+   "ortalama": 0.32,
+   "ortalama_alfa": -0.1,
+   "profit_factor": 1.07,
+   "max_drawdown": 22.8,
+   "devir": 25.1
   },
   "referans": {
    "anahtar": "referans",
    "ad": "Varsayılan: ertesi gün açılış + 2×ATR stop + 3×ATR hedef + 5/10/20 vade",
    "kural": {},
-   "islem": 1863,
-   "isabet": 0.475,
-   "ortalama": -0.01,
+   "islem": 1826,
+   "isabet": 0.482,
+   "ortalama": 0.08,
    "ortalama_alfa": -0.2,
-   "profit_factor": 0.99,
-   "max_drawdown": 41.8,
-   "devir": 54.8
+   "profit_factor": 1.03,
+   "max_drawdown": 37.2,
+   "devir": 54.5
   },
   "en_az_islem": 100,
   "parametre": {
@@ -8211,6 +8302,270 @@
  },
  "haberler": [
   {
+   "baslik": "Gürok Grup’a Yeni İnsan Kaynakları Grup Direktörü Atandı",
+   "kaynak": "Fortune TR",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.fortuneturkey.com/gurok-grupta-insan-kaynaklari-grup-direktorlugu-gorevine-gulcin-berkel-erem-atandi",
+   "yayin_tarihi": "2026-12-03T07:44:14+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Fon piyasasında toparlanma, kasımda 23 bin 390 yatırımcı geri döndü",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "pozitif",
+   "etiket": "🟢 Pozitif",
+   "sembol": "",
+   "link": "https://paratic.com/fon-piyasasinda-toparlanma-kasimda-23-bin-390-yatirimci-geri-dondu/",
+   "yayin_tarihi": "2026-12-03T07:41:07+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Bitcoin’de kayıp yüzde 5’e yaklaştı: 56 bin doların altı görüldü",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "negatif",
+   "etiket": "🔴 Negatif",
+   "sembol": "",
+   "link": "https://paratic.com/bitcoinde-kayip-yuzde-5e-yaklasti-56-bin-dolarin-alti-goruldu/",
+   "yayin_tarihi": "2026-12-03T07:36:41+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Future plc posts revenue drop and £264.7 mln goodwill charge in FY26",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/stock-market-news/future-plc-posts-revenue-drop-and-2647-mln-goodwill-charge-in-fy26-93CH-5063468",
+   "yayin_tarihi": "2026-12-03T07:33:34+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Emeklinin enflasyon farkı belli oldu",
+   "kaynak": "Habertürk",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.haberturk.com/ekonomi/emeklinin-enflasyon-farki-belli-oldu-3932020",
+   "yayin_tarihi": "2026-12-03T07:33:08+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Vodafone Türkiye'de CEO değişikliği",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/vodafone-turkiye-de-ceo-degisikligi-3796384",
+   "yayin_tarihi": "2026-12-03T07:31:30+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Pinterest director Benjamin Silbermann sells $1.96M in stock",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/insider-trading-news/pinterest-director-benjamin-silbermann-sells-196m-in-stock-93CH-5063467",
+   "yayin_tarihi": "2026-12-03T07:31:14+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Neurocrine Biosciences officer Julie Cooke sells $954,399 in stock",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/insider-trading-news/neurocrine-biosciences-officer-julie-cooke-sells-954399-in-stock-93CH-5063466",
+   "yayin_tarihi": "2026-12-03T07:31:08+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Thames Water H1 pre-tax profit slumps 68% as debt rescue plan remains uncertain",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "pozitif",
+   "etiket": "🟢 Pozitif",
+   "sembol": "",
+   "link": "https://www.investing.com/news/earnings/thames-water-h1-pretax-profit-slumps-68-as-debt-rescue-plan-remains-uncertain-5063457",
+   "yayin_tarihi": "2026-12-03T07:26:23+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Oil falls as investors weigh mounting supply against Gulf shipping attacks",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084",
+   "yayin_tarihi": "2026-12-03T07:24:29+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "’Do not ignore this’ — US tech companies urge adoption of advanced encryption ’as soon as possible’",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298",
+   "yayin_tarihi": "2026-12-03T07:24:18+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Corteva stock rating upgraded by BNP Paribas Exane after 40% post-spin-off drop",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "pozitif",
+   "etiket": "🟢 Pozitif",
+   "sembol": "",
+   "link": "https://www.investing.com/news/analyst-ratings/corteva-stock-rating-upgraded-by-bnp-paribas-exane-after-40-postspinoff-drop-93CH-5063456",
+   "yayin_tarihi": "2026-12-03T07:21:03+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Kasım enflasyonu sonrası emekli zammı yüzde 9,49’a çıktı",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/kasim-enflasyonu-sonrasi-emekli-zammi-yuzde-9-49a-cikti/",
+   "yayin_tarihi": "2026-12-03T07:16:49+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "NextTrip CEO reports $1.03 million stock transactions",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/insider-trading-news/nexttrip-ceo-reports-103-million-stock-transactions-93CH-5063452",
+   "yayin_tarihi": "2026-12-03T07:16:10+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Fastly director Christopher Paisley sells $16,750 in stock",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/insider-trading-news/fastly-director-christopher-paisley-sells-16750-in-stock-93CH-5063451",
+   "yayin_tarihi": "2026-12-03T07:16:01+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Roth/MKM initiates Malibu Boats stock with Neutral on weak retail sales",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/analyst-ratings/rothmkm-initiates-malibu-boats-stock-with-neutral-on-weak-retail-sales-93CH-5063443",
+   "yayin_tarihi": "2026-12-03T07:14:50+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Borsa güne yükselişle başladı - Haber7",
+   "kaynak": "Google News · TR Borsa",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDJhNEtWa1VTODExUjlPOWxYS1NJRUdnODVyTjZKY2xCQWxlbjJmRDNOcTJOeGVDSUVGZmpDOEhlLXdFU0F5VnRJNnM1YUl6bERYbXU5NkZNN24yeFdRY2lTWWlRVzh2V001MzVKUnVfR0pvSllLeXdydV9jLU84ZVBWWV_SAYcBQVVfeXFMUFZONTBwVTdXWVN6LXp5Q0ZVcFQtbVJRVW5icGhxeVFvUXd3UmkxM3kxM2M1eGdzbFpXNDNMRWsxbGdVeGtySnE2OUtDQzRRR2pXS2lMRW0tMkxwclNzRGs2ZlNJNnZ4MFdWcE1SUVZkQVc1Q1BMOUE2MGpJM1hTVUVyanFiRFRB?oc=5",
+   "yayin_tarihi": "2026-12-03T07:13:37+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Kasım ayı enflasyonu açıklandı",
+   "kaynak": "Habertürk",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.haberturk.com/ekonomi/son-dakika-kasim-ayi-enflasyonu-aciklandi-3932006",
+   "yayin_tarihi": "2026-12-03T07:12:03+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "TÜİK Kasım ayına ilişkin üretici enflasyonunu açıkladı: Yüzde 28 arttı",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/tuik-kasim-ayina-iliskin-uretici-enflasyonunu-acikladi-yuzde-28-artti/",
+   "yayin_tarihi": "2026-12-03T07:08:26+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Kirada tavan zam oranı belli oldu",
+   "kaynak": "Habertürk",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.haberturk.com/ekonomi/kirada-tavan-zam-orani-belli-oldu-3932005",
+   "yayin_tarihi": "2026-12-03T07:04:43+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Aralık 2026 kira artış oranı belli oldu: Yüzde 31,13",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/aralik-2026-kira-artis-orani-belli-oldu-yuzde-31-13/",
+   "yayin_tarihi": "2026-12-03T07:02:46+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Milyonları ilgilendiren enflasyon verisi belli oldu: İşte kasım ayı rakamları",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/milyonlari-ilgilendiren-enflasyon-verisi-belli-oldu-iste-kasim-ayi-rakamlari/",
+   "yayin_tarihi": "2026-12-03T07:01:07+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
    "baslik": "Güncel altın fiyatları: 3 Aralık 2026 Perşembe gram ve çeyrek altın ne kadar oldu?",
    "kaynak": "Bloomberg HT",
    "kategori": "bist",
@@ -8220,18 +8575,6 @@
    "sembol": "",
    "link": "https://www.bloomberght.com/guncel-altin-fiyatlari-3-aralik-2026-persembe-gram-ve-ceyrek-altin-ne-kadar-oldu-pkh1-3796373",
    "yayin_tarihi": "2026-12-03T07:00:01+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "Borsa İstanbul güne yükselişle başladı - borsagundem.com.tr",
-   "kaynak": "Google News · TR Borsa",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lUDdrbm9zcm9SQkdaYTFtNjZrVlZuRVdPRy1uOGdNSEtpdGVpQk50dzJNS3JVXzJXVTh1LXpJQTRqdUotbUZFaFo0MVFzX1lLZktxUXBhRUxlckpkNWhzdTJSSnlkTGEtc2xoQ2liR2I4a3dIUkxsM3hZZElIdw?oc=5",
-   "yayin_tarihi": "2026-12-03T06:55:00+00:00",
    "tarih": "2026-12-03"
   },
   {
@@ -8283,27 +8626,15 @@
    "tarih": "2026-12-03"
   },
   {
-   "baslik": "Russia services sector contracts in November, PMI falls to 49.2",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "pozitif",
-   "etiket": "🟢 Pozitif",
-   "sembol": "",
-   "link": "https://www.investing.com/news/economic-indicators/russia-services-sector-contracts-in-november-pmi-falls-to-492-93CH-5063414",
-   "yayin_tarihi": "2026-12-03T06:49:04+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "Comfort Systems USA officer sells $221,592 in stock",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
+   "baslik": "Emekli ve memur zammında sona doğru: Veriler açıklandı",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
    "yon": "notr",
    "etiket": "⚪ Nötr",
    "sembol": "",
-   "link": "https://www.investing.com/news/insider-trading-news/comfort-systems-usa-officer-sells-221592-in-stock-93CH-5063413",
-   "yayin_tarihi": "2026-12-03T06:46:00+00:00",
+   "link": "https://www.bloomberght.com/emekli-ve-memur-zamminda-3796369",
+   "yayin_tarihi": "2026-12-03T06:45:30+00:00",
    "tarih": "2026-12-03"
   },
   {
@@ -8331,54 +8662,6 @@
    "tarih": "2026-12-03"
   },
   {
-   "baslik": "Analysis-How Warren Buffett made philanthropy the billionaire endgame",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/analysishow-warren-buffett-made-philanthropy-the-billionaire-endgame-5063267",
-   "yayin_tarihi": "2026-12-03T06:42:55+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "Japan’s Rapidus delays production start for some cutting-edge chips",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/japans-rapidus-delays-production-start-for-some-cuttingedge-chips-5063404",
-   "yayin_tarihi": "2026-12-03T06:42:41+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "Denmark and France sign nuclear deterrence declaration",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/economy-news/denmark-and-france-sign-nuclear-deterrence-declaration-93CH-5063403",
-   "yayin_tarihi": "2026-12-03T06:41:05+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "Asian stocks advance as chipmakers rebound, Nvidia scrutiny keeps AI trade on edge",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-korea-taiwan-rally-nvidia-probe-clouds-ai-trade-5063189",
-   "yayin_tarihi": "2026-12-03T06:38:36+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
    "baslik": "Kirada zam tavanı belli oldu",
    "kaynak": "Bloomberg HT",
    "kategori": "bist",
@@ -8391,30 +8674,6 @@
    "tarih": "2026-12-03"
   },
   {
-   "baslik": "Dollar rallies on US growth, interest rate bets",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "pozitif",
-   "etiket": "🟢 Pozitif",
-   "sembol": "",
-   "link": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
-   "yayin_tarihi": "2026-12-03T06:36:17+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "Safran to buy night-vision maker Theon in €3.65 billion deal at 62% premium",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/safran-to-buy-nightvision-maker-theon-in-365-billion-deal-at-62-premium-5063402",
-   "yayin_tarihi": "2026-12-03T06:35:28+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
    "baslik": "Citigroup, S&P 500 için 2027 yıl sonu hedefini 8.300 olarak belirledi",
    "kaynak": "Paratic",
    "kategori": "makro",
@@ -8424,42 +8683,6 @@
    "sembol": "",
    "link": "https://paratic.com/citigroup-sp-500-icin-2027-yil-sonu-hedefini-8-300-olarak-belirledi/",
    "yayin_tarihi": "2026-12-03T06:31:08+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "PayPal officer Ratinder Paul Singh Bedi sells $50,598 in stock",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/insider-trading-news/paypal-officer-ratinder-paul-singh-bedi-sells-50598-in-stock-93CH-5063399",
-   "yayin_tarihi": "2026-12-03T06:30:57+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "CaliberCos director Jerome Alan Reid Jr. buys $11,593 in stock",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/insider-trading-news/calibercos-director-jerome-alan-reid-jr-buys-11593-in-stock-93CH-5063398",
-   "yayin_tarihi": "2026-12-03T06:30:55+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "Dolar/TL'de son durum ne? 3 Aralık 2026 Euro ve döviz fiyatları…",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/dolartlde-son-durum-ne-3-aralik-2026-euro-ve-doviz-fiyatlari-pkh2-3796364",
-   "yayin_tarihi": "2026-12-03T06:30:01+00:00",
    "tarih": "2026-12-03"
   },
   {
@@ -8523,6 +8746,30 @@
    "tarih": "2026-12-03"
   },
   {
+   "baslik": "KAP *** KAMUYU AYDINLATMA PLATFORMU *** A1YEN,BIH,GOLTS,GRNYO,ICUGS,KRSTL,PGH,PHN,SAHOL,SKYLP *** Kamuyu Aydınlatma Platformu Duyurusu - Yeni Şafak",
+   "kaynak": "Google News · KAP",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZENleFRWRzJ2YWtGckNIRUwzTGZFQWFOT0RIcjh1WUpoVnR2b2hBbGtZZTU4TVR5NkdlaEtoekY3U0Q2cUJNbU9FZXhHaktqU1FxdjJBRlQ2b0VnQm1MZFpkdDJfRVhLbi1feDBjY1JWazJsN0VudGpiMU9fRUxFN1VfMGJSWEpyZkVrTEZUd05fX21iM1NsODZkblVQVHAyLThLLVhtbXpWTmJNTXNWMURWZXlBbURTSFpmZm9vcVNZaUMyQWdUV1NzSEhESk5JVGZ5b29rNFZ0X1k0ellMa1Q5dVJnZVBKSl9SV3M0UTlPeTdPSEVwcWhtZ2lyQQ?oc=5",
+   "yayin_tarihi": "2026-12-03T06:01:00+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
+   "baslik": "Borsa İstanbul Şirket Haberleri (3 Aralık) - Borsa Gundem",
+   "kaynak": "Google News · TR Borsa",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mZDRVVUJaNDA0Q01IZklON0x2ZC0xZlNfR2JqU0s2RVhBU2pid19oMmdGTFg0bEtPQmp5UDVSRjZqUkhsYkxwMXFYaVFpbF96VFhpOU5hU1NHYUFxbHZvSTFtMW5rbXVybDBGdDhKdUFJWTBqNHRuUDhWS1NZQQ?oc=5",
+   "yayin_tarihi": "2026-12-03T05:55:00+00:00",
+   "tarih": "2026-12-03"
+  },
+  {
    "baslik": "Petrolde Hürmüz gerginliği",
    "kaynak": "Bloomberg HT",
    "kategori": "bist",
@@ -8544,18 +8791,6 @@
    "sembol": "",
    "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
    "yayin_tarihi": "2026-12-03T05:47:02+00:00",
-   "tarih": "2026-12-03"
-  },
-  {
-   "baslik": "Altında yön aşağı, önce 3600 sonra 3500 dolar izlenecek",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/altinda-yon-asagi-once-3600-sonra-3500-dolar-izlenecek/",
-   "yayin_tarihi": "2026-12-03T05:46:43+00:00",
    "tarih": "2026-12-03"
   },
   {
@@ -8775,6 +9010,18 @@
    "tarih": "2026-12-02"
   },
   {
+   "baslik": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "negatif",
+   "etiket": "🔴 Negatif",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "yayin_tarihi": "2026-12-02T22:41:51+00:00",
+   "tarih": "2026-12-02"
+  },
+  {
    "baslik": "Resmi Gazete yayımlandı: Vergi borçlarına 72 aya kadar taksit imkanı",
    "kaynak": "Habertürk",
    "kategori": "makro",
@@ -8811,27 +9058,15 @@
    "tarih": "2026-12-02"
   },
   {
-   "baslik": "Kamu alacaklarında yeni taksit düzenlemesi",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/kamu-alacaklarinda-yeni-taksit-duzenlemesi-3796356",
-   "yayin_tarihi": "2026-12-02T21:17:26+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-   "kaynak": "CNBC Dünya",
+   "baslik": "FX Market Summary: 10Y Yields Above 5%, USD/JPY Breaks 160 - FinanceFeeds",
+   "kaynak": "Google News · Global",
    "kategori": "global",
    "dil": "en",
    "yon": "notr",
    "etiket": "⚪ Nötr",
    "sembol": "",
-   "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-   "yayin_tarihi": "2026-12-02T20:08:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUUtWVN6TkRRM2JFOEc0WHFLZDdCbS1QUHRyYllRWjByUTkzM0RrMGFzS0FwaUp5a2FaQjh5OVBRcFA2NW1KeEhnRTNCTzVOWFFKV2JyMlpFanNoOVU5X3pZT2hjNzdERldudUotX1JDanNDUlM4QVUzSXFyQlVCYWdNdDNXdlgyQzkxRWhERmM2TlRDNGlYS0gxMnBhSkVMWUkzdjNtc3lwQ2ZLTDBoUHJWdXAtWko4Z05JbjZUaUUwNzViS3FfZlFsM2kxaFE?oc=5",
+   "yayin_tarihi": "2026-12-02T21:02:09+00:00",
    "tarih": "2026-12-02"
   },
   {
@@ -8844,30 +9079,6 @@
    "sembol": "",
    "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
    "yayin_tarihi": "2026-12-02T20:02:19+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "BofA’dan borsada 1 milyar TL’lik satış: THYAO ilk sırada",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/bofadan-borsada-1-milyar-tllik-satis-thyao-ilk-sirada/",
-   "yayin_tarihi": "2026-12-02T19:55:14+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "BofA’dan Akbank’ta (AKBNK) 610,7 milyon TL’lik alım",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/bofadan-akbankta-akbnk-610-milyon-tllik-alim/",
-   "yayin_tarihi": "2026-12-02T19:45:07+00:00",
    "tarih": "2026-12-02"
   },
   {
@@ -8895,18 +9106,6 @@
    "tarih": "2026-12-02"
   },
   {
-   "baslik": "Oyak Çimento’da (OYAKC) 0,4 TL temettü için tarih belli oldu",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "pozitif",
-   "etiket": "🟢 Pozitif",
-   "sembol": "",
-   "link": "https://paratic.com/oyak-cimentoda-oyakc-04-tl-temettu-icin-tarih-belli-oldu/",
-   "yayin_tarihi": "2026-12-02T19:23:58+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
    "baslik": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
    "kaynak": "CNBC Ekonomi",
    "kategori": "makro",
@@ -8916,30 +9115,6 @@
    "sembol": "",
    "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
    "yayin_tarihi": "2026-12-02T19:07:17+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "FROTO ve DOAS dahil 5 hisse için hedef fiyat",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/froto-ve-doas-dahil-5-hisse-icin-hedef-fiyat/",
-   "yayin_tarihi": "2026-12-02T19:04:46+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "Işıkhan 2027 asgari ücrette yol haritasını açıkladı",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/isikhan-2027-asgari-ucrette-yol-haritasini-acikladi/",
-   "yayin_tarihi": "2026-12-02T18:01:53+00:00",
    "tarih": "2026-12-02"
   },
   {
@@ -9003,54 +9178,6 @@
    "tarih": "2026-12-02"
   },
   {
-   "baslik": "KAP *** BORSA İSTANBUL A.Ş. *** DNYVA *** Borsa İstanbul A.Ş. Duyurusu - GZT",
-   "kaynak": "Google News · KAP",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmJsU1NYaW1BUzVqOV9XaU1PLUxPaUdmT1ZTTUhCamJhR2tXSlJ2RUNBRXpJelJLTURuajhhc0ZRb1pWZzFYZTRWdGJJY0t6NDhZNkJmTjBKZExFZk90T3BHdWZHTFYyNGV5UnZqNENjeGstaGxlRnRBdDh1bWlFb294eGRtdzVpaVlLa1lyelA2ZGVSaGdWYnNqVTFqTkJ2OVZvNFVQZw?oc=5",
-   "yayin_tarihi": "2026-12-02T15:19:00+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "Engelliler gününe özel proje",
-   "kaynak": "Habertürk",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.haberturk.com/ekonomi/turk-telekomdan-dunya-engelliler-gunune-ozel-hediye-10-gb-mobil-internet--3931877",
-   "yayin_tarihi": "2026-12-02T15:15:43+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "BPG İnşaat'tan Manisa'da ikinci proje hamlesi",
-   "kaynak": "Habertürk",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.haberturk.com/ekonomi/bgp-insaat-tan-manisa-da-ikinci-proje-hamlesi-3931854",
-   "yayin_tarihi": "2026-12-02T14:26:44+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "Turkcell'e CDP'den çifte A notu",
-   "kaynak": "Habertürk",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.haberturk.com/ekonomi/iklim-degisikligi-ve-su-guvenligi-alanlarinda-cevresel-basari-3931844",
-   "yayin_tarihi": "2026-12-02T13:24:14+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
    "baslik": "Örnek Bir Doğa Koruma Çalışması",
    "kaynak": "Fortune TR",
    "kategori": "makro",
@@ -9108,18 +9235,6 @@
    "sembol": "",
    "link": "https://www.fortuneturkey.com/warren-buffett-hayatini-kaybetti",
    "yayin_tarihi": "2026-12-02T06:31:10+00:00",
-   "tarih": "2026-12-02"
-  },
-  {
-   "baslik": "KAP duyurusu - hibya.com",
-   "kaynak": "Google News · KAP",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5SzlzYnpYY3J4Mjk2WHRES3VPcVk0dFVNVmppOUJHdGdqcGEycVFkRXRjYXhKQWdEN3FpcHBzZkxGZ3BWckNaTFFCTTMtZm8?oc=5",
-   "yayin_tarihi": "2026-12-02T06:08:51+00:00",
    "tarih": "2026-12-02"
   },
   {
@@ -9219,6 +9334,18 @@
    "tarih": "2026-12-01"
   },
   {
+   "baslik": "KAP *** MERKEZİ KAYIT KURULUŞU A.Ş. *** ALNUS *** Merkezi Kayıt Kuruluşu A.Ş. Duyurusu - Yeni Şafak",
+   "kaynak": "Google News · KAP",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYVZrRWNVU1VBSmtoTUwxWGZsaFZUOUNXUWdmQkU1QXJUTlpwRmtZU3o2d0VfWENhVTUtQk0ta0RWN3ZWLUttM0dtY3RNSDZDYXd6NXpLbEJJb05kZEF4ZlRjczRNTVFwTDhkV3dmSkhrMmlEcVZ1ZDVKQ01FY0d2NGVRU3EtQV9IQTFNeWhOT3lYUG9MU0tiUUloczIwY2dIVDhYcU1tSmZXb2FrTzFmUDZnTEhfRm5wZE5FNFZid1hhemtR?oc=5",
+   "yayin_tarihi": "2026-12-01T14:41:00+00:00",
+   "tarih": "2026-12-01"
+  },
+  {
    "baslik": "GE Gains From Solid Traction in Commercial Engines Unit: Will It Last?",
    "kaynak": "Zacks",
    "kategori": "bist",
@@ -9240,30 +9367,6 @@
    "sembol": "",
    "link": "https://www.fortuneturkey.com/burcu-bree-manay-abdde-kurdugu-manay-cpayi-50-eyalete-tasidi",
    "yayin_tarihi": "2026-12-01T12:26:44+00:00",
-   "tarih": "2026-12-01"
-  },
-  {
-   "baslik": "Güven İnşa Olurken Tüketiciler Yapay Zekâya Daha Fazla Yetki Vermeye Hazır",
-   "kaynak": "Fortune TR",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.fortuneturkey.com/guven-insa-olurken-tuketiciler-yapay-zekaya-daha-fazla-yetki-vermeye-hazir",
-   "yayin_tarihi": "2026-12-01T12:23:50+00:00",
-   "tarih": "2026-12-01"
-  },
-  {
-   "baslik": "Borsa İstanbul'da \"yukarı yönde\" devre kesici 6 yıl sonra geri döndü - Anadolu Ajansı",
-   "kaynak": "Google News · TR Borsa",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOE1PWVlsRlBxYjVZSWNBdlBzU0liX2VsYzUxaTNsdGlsczN1X3E0Ri1rMTlDRm5XdTNXSFd1TEQwMHl6UHNMZENkODhTT0JUVVpGdlhXb1VZby1Gb001VjVFYnVwaVMySHRtVDR6eE5TbG12QWdETUhtZVdIWGo2amZaQkFLb25RR1Y3V0h2dWY0TlpaR2JocXVicnRocS1qc01pZmYta1Rfdzg?oc=5",
-   "yayin_tarihi": "2026-12-01T08:43:58+00:00",
    "tarih": "2026-12-01"
   },
   {
@@ -9303,18 +9406,6 @@
    "tarih": "2026-12-01"
   },
   {
-   "baslik": "KAP *** KAMUYU AYDINLATMA PLATFORMU *** DAGI,HEDEF *** Kamuyu Aydınlatma Platformu Duyurusu - GZT",
-   "kaynak": "Google News · KAP",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2RHczJSdFppMmd3dGM1NG5CTGZzMzkwNlVMeVpDd2Q3QkQ5SkpjRjNSd0ZhNkZNNXdmWi1UODNCV2J2Z191dUg1aFRzblBlcy1zNU9XYzRFQ0p3TkxrT1BzcmZsM1otYWpIb1pVcEc4Z2ZYU2lNWHB1SHpsS0tEZEZGbmlMRWZ1NGExQXoyWmRhbGNrVDZwWnRDQXpvekhISTJiM3dIMGxUUlVvdmEyc29DVmlyeUFmcUNDLXFVUWt0MlV2aW9Z?oc=5",
-   "yayin_tarihi": "2026-12-01T06:08:00+00:00",
-   "tarih": "2026-12-01"
-  },
-  {
    "baslik": "Borsa İstanbul'da altın ve gümüş işlemlerine yeni düzenleme - Habertürk",
    "kaynak": "Google News · TR Borsa",
    "kategori": "bist",
@@ -9351,15 +9442,15 @@
    "tarih": "2026-11-30"
   },
   {
-   "baslik": "Borsa İstanbul pay piyasasında yukarı devre kesici 1 Aralık'tan yüzde 5'le başlıyor - Son Dakika",
+   "baslik": "Borsa İstanbul'da 6 yıl sonra gelen karar! Bugün başlıyor - Haberler",
    "kaynak": "Google News · TR Borsa",
    "kategori": "bist",
    "dil": "tr",
    "yon": "notr",
    "etiket": "⚪ Nötr",
    "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1hsYkNKU1BiOWJjZ0FUQ2ZPblpNS0NBNGtkQXBiWExRaU5PdVZhVjlkYWxpUlk0WjdsZWZ0OGtnSFdJV1VOY3J2a05BVDVaeGYwdTAtYnc1WXliRC14Smhla01WTEFVb0JXY0RtOTNCcXNQRTBuMkRZX2VITWFFazRnb0VLTGRPZ0VvTDRINndqaktIbUJXQmw1TjJ3WG16QkHSAZwBQVVfeXFMT3pCVXJUVGJVeWVkUlVkN1VlTGZQakxFM2w2blB3V2tlU0xOTkFHMFUtRW5WdzhFc0Z5aWxudVZhckNtSVNCNS1MbzJkeDZyNHBBNGdUQ0hQWU9aT3MwOF9lbm90dlItZjRtTV9XQXZBbExzZ05CNGh6aVpZOVJMLXYwcGtGclhkSEhTTHlUMUcwTER0cExacTBNMlcw?oc=5",
-   "yayin_tarihi": "2026-11-30T22:18:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWRFS3RGeGotQjNPSDQ0VFFGSENXdzg1akpBaFBFMFo4bElQUWJfS2MyR2dYZkxvSWxOQTltazNzMUlYOE5oZVFTV0ktb0s0b3A5Y0F2Wlp5VUlnMUNTMG4xMGVXM1k4dTVleEZ0ZXY2YzlRUUdydE5EeGFpSDdIVkk4ZXA2aEpMeE9DZHdTVXk0UFBmMWI3NFpLa9IBlgFBVV95cUxQN1dwZkN4U1IzMVQzRFI4blVQWlZtUXpFdDN2eTNkMGVQT1dFZUpRZTdDSGZlc0xSSjFHeVZjcXJNcE1zSjBDNl85cjJaODR4a3BKSHNlMXg1Vmx1ZDJZdVRoaGluT0xoRDRsNFhMN3NUcW5xRVV3M3pma2s4NkJuWWR4a2VEZjhjOXAwTXJWVGszMm4wZXc?oc=5",
+   "yayin_tarihi": "2026-11-30T22:15:32+00:00",
    "tarih": "2026-11-30"
   },
   {
@@ -11176,37 +11267,37 @@
   {
    "sektor": "Industrials",
    "hisse_sayisi": 22,
-   "ort_skor": -0.86,
-   "al": 1,
-   "sat": 8
+   "ort_skor": 0.0,
+   "al": 2,
+   "sat": 2
   },
   {
    "sektor": "Basic Materials",
    "hisse_sayisi": 17,
-   "ort_skor": -0.94,
+   "ort_skor": -1.0,
    "al": 1,
-   "sat": 7
+   "sat": 6
   },
   {
    "sektor": "Financial Services",
    "hisse_sayisi": 14,
-   "ort_skor": -1.71,
+   "ort_skor": -1.79,
    "al": 1,
    "sat": 10
   },
   {
    "sektor": "Consumer Cyclical",
    "hisse_sayisi": 11,
-   "ort_skor": -1.18,
+   "ort_skor": -1.91,
    "al": 0,
    "sat": 5
   },
   {
    "sektor": "Consumer Defensive",
    "hisse_sayisi": 10,
-   "ort_skor": -2.3,
+   "ort_skor": -1.7,
    "al": 1,
-   "sat": 7
+   "sat": 5
   },
   {
    "sektor": "Utilities",
@@ -11220,28 +11311,28 @@
    "hisse_sayisi": 5,
    "ort_skor": -0.6,
    "al": 0,
-   "sat": 2
+   "sat": 1
   },
   {
    "sektor": "Real Estate",
    "hisse_sayisi": 4,
-   "ort_skor": -1.25,
+   "ort_skor": -2.0,
    "al": 0,
    "sat": 2
   },
   {
    "sektor": "Communication Services",
    "hisse_sayisi": 4,
-   "ort_skor": -2.5,
+   "ort_skor": -3.25,
    "al": 0,
-   "sat": 3
+   "sat": 4
   },
   {
    "sektor": "Healthcare",
    "hisse_sayisi": 3,
-   "ort_skor": -0.67,
+   "ort_skor": -0.33,
    "al": 0,
-   "sat": 1
+   "sat": 0
   },
   {
    "sektor": "Energy",
@@ -11254,8 +11345,8 @@
  "temel_analiz": [
   {
    "sembol": "AKBNK",
-   "fk": 4.9,
-   "pddd": 0.96,
+   "fk": 4.8,
+   "pddd": 0.95,
    "temettu": 3.6,
    "skor": 5
   },
@@ -11274,20 +11365,6 @@
    "skor": 4
   },
   {
-   "sembol": "DOHOL",
-   "fk": 4.9,
-   "pddd": 0.39,
-   "temettu": null,
-   "skor": 4
-  },
-  {
-   "sembol": "AKSA",
-   "fk": 9.9,
-   "pddd": 1.05,
-   "temettu": 5.5,
-   "skor": 3
-  },
-  {
    "sembol": "ALARK",
    "fk": 7.1,
    "pddd": 0.45,
@@ -11296,15 +11373,15 @@
   },
   {
    "sembol": "AEFES",
-   "fk": 9.6,
+   "fk": 9.5,
    "pddd": 0.63,
    "temettu": 2.2,
    "skor": 3
   },
   {
    "sembol": "CWENE",
-   "fk": 9.7,
-   "pddd": 0.92,
+   "fk": 9.8,
+   "pddd": 0.93,
    "temettu": null,
    "skor": 3
   },
@@ -11316,9 +11393,16 @@
    "skor": 3
   },
   {
+   "sembol": "DOHOL",
+   "fk": 5.0,
+   "pddd": 0.39,
+   "temettu": null,
+   "skor": 3
+  },
+  {
    "sembol": "DOAS",
-   "fk": 170.0,
-   "pddd": 0.33,
+   "fk": 176.2,
+   "pddd": 0.32,
    "temettu": 25.9,
    "skor": 3
   },
@@ -11337,6 +11421,13 @@
    "skor": 3
   },
   {
+   "sembol": "AKSA",
+   "fk": 10.0,
+   "pddd": 1.06,
+   "temettu": 5.5,
+   "skor": 2
+  },
+  {
    "sembol": "ARCLK",
    "fk": null,
    "pddd": 0.58,
@@ -11353,7 +11444,7 @@
   {
    "sembol": "BSOKE",
    "fk": null,
-   "pddd": 0.65,
+   "pddd": 0.74,
    "temettu": null,
    "skor": 2
   }
@@ -11366,8 +11457,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 109.2,
-    "guncel": 109.2,
-    "getiri": 0.0
+    "guncel": 109.0,
+    "getiri": -0.2
    },
    {
     "tarih": "2026-12-03",
@@ -11375,8 +11466,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 670.5,
-    "guncel": 670.5,
-    "getiri": 0.0
+    "guncel": 672.0,
+    "getiri": 0.2
    },
    {
     "tarih": "2026-12-03",
@@ -11384,8 +11475,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 14.9,
-    "guncel": 14.9,
-    "getiri": 0.0
+    "guncel": 14.98,
+    "getiri": 0.5
    },
    {
     "tarih": "2026-12-03",
@@ -11393,8 +11484,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 8.32,
-    "guncel": 8.32,
-    "getiri": 0.0
+    "guncel": 9.04,
+    "getiri": 8.7
    },
    {
     "tarih": "2026-12-03",
@@ -11402,8 +11493,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 82.65,
-    "guncel": 82.65,
-    "getiri": 0.0
+    "guncel": 83.45,
+    "getiri": 1.0
    },
    {
     "tarih": "2026-12-02",
@@ -11411,8 +11502,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 109.2,
-    "guncel": 109.2,
-    "getiri": 0.0
+    "guncel": 109.0,
+    "getiri": -0.2
    },
    {
     "tarih": "2026-12-02",
@@ -11420,8 +11511,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 670.5,
-    "guncel": 670.5,
-    "getiri": 0.0
+    "guncel": 672.0,
+    "getiri": 0.2
    },
    {
     "tarih": "2026-12-02",
@@ -11429,8 +11520,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 14.9,
-    "guncel": 14.9,
-    "getiri": 0.0
+    "guncel": 14.98,
+    "getiri": 0.5
    },
    {
     "tarih": "2026-12-02",
@@ -11438,8 +11529,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 8.32,
-    "guncel": 8.32,
-    "getiri": 0.0
+    "guncel": 9.04,
+    "getiri": 8.7
    },
    {
     "tarih": "2026-12-02",
@@ -11447,8 +11538,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 82.65,
-    "guncel": 82.65,
-    "getiri": 0.0
+    "guncel": 83.45,
+    "getiri": 1.0
    },
    {
     "tarih": "2026-12-01",
@@ -11456,8 +11547,8 @@
     "sinyal": "AL",
     "skor": 4,
     "giris": 109.0,
-    "guncel": 109.2,
-    "getiri": 0.2
+    "guncel": 109.0,
+    "getiri": 0.0
    },
    {
     "tarih": "2026-12-01",
@@ -11465,8 +11556,8 @@
     "sinyal": "AL",
     "skor": 4,
     "giris": 695.0,
-    "guncel": 670.5,
-    "getiri": -3.5
+    "guncel": 672.0,
+    "getiri": -3.3
    },
    {
     "tarih": "2026-12-01",
@@ -11474,8 +11565,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 6.23,
-    "guncel": 5.61,
-    "getiri": -10.0
+    "guncel": 5.82,
+    "getiri": -6.6
    },
    {
     "tarih": "2026-12-01",
@@ -11483,8 +11574,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 80.25,
-    "guncel": 82.65,
-    "getiri": 3.0
+    "guncel": 83.45,
+    "getiri": 4.0
    },
    {
     "tarih": "2026-12-01",
@@ -11492,8 +11583,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 14.76,
-    "guncel": 14.9,
-    "getiri": 0.9
+    "guncel": 14.98,
+    "getiri": 1.5
    },
    {
     "tarih": "2026-12-01",
@@ -11501,8 +11592,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 8.12,
-    "guncel": 8.32,
-    "getiri": 2.5
+    "guncel": 9.04,
+    "getiri": 11.3
    },
    {
     "tarih": "2026-12-01",
@@ -11510,8 +11601,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 255.5,
-    "guncel": 248.0,
-    "getiri": -2.9
+    "guncel": 245.8,
+    "getiri": -3.8
    },
    {
     "tarih": "2026-12-01",
@@ -11519,8 +11610,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 20.88,
-    "guncel": 20.12,
-    "getiri": -3.6
+    "guncel": 20.32,
+    "getiri": -2.7
    },
    {
     "tarih": "2026-11-30",
@@ -11528,8 +11619,8 @@
     "sinyal": "AL",
     "skor": 5,
     "giris": 673.5,
-    "guncel": 670.5,
-    "getiri": -0.4
+    "guncel": 672.0,
+    "getiri": -0.2
    },
    {
     "tarih": "2026-11-30",
@@ -11537,8 +11628,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 6.92,
-    "guncel": 5.61,
-    "getiri": -18.9
+    "guncel": 5.82,
+    "getiri": -15.9
    },
    {
     "tarih": "2026-11-30",
@@ -11546,8 +11637,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 18.99,
-    "guncel": 20.12,
-    "getiri": 6.0
+    "guncel": 20.32,
+    "getiri": 7.0
    },
    {
     "tarih": "2026-11-30",
@@ -11555,8 +11646,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 252.5,
-    "guncel": 248.0,
-    "getiri": -1.8
+    "guncel": 245.8,
+    "getiri": -2.7
    },
    {
     "tarih": "2026-11-30",
@@ -11564,8 +11655,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 14.57,
-    "guncel": 14.9,
-    "getiri": 2.3
+    "guncel": 14.98,
+    "getiri": 2.8
    },
    {
     "tarih": "2026-11-27",
@@ -11573,8 +11664,8 @@
     "sinyal": "AL",
     "skor": 5,
     "giris": 105.2,
-    "guncel": 109.2,
-    "getiri": 3.8
+    "guncel": 109.0,
+    "getiri": 3.6
    },
    {
     "tarih": "2026-11-27",
@@ -11582,8 +11673,8 @@
     "sinyal": "AL",
     "skor": 4,
     "giris": 668.5,
-    "guncel": 670.5,
-    "getiri": 0.3
+    "guncel": 672.0,
+    "getiri": 0.5
    },
    {
     "tarih": "2026-11-27",
@@ -11591,8 +11682,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 8.01,
-    "guncel": 8.32,
-    "getiri": 3.9
+    "guncel": 9.04,
+    "getiri": 12.9
    },
    {
     "tarih": "2026-11-27",
@@ -11600,8 +11691,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 11.42,
-    "guncel": 10.54,
-    "getiri": -7.7
+    "guncel": 10.61,
+    "getiri": -7.1
    },
    {
     "tarih": "2026-11-27",
@@ -11609,8 +11700,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 19.05,
-    "guncel": 20.12,
-    "getiri": 5.6
+    "guncel": 20.32,
+    "getiri": 6.7
    },
    {
     "tarih": "2026-11-27",
@@ -11618,8 +11709,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 14.36,
-    "guncel": 14.9,
-    "getiri": 3.8
+    "guncel": 14.98,
+    "getiri": 4.3
    },
    {
     "tarih": "2026-11-26",
@@ -11627,8 +11718,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 18.6,
-    "guncel": 20.12,
-    "getiri": 8.2
+    "guncel": 20.32,
+    "getiri": 9.2
    },
    {
     "tarih": "2026-11-26",
@@ -11636,8 +11727,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 11.5,
-    "guncel": 10.54,
-    "getiri": -8.3
+    "guncel": 10.61,
+    "getiri": -7.7
    },
    {
     "tarih": "2026-11-26",
@@ -11645,8 +11736,8 @@
     "sinyal": "DİKKAT_AL",
     "skor": 2,
     "giris": 14.07,
-    "guncel": 14.9,
-    "getiri": 5.9
+    "guncel": 14.98,
+    "getiri": 6.5
    },
    {
     "tarih": "2026-11-25",
@@ -11654,96 +11745,91 @@
     "sinyal": "DİKKAT_AL",
     "skor": 3,
     "giris": 11.12,
-    "guncel": 10.54,
-    "getiri": -5.2
+    "guncel": 10.61,
+    "getiri": -4.6
    }
   ],
-  "basari_orani": 39,
+  "basari_orani": 61,
   "toplam": 33,
-  "pozitif": 13
+  "pozitif": 20
  },
  "gece_analizi": {
-  "tarih": "03.12.2026 07:06",
+  "tarih": "03.12.2026 07:50",
   "guclu_al": [
    {
     "sembol": "ALARK",
-    "skor": 3,
-    "fiyat": 109.2
+    "skor": 4,
+    "fiyat": 109.0
+   },
+   {
+    "sembol": "ENERY",
+    "skor": 4,
+    "fiyat": 14.98
    },
    {
     "sembol": "BRSAN",
     "skor": 3,
-    "fiyat": 670.5
-   },
-   {
-    "sembol": "ENERY",
-    "skor": 3,
-    "fiyat": 14.9
+    "fiyat": 672.0
    },
    {
     "sembol": "KTLEV",
     "skor": 3,
-    "fiyat": 8.32
+    "fiyat": 9.04
+   },
+   {
+    "sembol": "TAVHL",
+    "skor": 3,
+    "fiyat": 304.5
    }
   ],
   "zayif_sat": [
    {
-    "sembol": "BALSU",
+    "sembol": "AKSEN",
     "skor": -5,
-    "fiyat": 6.0
+    "fiyat": 61.95
+   },
+   {
+    "sembol": "EKGYO",
+    "skor": -5,
+    "fiyat": 15.85
    },
    {
     "sembol": "ESEN",
     "skor": -5,
-    "fiyat": 1.78
+    "fiyat": 1.8
    },
    {
-    "sembol": "EKGYO",
+    "sembol": "BTCIM",
     "skor": -4,
-    "fiyat": 15.86
+    "fiyat": 1.62
    },
    {
-    "sembol": "AKBNK",
-    "skor": -3,
-    "fiyat": 60.7
-   },
-   {
-    "sembol": "AKSEN",
-    "skor": -3,
-    "fiyat": 61.85
+    "sembol": "FENER",
+    "skor": -4,
+    "fiyat": 1.82
    }
   ],
   "squeeze": [],
   "asiri_satim": [
-   {
-    "sembol": "DSTKF",
-    "fiyat": 91.95,
-    "rsi": 27.8
-   },
-   {
-    "sembol": "IEYHO",
-    "fiyat": 9.98,
-    "rsi": 29.1
-   },
    {
     "sembol": "RALYH",
     "fiyat": 4.26,
     "rsi": 13.1
    },
    {
-    "sembol": "TURSG",
-    "fiyat": 2.75,
-    "rsi": 25.6
-   },
-   {
     "sembol": "MAGEN",
-    "fiyat": 2.87,
-    "rsi": 23.9
+    "fiyat": 2.82,
+    "rsi": 23.7
    },
    {
     "sembol": "SOKM",
-    "fiyat": 36.66,
-    "rsi": 18.7
+    "fiyat": 36.96,
+    "rsi": 20.6
+   },
+   {
+    "sembol": "TURSG",
+    "fiyat": 2.76,
+    "rsi": 26.2
    }
   ],
   "yarin_yuksek_onem": []
@@ -11752,167 +11838,179 @@
   "mss_yukari": [
    {
     "sembol": "AKSA",
-    "fiyat": 10.54,
+    "fiyat": 10.61,
     "seviye": 11.3,
-    "aciklama": "4 bar önce kapanış (11.50) son swing yükseğini (11.30) kırdı → yapı yukarı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (11.50) son swing yükseğini (11.30) kırdı → yapı yukarı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "CCOLA",
+    "fiyat": 83.45,
+    "seviye": 83.3,
+    "aciklama": "0 bar önce kapanış (83.45) son swing yükseğini (83.30) kırdı → yapı yukarı döndü (MSS/BOS)"
    },
    {
     "sembol": "CWENE",
-    "fiyat": 20.12,
+    "fiyat": 20.32,
     "seviye": 18.72,
-    "aciklama": "3 bar önce kapanış (19.05) son swing yükseğini (18.72) kırdı → yapı yukarı döndü (MSS/BOS)"
+    "aciklama": "4 bar önce kapanış (19.05) son swing yükseğini (18.72) kırdı → yapı yukarı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "ENERY",
+    "fiyat": 14.98,
+    "seviye": 14.95,
+    "aciklama": "0 bar önce kapanış (14.98) son swing yükseğini (14.95) kırdı → yapı yukarı döndü (MSS/BOS)"
    },
    {
     "sembol": "QUAGR",
-    "fiyat": 1.85,
+    "fiyat": 1.84,
     "seviye": 1.74,
-    "aciklama": "0 bar önce kapanış (1.85) son swing yükseğini (1.74) kırdı → yapı yukarı döndü (MSS/BOS)"
+    "aciklama": "1 bar önce kapanış (1.85) son swing yükseğini (1.74) kırdı → yapı yukarı döndü (MSS/BOS)"
    },
    {
     "sembol": "TOASO",
-    "fiyat": 248.0,
+    "fiyat": 245.8,
     "seviye": 232.0,
-    "aciklama": "5 bar önce kapanış (232.80) son swing yükseğini (232.00) kırdı → yapı yukarı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (244.80) son swing yükseğini (232.00) kırdı → yapı yukarı döndü (MSS/BOS)"
    }
   ],
   "mss_asagi": [
    {
     "sembol": "AKBNK",
-    "fiyat": 60.7,
+    "fiyat": 60.45,
     "seviye": 60.4,
-    "aciklama": "3 bar önce kapanış (59.95) son swing dibini (60.40) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "4 bar önce kapanış (59.95) son swing dibini (60.40) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "ANSGR",
-    "fiyat": 20.9,
+    "fiyat": 20.98,
     "seviye": 21.48,
-    "aciklama": "5 bar önce kapanış (21.06) son swing dibini (21.48) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (20.72) son swing dibini (21.48) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "AEFES",
-    "fiyat": 15.24,
+    "fiyat": 15.32,
     "seviye": 15.35,
-    "aciklama": "5 bar önce kapanış (14.62) son swing dibini (15.35) kırdı → yapı aşağı döndü (MSS/BOS)"
-   },
-   {
-    "sembol": "ARCLK",
-    "fiyat": 62.55,
-    "seviye": 65.8,
-    "aciklama": "5 bar önce kapanış (60.00) son swing dibini (65.80) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (15.04) son swing dibini (15.35) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "BRYAT",
-    "fiyat": 1190.0,
-    "seviye": 1218.0,
-    "aciklama": "5 bar önce kapanış (1109.00) son swing dibini (1218.00) kırdı → yapı aşağı döndü (MSS/BOS)"
-   },
-   {
-    "sembol": "CANTE",
-    "fiyat": 0.88,
-    "seviye": 0.95,
-    "aciklama": "5 bar önce kapanış (0.88) son swing dibini (0.95) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "fiyat": 1185.0,
+    "seviye": 1159.0,
+    "aciklama": "5 bar önce kapanış (1122.00) son swing dibini (1159.00) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "DOHOL",
-    "fiyat": 15.44,
+    "fiyat": 15.69,
     "seviye": 15.64,
-    "aciklama": "5 bar önce kapanış (14.89) son swing dibini (15.64) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (14.98) son swing dibini (15.64) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
-    "sembol": "ENJSA",
-    "fiyat": 109.6,
-    "seviye": 105.5,
-    "aciklama": "5 bar önce kapanış (104.80) son swing dibini (105.50) kırdı → yapı aşağı döndü (MSS/BOS)"
-   },
-   {
-    "sembol": "EREGL",
-    "fiyat": 30.3,
-    "seviye": 29.16,
-    "aciklama": "5 bar önce kapanış (28.68) son swing dibini (29.16) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "sembol": "DOAS",
+    "fiyat": 114.6,
+    "seviye": 125.8,
+    "aciklama": "5 bar önce kapanış (111.60) son swing dibini (125.80) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "EUPWR",
-    "fiyat": 31.98,
+    "fiyat": 32.54,
     "seviye": 34.78,
-    "aciklama": "5 bar önce kapanış (29.74) son swing dibini (34.78) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (30.66) son swing dibini (34.78) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "FENER",
-    "fiyat": 1.84,
+    "fiyat": 1.82,
     "seviye": 2.01,
-    "aciklama": "5 bar önce kapanış (1.90) son swing dibini (2.01) kırdı → yapı aşağı döndü (MSS/BOS)"
-   },
-   {
-    "sembol": "GESAN",
-    "fiyat": 31.68,
-    "seviye": 31.62,
-    "aciklama": "5 bar önce kapanış (29.72) son swing dibini (31.62) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (1.91) son swing dibini (2.01) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "GRSEL",
-    "fiyat": 231.9,
+    "fiyat": 231.3,
     "seviye": 232.2,
-    "aciklama": "0 bar önce kapanış (231.90) son swing dibini (232.20) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "1 bar önce kapanış (231.90) son swing dibini (232.20) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "SAHOL",
-    "fiyat": 78.45,
+    "fiyat": 78.6,
     "seviye": 80.2,
-    "aciklama": "5 bar önce kapanış (74.10) son swing dibini (80.20) kırdı → yapı aşağı döndü (MSS/BOS)"
-   },
-   {
-    "sembol": "HEKTS",
-    "fiyat": 1.47,
-    "seviye": 1.57,
-    "aciklama": "5 bar önce kapanış (1.43) son swing dibini (1.57) kırdı → yapı aşağı döndü (MSS/BOS)"
-   },
-   {
-    "sembol": "KRDMD",
-    "fiyat": 36.86,
-    "seviye": 35.38,
-    "aciklama": "5 bar önce kapanış (34.30) son swing dibini (35.38) kırdı → yapı aşağı döndü (MSS/BOS)"
-   },
-   {
-    "sembol": "KCHOL",
-    "fiyat": 191.0,
-    "seviye": 188.6,
-    "aciklama": "5 bar önce kapanış (182.60) son swing dibini (188.60) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (75.15) son swing dibini (80.20) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "MAGEN",
-    "fiyat": 2.87,
+    "fiyat": 2.82,
     "seviye": 3.91,
-    "aciklama": "4 bar önce kapanış (3.72) son swing dibini (3.91) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (3.72) son swing dibini (3.91) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "MAVI",
-    "fiyat": 31.18,
+    "fiyat": 31.3,
     "seviye": 34.48,
-    "aciklama": "5 bar önce kapanış (31.70) son swing dibini (34.48) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (31.60) son swing dibini (34.48) kırdı → yapı aşağı döndü (MSS/BOS)"
    },
    {
     "sembol": "MIATK",
-    "fiyat": 20.92,
+    "fiyat": 21.08,
     "seviye": 22.02,
-    "aciklama": "4 bar önce kapanış (21.78) son swing dibini (22.02) kırdı → yapı aşağı döndü (MSS/BOS)"
+    "aciklama": "5 bar önce kapanış (21.78) son swing dibini (22.02) kırdı → yapı aşağı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "MGROS",
+    "fiyat": 421.5,
+    "seviye": 407.25,
+    "aciklama": "5 bar önce kapanış (399.75) son swing dibini (407.25) kırdı → yapı aşağı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "OBAMS",
+    "fiyat": 3.12,
+    "seviye": 3.3,
+    "aciklama": "5 bar önce kapanış (3.13) son swing dibini (3.30) kırdı → yapı aşağı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "ODAS",
+    "fiyat": 3.97,
+    "seviye": 4.44,
+    "aciklama": "5 bar önce kapanış (4.03) son swing dibini (4.44) kırdı → yapı aşağı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "SASA",
+    "fiyat": 1.39,
+    "seviye": 1.39,
+    "aciklama": "1 bar önce kapanış (1.38) son swing dibini (1.39) kırdı → yapı aşağı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "SOKM",
+    "fiyat": 36.96,
+    "seviye": 53.5,
+    "aciklama": "5 bar önce kapanış (38.92) son swing dibini (53.50) kırdı → yapı aşağı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "HALKB",
+    "fiyat": 37.78,
+    "seviye": 38.68,
+    "aciklama": "5 bar önce kapanış (36.90) son swing dibini (38.68) kırdı → yapı aşağı döndü (MSS/BOS)"
+   },
+   {
+    "sembol": "TURSG",
+    "fiyat": 2.76,
+    "seviye": 3.02,
+    "aciklama": "5 bar önce kapanış (2.74) son swing dibini (3.02) kırdı → yapı aşağı döndü (MSS/BOS)"
    }
   ],
   "fvg_acik": [
    {
     "sembol": "AKSA",
     "yon": "BEARISH",
-    "alt": 11.01,
-    "ust": 11.3,
+    "alt": 10.62,
+    "ust": 10.71,
     "konum": "ALTINDA",
-    "fiyat": 10.54
+    "fiyat": 10.61
    },
    {
     "sembol": "AKSEN",
-    "yon": "BULLISH",
-    "alt": 60.7,
-    "ust": 63.25,
-    "konum": "İÇİNDE",
-    "fiyat": 61.85
+    "yon": "BEARISH",
+    "alt": 62.4,
+    "ust": 63.5,
+    "konum": "ALTINDA",
+    "fiyat": 61.95
    },
    {
     "sembol": "ALARK",
@@ -11920,7 +12018,23 @@
     "alt": 106.8,
     "ust": 108.2,
     "konum": "ÜSTÜNDE",
-    "fiyat": 109.2
+    "fiyat": 109.0
+   },
+   {
+    "sembol": "ALTNY",
+    "yon": "BULLISH",
+    "alt": 10.26,
+    "ust": 10.31,
+    "konum": "ÜSTÜNDE",
+    "fiyat": 10.38
+   },
+   {
+    "sembol": "ANSGR",
+    "yon": "BULLISH",
+    "alt": 20.82,
+    "ust": 20.86,
+    "konum": "ÜSTÜNDE",
+    "fiyat": 20.98
    },
    {
     "sembol": "ASELS",
@@ -11928,7 +12042,15 @@
     "alt": 323.75,
     "ust": 330.5,
     "konum": "ÜSTÜNDE",
-    "fiyat": 333.75
+    "fiyat": 336.75
+   },
+   {
+    "sembol": "BALSU",
+    "yon": "BEARISH",
+    "alt": 6.05,
+    "ust": 6.18,
+    "konum": "ALTINDA",
+    "fiyat": 6.04
    },
    {
     "sembol": "BTCIM",
@@ -11936,15 +12058,15 @@
     "alt": 1.72,
     "ust": 1.79,
     "konum": "ALTINDA",
-    "fiyat": 1.6
+    "fiyat": 1.62
    },
    {
     "sembol": "BSOKE",
     "yon": "BEARISH",
-    "alt": 6.24,
-    "ust": 6.92,
+    "alt": 5.89,
+    "ust": 6.23,
     "konum": "ALTINDA",
-    "fiyat": 5.61
+    "fiyat": 5.82
    },
    {
     "sembol": "BERA",
@@ -11952,23 +12074,23 @@
     "alt": 9.94,
     "ust": 10.04,
     "konum": "ALTINDA",
-    "fiyat": 9.61
+    "fiyat": 9.72
    },
    {
     "sembol": "BIMAS",
     "yon": "BULLISH",
     "alt": 366.5,
     "ust": 370.75,
-    "konum": "İÇİNDE",
-    "fiyat": 370.0
+    "konum": "ÜSTÜNDE",
+    "fiyat": 372.25
    },
    {
     "sembol": "CCOLA",
     "yon": "BULLISH",
-    "alt": 79.7,
-    "ust": 80.1,
+    "alt": 81.75,
+    "ust": 81.85,
     "konum": "ÜSTÜNDE",
-    "fiyat": 82.65
+    "fiyat": 83.45
    },
    {
     "sembol": "CVKMD",
@@ -11976,7 +12098,7 @@
     "alt": 11.27,
     "ust": 11.42,
     "konum": "ÜSTÜNDE",
-    "fiyat": 11.83
+    "fiyat": 11.8
    },
    {
     "sembol": "CWENE",
@@ -11984,7 +12106,7 @@
     "alt": 19.7,
     "ust": 19.98,
     "konum": "ÜSTÜNDE",
-    "fiyat": 20.12
+    "fiyat": 20.32
    },
    {
     "sembol": "CANTE",
@@ -11992,7 +12114,15 @@
     "alt": 0.97,
     "ust": 0.98,
     "konum": "ALTINDA",
-    "fiyat": 0.88
+    "fiyat": 0.89
+   },
+   {
+    "sembol": "DSTKF",
+    "yon": "BULLISH",
+    "alt": 83.6,
+    "ust": 89.0,
+    "konum": "ÜSTÜNDE",
+    "fiyat": 98.25
    },
    {
     "sembol": "DOHOL",
@@ -12000,7 +12130,7 @@
     "alt": 15.13,
     "ust": 15.25,
     "konum": "ÜSTÜNDE",
-    "fiyat": 15.44
+    "fiyat": 15.69
    },
    {
     "sembol": "EFOR",
@@ -12008,55 +12138,23 @@
     "alt": 10.23,
     "ust": 10.94,
     "konum": "ÜSTÜNDE",
-    "fiyat": 11.44
+    "fiyat": 11.33
    },
    {
     "sembol": "EKGYO",
     "yon": "BEARISH",
-    "alt": 16.97,
-    "ust": 17.12,
+    "alt": 15.98,
+    "ust": 16.13,
     "konum": "ALTINDA",
-    "fiyat": 15.86
+    "fiyat": 15.85
    },
    {
     "sembol": "ENERY",
     "yon": "BULLISH",
-    "alt": 14.41,
-    "ust": 14.53,
+    "alt": 14.9,
+    "ust": 14.91,
     "konum": "ÜSTÜNDE",
-    "fiyat": 14.9
-   },
-   {
-    "sembol": "ENKAI",
-    "yon": "BULLISH",
-    "alt": 79.05,
-    "ust": 80.7,
-    "konum": "ÜSTÜNDE",
-    "fiyat": 81.5
-   },
-   {
-    "sembol": "EREGL",
-    "yon": "BULLISH",
-    "alt": 29.86,
-    "ust": 30.38,
-    "konum": "İÇİNDE",
-    "fiyat": 30.3
-   },
-   {
-    "sembol": "EUPWR",
-    "yon": "BEARISH",
-    "alt": 33.48,
-    "ust": 34.48,
-    "konum": "ALTINDA",
-    "fiyat": 31.98
-   },
-   {
-    "sembol": "FENER",
-    "yon": "BEARISH",
-    "alt": 1.89,
-    "ust": 1.91,
-    "konum": "ALTINDA",
-    "fiyat": 1.84
+    "fiyat": 14.98
    }
   ],
   "ob_ici": [
@@ -12065,21 +12163,28 @@
     "yon": "BULLISH",
     "alt": 645.5,
     "ust": 672.0,
-    "fiyat": 670.5
+    "fiyat": 672.0
+   },
+   {
+    "sembol": "FROTO",
+    "yon": "BULLISH",
+    "alt": 67.55,
+    "ust": 68.8,
+    "fiyat": 68.55
    },
    {
     "sembol": "MPARK",
     "yon": "BEARISH",
     "alt": 422.0,
     "ust": 433.75,
-    "fiyat": 423.75
+    "fiyat": 425.25
    },
    {
     "sembol": "OTKAR",
     "yon": "BULLISH",
     "alt": 294.0,
     "ust": 310.0,
-    "fiyat": 305.25
+    "fiyat": 304.75
    },
    {
     "sembol": "TRALT",
@@ -12089,133 +12194,56 @@
     "fiyat": 35.52
    },
    {
+    "sembol": "ISCTR",
+    "yon": "BULLISH",
+    "alt": 11.65,
+    "ust": 12.03,
+    "fiyat": 11.97
+   },
+   {
     "sembol": "ULKER",
     "yon": "BEARISH",
     "alt": 62.7,
     "ust": 65.0,
-    "fiyat": 63.7
+    "fiyat": 63.9
    }
   ],
   "sweep": [
    {
-    "sembol": "AKSA",
-    "yon": "BEARISH",
-    "seviye": 11.6,
-    "aciklama": "3 bar önce direnç 11.60 süpürüldü, kapanış altına döndü (11.42) → yukarı tuzak"
-   },
-   {
     "sembol": "ALARK",
     "yon": "BEARISH",
     "seviye": 111.0,
-    "aciklama": "0 bar önce direnç 111.00 süpürüldü, kapanış altına döndü (109.20) → yukarı tuzak"
+    "aciklama": "1 bar önce direnç 111.00 süpürüldü, kapanış altına döndü (109.20) → yukarı tuzak"
    },
    {
-    "sembol": "BRYAT",
+    "sembol": "BTCIM",
     "yon": "BULLISH",
-    "seviye": 1106.0,
-    "aciklama": "3 bar önce destek 1106.00 süpürüldü, kapanış üstüne döndü (1134.00) → aşağı tuzak"
+    "seviye": 1.6,
+    "aciklama": "0 bar önce destek 1.60 süpürüldü, kapanış üstüne döndü (1.62) → aşağı tuzak"
    },
    {
     "sembol": "CWENE",
     "yon": "BEARISH",
     "seviye": 19.15,
-    "aciklama": "2 bar önce direnç 19.15 süpürüldü, kapanış altına döndü (18.99) → yukarı tuzak"
+    "aciklama": "3 bar önce direnç 19.15 süpürüldü, kapanış altına döndü (18.99) → yukarı tuzak"
    },
    {
-    "sembol": "CANTE",
+    "sembol": "MAGEN",
     "yon": "BULLISH",
-    "seviye": 0.87,
-    "aciklama": "3 bar önce destek 0.87 süpürüldü, kapanış üstüne döndü (0.90) → aşağı tuzak"
-   },
-   {
-    "sembol": "DOHOL",
-    "yon": "BULLISH",
-    "seviye": 14.86,
-    "aciklama": "3 bar önce destek 14.86 süpürüldü, kapanış üstüne döndü (14.95) → aşağı tuzak"
-   },
-   {
-    "sembol": "DOAS",
-    "yon": "BULLISH",
-    "seviye": 110.5,
-    "aciklama": "3 bar önce destek 110.50 süpürüldü, kapanış üstüne döndü (114.00) → aşağı tuzak"
-   },
-   {
-    "sembol": "FENER",
-    "yon": "BULLISH",
-    "seviye": 1.88,
-    "aciklama": "3 bar önce destek 1.88 süpürüldü, kapanış üstüne döndü (1.94) → aşağı tuzak"
-   },
-   {
-    "sembol": "GRSEL",
-    "yon": "BULLISH",
-    "seviye": 232.2,
-    "aciklama": "3 bar önce destek 232.20 süpürüldü, kapanış üstüne döndü (236.50) → aşağı tuzak"
-   },
-   {
-    "sembol": "SAHOL",
-    "yon": "BULLISH",
-    "seviye": 73.65,
-    "aciklama": "3 bar önce destek 73.65 süpürüldü, kapanış üstüne döndü (75.60) → aşağı tuzak"
-   },
-   {
-    "sembol": "ISMEN",
-    "yon": "BULLISH",
-    "seviye": 24.6,
-    "aciklama": "3 bar önce destek 24.60 süpürüldü, kapanış üstüne döndü (25.22) → aşağı tuzak"
-   },
-   {
-    "sembol": "MAVI",
-    "yon": "BULLISH",
-    "seviye": 31.56,
-    "aciklama": "3 bar önce destek 31.56 süpürüldü, kapanış üstüne döndü (31.70) → aşağı tuzak"
-   },
-   {
-    "sembol": "MGROS",
-    "yon": "BULLISH",
-    "seviye": 397.0,
-    "aciklama": "3 bar önce destek 397.00 süpürüldü, kapanış üstüne döndü (410.25) → aşağı tuzak"
-   },
-   {
-    "sembol": "OBAMS",
-    "yon": "BULLISH",
-    "seviye": 3.09,
-    "aciklama": "3 bar önce destek 3.09 süpürüldü, kapanış üstüne döndü (3.13) → aşağı tuzak"
-   },
-   {
-    "sembol": "ODAS",
-    "yon": "BULLISH",
-    "seviye": 3.97,
-    "aciklama": "3 bar önce destek 3.97 süpürüldü, kapanış üstüne döndü (4.07) → aşağı tuzak"
+    "seviye": 2.8,
+    "aciklama": "0 bar önce destek 2.80 süpürüldü, kapanış üstüne döndü (2.82) → aşağı tuzak"
    },
    {
     "sembol": "PASEU",
     "yon": "BULLISH",
     "seviye": 21.28,
-    "aciklama": "1 bar önce destek 21.28 süpürüldü, kapanış üstüne döndü (23.94) → aşağı tuzak"
+    "aciklama": "2 bar önce destek 21.28 süpürüldü, kapanış üstüne döndü (23.94) → aşağı tuzak"
    },
    {
-    "sembol": "SOKM",
-    "yon": "BULLISH",
-    "seviye": 38.92,
-    "aciklama": "3 bar önce destek 38.92 süpürüldü, kapanış üstüne döndü (39.24) → aşağı tuzak"
-   },
-   {
-    "sembol": "TCELL",
-    "yon": "BULLISH",
-    "seviye": 86.55,
-    "aciklama": "3 bar önce destek 86.55 süpürüldü, kapanış üstüne döndü (89.40) → aşağı tuzak"
-   },
-   {
-    "sembol": "HALKB",
-    "yon": "BULLISH",
-    "seviye": 36.82,
-    "aciklama": "3 bar önce destek 36.82 süpürüldü, kapanış üstüne döndü (37.64) → aşağı tuzak"
-   },
-   {
-    "sembol": "ISCTR",
-    "yon": "BULLISH",
-    "seviye": 11.65,
-    "aciklama": "3 bar önce destek 11.65 süpürüldü, kapanış üstüne döndü (11.81) → aşağı tuzak"
+    "sembol": "QUAGR",
+    "yon": "BEARISH",
+    "seviye": 1.85,
+    "aciklama": "0 bar önce direnç 1.85 süpürüldü, kapanış altına döndü (1.84) → yukarı tuzak"
    }
   ],
   "eqh": [
@@ -12290,13 +12318,13 @@
    {
     "sembol": "VAKBN",
     "seviye": 34.57
-   },
-   {
-    "sembol": "TTKOM",
-    "seviye": 52.62
    }
   ],
   "eql": [
+   {
+    "sembol": "AKSEN",
+    "seviye": 57.72
+   },
    {
     "sembol": "ALTNY",
     "seviye": 9.59
@@ -12308,6 +12336,10 @@
    {
     "sembol": "CVKMD",
     "seviye": 10.63
+   },
+   {
+    "sembol": "CANTE",
+    "seviye": 0.86
    },
    {
     "sembol": "CIMSA",
@@ -12326,8 +12358,8 @@
     "seviye": 51.95
    },
    {
-    "sembol": "OBAMS",
-    "seviye": 3.29
+    "sembol": "ISMEN",
+    "seviye": 24.51
    },
    {
     "sembol": "OTKAR",
@@ -12350,143 +12382,210 @@
     "seviye": 64.92
    },
    {
-    "sembol": "GARAN",
-    "seviye": 121.65
+    "sembol": "TCELL",
+    "seviye": 84.92
+   },
+   {
+    "sembol": "TTKOM",
+    "seviye": 43.99
    }
   ],
   "al": [
    {
-    "sembol": "QUAGR",
-    "fiyat": 1.85,
+    "sembol": "CCOLA",
+    "fiyat": 83.45,
     "skor": 3,
     "sinyal": "AL",
     "nedenler": [
-     "MSS↑ 0 bar önce kapanış (1.85) son swing yükseğini (1.74) kırdı → yapı yukarı döndü (MSS/BOS)",
-     "Fiyat bullish FVG içinde (1.54–1.85) → destek bölgesi"
+     "MSS↑ 0 bar önce kapanış (83.45) son swing yükseğini (83.30) kırdı → yapı yukarı döndü (MSS/BOS)",
+     "Fiyat değer alanı üstünde (VAH 81.23) → kabul/güç"
+    ]
+   },
+   {
+    "sembol": "ENERY",
+    "fiyat": 14.98,
+    "skor": 3,
+    "sinyal": "AL",
+    "nedenler": [
+     "MSS↑ 0 bar önce kapanış (14.98) son swing yükseğini (14.95) kırdı → yapı yukarı döndü (MSS/BOS)",
+     "Fiyat değer alanı üstünde (VAH 14.33) → kabul/güç",
+     "eşit yüksekler ≈ 14.85 (fiyata %-0.87) → üstte likidite havuzu, süpürme hedefi"
     ]
    }
   ],
   "sat": [
    {
-    "sembol": "HEKTS",
-    "fiyat": 1.47,
-    "skor": -4,
+    "sembol": "ULKER",
+    "fiyat": 63.9,
+    "skor": -5,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 5 bar önce kapanış (1.43) son swing dibini (1.57) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Displacement↓ satıcı displacement mumu — gövde 0.14 > ATR×1.2 (0.13)",
-     "Fiyat değer alanı altında (VAL 1.75) → red/zayıflık"
+     "MSS↓ 5 bar önce kapanış (62.95) son swing dibini (72.95) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat bearish FVG içinde (63.75–64.05) → direnç bölgesi",
+     "Fiyat bearish Order Block içinde (62.7–65.0) → arz bölgesi",
+     "Fiyat değer alanı altında (VAL 74.01) → red/zayıflık"
     ]
    },
    {
     "sembol": "AKBNK",
-    "fiyat": 60.7,
-    "skor": -3,
+    "fiyat": 60.45,
+    "skor": -4,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 3 bar önce kapanış (59.95) son swing dibini (60.40) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Fiyat değer alanı altında (VAL 64.75) → red/zayıflık"
+     "MSS↓ 4 bar önce kapanış (59.95) son swing dibini (60.40) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat bearish FVG içinde (59.95–60.6) → direnç bölgesi",
+     "Fiyat değer alanı altında (VAL 65.08) → red/zayıflık"
     ]
    },
    {
     "sembol": "ANSGR",
-    "fiyat": 20.9,
+    "fiyat": 20.98,
     "skor": -3,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 5 bar önce kapanış (21.06) son swing dibini (21.48) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Fiyat değer alanı altında (VAL 22.06) → red/zayıflık"
+     "MSS↓ 5 bar önce kapanış (20.72) son swing dibini (21.48) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 21.82) → red/zayıflık"
     ]
    },
    {
     "sembol": "AEFES",
-    "fiyat": 15.24,
+    "fiyat": 15.32,
     "skor": -3,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 5 bar önce kapanış (14.62) son swing dibini (15.35) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "MSS↓ 5 bar önce kapanış (15.04) son swing dibini (15.35) kırdı → yapı aşağı döndü (MSS/BOS)",
      "Fiyat bearish FVG içinde (15.18–15.52) → direnç bölgesi"
     ]
    },
    {
-    "sembol": "KCHOL",
-    "fiyat": 191.0,
+    "sembol": "BRYAT",
+    "fiyat": 1185.0,
     "skor": -3,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 5 bar önce kapanış (182.60) son swing dibini (188.60) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Fiyat değer alanı altında (VAL 191.86) → red/zayıflık",
-     "eşit yüksekler ≈ 213.95 (fiyata %12.02) → üstte likidite havuzu, süpürme hedefi"
+     "MSS↓ 5 bar önce kapanış (1122.00) son swing dibini (1159.00) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat bearish FVG içinde (1178.0–1190.0) → direnç bölgesi"
     ]
    },
    {
-    "sembol": "MAGEN",
-    "fiyat": 2.87,
+    "sembol": "DOAS",
+    "fiyat": 114.6,
     "skor": -3,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 4 bar önce kapanış (3.72) son swing dibini (3.91) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Fiyat değer alanı altında (VAL 3.98) → red/zayıflık"
+     "MSS↓ 5 bar önce kapanış (111.60) son swing dibini (125.80) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat bearish FVG içinde (114.2–115.1) → direnç bölgesi"
     ]
    },
    {
-    "sembol": "SARKY",
-    "fiyat": 13.57,
+    "sembol": "FENER",
+    "fiyat": 1.82,
     "skor": -3,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 5 bar önce kapanış (13.03) son swing dibini (14.50) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Fiyat bearish FVG içinde (13.39–13.7) → direnç bölgesi"
+     "MSS↓ 5 bar önce kapanış (1.91) son swing dibini (2.01) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 2.01) → red/zayıflık"
     ]
    },
    {
-    "sembol": "SASA",
-    "fiyat": 1.38,
+    "sembol": "GRSEL",
+    "fiyat": 231.3,
     "skor": -3,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 5 bar önce kapanış (1.39) son swing dibini (1.43) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Displacement↓ satıcı displacement mumu — gövde 0.10 > ATR×1.2 (0.09)",
-     "eşit düşükler ≈ 1.41 (fiyata %-2.17) → altta likidite havuzu, süpürme hedefi"
+     "MSS↓ 1 bar önce kapanış (231.90) son swing dibini (232.20) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 243.0) → red/zayıflık",
+     "eşit yüksekler ≈ 293.88 (fiyata %27.06) → üstte likidite havuzu, süpürme hedefi"
     ]
    },
    {
-    "sembol": "ULKER",
-    "fiyat": 63.7,
+    "sembol": "SAHOL",
+    "fiyat": 78.6,
     "skor": -3,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 5 bar önce kapanış (61.95) son swing dibini (72.95) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Fiyat bearish Order Block içinde (62.7–65.0) → arz bölgesi",
-     "Likidite süpürmesi↑ 3 bar önce destek 61.85 süpürüldü, kapanış üstüne döndü (64.65) → aşağı tuzak",
-     "Fiyat değer alanı altında (VAL 73.25) → red/zayıflık"
+     "MSS↓ 5 bar önce kapanış (75.15) son swing dibini (80.20) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 81.84) → red/zayıflık",
+     "eşit yüksekler ≈ 89.33 (fiyata %13.65) → üstte likidite havuzu, süpürme hedefi"
+    ]
+   },
+   {
+    "sembol": "MAVI",
+    "fiyat": 31.3,
+    "skor": -3,
+    "sinyal": "SAT",
+    "nedenler": [
+     "MSS↓ 5 bar önce kapanış (31.60) son swing dibini (34.48) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 34.84) → red/zayıflık",
+     "eşit yüksekler ≈ 36.48 (fiyata %16.55) → üstte likidite havuzu, süpürme hedefi"
+    ]
+   },
+   {
+    "sembol": "MIATK",
+    "fiyat": 21.08,
+    "skor": -3,
+    "sinyal": "SAT",
+    "nedenler": [
+     "MSS↓ 5 bar önce kapanış (21.78) son swing dibini (22.02) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 21.99) → red/zayıflık"
+    ]
+   },
+   {
+    "sembol": "MGROS",
+    "fiyat": 421.5,
+    "skor": -3,
+    "sinyal": "SAT",
+    "nedenler": [
+     "MSS↓ 5 bar önce kapanış (399.75) son swing dibini (407.25) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 446.33) → red/zayıflık"
+    ]
+   },
+   {
+    "sembol": "SOKM",
+    "fiyat": 36.96,
+    "skor": -3,
+    "sinyal": "SAT",
+    "nedenler": [
+     "MSS↓ 5 bar önce kapanış (38.92) son swing dibini (53.50) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 44.12) → red/zayıflık",
+     "eşit yüksekler ≈ 59.98 (fiyata %62.28) → üstte likidite havuzu, süpürme hedefi"
+    ]
+   },
+   {
+    "sembol": "HALKB",
+    "fiyat": 37.78,
+    "skor": -3,
+    "sinyal": "SAT",
+    "nedenler": [
+     "MSS↓ 5 bar önce kapanış (36.90) son swing dibini (38.68) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 39.71) → red/zayıflık"
     ]
    },
    {
     "sembol": "YKBNK",
-    "fiyat": 32.94,
+    "fiyat": 32.88,
     "skor": -3,
     "sinyal": "SAT",
     "nedenler": [
-     "MSS↓ 3 bar önce kapanış (32.92) son swing dibini (33.22) kırdı → yapı aşağı döndü (MSS/BOS)",
-     "Fiyat değer alanı altında (VAL 34.38) → red/zayıflık"
+     "MSS↓ 4 bar önce kapanış (32.92) son swing dibini (33.22) kırdı → yapı aşağı döndü (MSS/BOS)",
+     "Fiyat değer alanı altında (VAL 34.12) → red/zayıflık"
     ]
    }
   ],
   "islenen": 100,
-  "al_sayisi": 1,
-  "sat_sayisi": 10,
-  "hesap_tarihi": "03.12.2026 07:06",
+  "al_sayisi": 2,
+  "sat_sayisi": 15,
+  "hesap_tarihi": "03.12.2026 07:50",
   "kural": "MSS ±2, displacement ±1, fiyat FVG/OB bölgesi içinde ±1, likidite süpürmesi ±1, değer alanı dışı ±1. Skor ≥3 AL, ≤-3 SAT."
  },
  "genislik": {
   "hisse": 100,
-  "ma50_ustu": 15,
-  "ma50_ustu_yuzde": 15.0,
-  "yukselen": 29,
-  "dusen": 71,
+  "ma50_ustu": 14,
+  "ma50_ustu_yuzde": 14.0,
+  "yukselen": 60,
+  "dusen": 33,
   "yeni_zirve_52h": 1,
-  "yeni_dip_52h": 10,
-  "tarih": "2026-12-02"
+  "yeni_dip_52h": 5,
+  "tarih": "2026-12-03"
  }
 }
