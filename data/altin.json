@@ -1,103 +1,103 @@
 {
- "uretildi": "2026-12-17T11:47:28+00:00",
+ "uretildi": "2026-12-17T13:17:31+00:00",
  "kaynak": "gold-api.com spot (manşet) · GC=F COMEX vadeli (tarihsel seri) · doviz.com takvim",
  "fiyat": {
-  "ons": 3677.49,
+  "ons": 3688.93,
   "kaynak_tipi": "spot",
-  "vadeli_ons": 3694.5,
-  "spot": 3677.49,
-  "spot_guncelleme": "2026-12-17T11:45:37Z",
-  "gram_tl": 6065.89,
-  "usdtry": 51.3041,
+  "vadeli_ons": 3712.5,
+  "spot": 3688.93,
+  "spot_guncelleme": "2026-12-17T13:15:37Z",
+  "gram_tl": 6084.94,
+  "usdtry": 51.3056,
   "performans": {
-   "1g": 1.53,
-   "1h": -1.37,
-   "2h": -2.03,
-   "1a": -4.39,
-   "3a": -16.51,
-   "6a": -12.99,
-   "1y": -14.72
+   "1g": 2.03,
+   "1h": -0.89,
+   "2h": -1.55,
+   "1a": -3.93,
+   "3a": -16.1,
+   "6a": -12.56,
+   "1y": -14.31
   },
   "son_tarih": "2026-12-17"
  },
  "vital": {
-  "son": 3694.5,
-  "ma20": 3687.55,
-  "ma50": 3902.29,
-  "ma200": 4318.34,
+  "son": 3712.5,
+  "ma20": 3688.45,
+  "ma50": 3902.65,
+  "ma200": 4318.43,
   "trend": "ZAYIF / AŞAĞI",
   "trend_skor": -2,
-  "rsi": 44.0,
-  "rsi_yorum": "44 — negatif momentum",
-  "atr": 107.2,
+  "rsi": 45.3,
+  "rsi_yorum": "45 — nötr",
+  "atr": 107.68,
   "atr_yuzde": 2.9,
   "h52": 5586.2,
   "l52": 3425.2,
-  "konum_52h": 12.5,
+  "konum_52h": 13.3,
   "konum_yorum": "dip bölgesi"
  },
  "seviyeler": {
   "destek": [
    {
-    "seviye": 3687.6,
-    "mesafe_pct": -0.19,
+    "seviye": 3700,
+    "mesafe_pct": -0.34,
+    "tip": "yuvarlak"
+   },
+   {
+    "seviye": 3688.4,
+    "mesafe_pct": -0.65,
     "tip": "MA20"
    },
    {
     "seviye": 3600,
-    "mesafe_pct": -2.56,
+    "mesafe_pct": -3.03,
     "tip": "yuvarlak"
    },
    {
     "seviye": 3500,
-    "mesafe_pct": -5.26,
+    "mesafe_pct": -5.72,
     "tip": "yuvarlak"
-   },
-   {
-    "seviye": 3425.2,
-    "mesafe_pct": -7.29,
-    "tip": "52h dip"
    }
   ],
   "direnc": [
    {
-    "seviye": 3700,
-    "mesafe_pct": 0.15,
-    "tip": "yuvarlak"
-   },
-   {
     "seviye": 3800,
-    "mesafe_pct": 2.86,
+    "mesafe_pct": 2.36,
     "tip": "yuvarlak"
    },
    {
     "seviye": 3881.2,
-    "mesafe_pct": 5.05,
+    "mesafe_pct": 4.54,
     "tip": "salınım tepesi"
    },
    {
     "seviye": 3900,
-    "mesafe_pct": 5.56,
+    "mesafe_pct": 5.05,
+    "tip": "yuvarlak"
+   },
+   {
+    "seviye": 4000,
+    "mesafe_pct": 7.74,
     "tip": "yuvarlak"
    }
   ]
  },
  "senaryo": {
-  "gectmis": "Son 1 yılda ons 3,425$ (11.2026) ile 5,586$ (01.2026) arasında salındı; şu an 3,694$ — yıllık zirvenin %34 altında, yıllık aralığın %12'inde.",
-  "durum": "Trend ZAYIF / AŞAĞI, RSI 44, yıllık aralığın %12'inde (dip bölgesi). Günlük oynaklık (ATR) 107$ ≈ %2.9.",
+  "gectmis": "Son 1 yılda ons 3,425$ (11.2026) ile 5,586$ (01.2026) arasında salındı; şu an 3,712$ — yıllık zirvenin %34 altında, yıllık aralığın %13'inde.",
+  "durum": "Trend ZAYIF / AŞAĞI, RSI 45, yıllık aralığın %13'inde (dip bölgesi). Günlük oynaklık (ATR) 108$ ≈ %2.9.",
   "bias": "AYI",
-  "bias_skor": -4,
+  "bias_skor": -3,
   "yukari": {
    "tetik": 3800,
-   "hedef": null,
-   "gecersiz": 3746.4,
-   "metin": "Direnç kırılımı henüz yok."
+   "hedef": 4000,
+   "gecersiz": 3746.2,
+   "metin": "Fiyat 3,800$ direncini (+2.4%) kırıp üstünde kapanırsa ilk hedef 4,000$."
   },
   "asagi": {
    "tetik": 3600,
-   "hedef": 3425.2,
-   "gecersiz": 3653.6,
-   "metin": "3,600$ desteği (-2.6%) kaybedilirse sıradaki destek 3,425$."
+   "hedef": null,
+   "gecersiz": 3653.8,
+   "metin": "Destek kırılımı henüz yok."
   }
  },
  "kritik_gunler": [
@@ -244,10 +244,16 @@
  ],
  "haberler": [
   {
-   "baslik": "ALTIN FİYATLARI SON DAKİKA: Gram altın dipten döndü! 17 Aralık 2026 gram ve çeyrek altın bugün ne kadar? - İstanbul Ticaret Gazetesi",
+   "baslik": "Altın ons fiyatı 2029'da 2.700 dolara gerileyebilir: Fitch'ten 14 emtia için yeni tahmin - İstanbul Ticaret Gazetesi",
    "kaynak": "Google News · altın",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdVltbGg2aGRVekNLYzRoUG1UZzdHWjRSb3FxM1ctdEs4WUNQeDUzandOSEU2Y2Rpcm15d3NiQ05DWkRMV3ZpWWFBaHpsbEszZFR4LU5uRFNQdWl4UkNkYmpROHZGQjRXc0lScVJZVTVBUE1sZzlZNzZqRzA2ZUdMNGVubnNDeVYwekdNS1FiWGZnU3NPd01kLWVHUE1OYlh5Y2VlTE5ETnJZSzdwUl9FTjNRN3UyaGhVaTk4Y0xBaWxzaW9kYUw5c1c1T1FPcG5jUVNn?oc=5",
-   "yayin_tarihi": "Thu, 17 Dec 2026 07:52:22 GMT"
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnBackQ3TzNoZmFZLWQ5X1lZcXpNM0dBWGZpR2VuWE1ESHlhaUY2MDNBQUU0ZUxVOEhKVTRjdWNoZTREQVFFcjlmRF85ZElpckRDN2VXZnR3ejlRcXpncTl3ZGF5d0JlMDNUang0QjY5cjBuYkZqWTRUYTVOc3RxQi1QZFREVmRWSHVJUXFGaEtTQXdIWC1aUkJISkZhSFhkb21pb3dNeTF6SDAxSURkMzR6bHZiUF9jd0NDQw?oc=5",
+   "yayin_tarihi": "Mon, 14 Dec 2026 11:50:11 GMT"
+  },
+  {
+   "baslik": "Fed kararı sonrası altın fiyatı düştü: Ons altın 4 bin 26 dolara geriledi - Rudaw",
+   "kaynak": "Google News · altın",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPak51TEJYRThDbFNCbkpDRzZfYi1iTF9zWS1obHVwc21DdHotRkhrMDRpS2NtbXpNYl9fVm0yRmhUWGRoSWR3Y2ZLYm9INVdOU2hLcmJqd2Rtdy0tNzVTZHlISENNcWJtSk45STNnM1pZY3NxdE5NWjgxYkx6NXZvOHVVNTl4M3B2ODBzdW1iaTJ6d0dlZmZ4cE5zUWFFRW5NdF94WEE3MDAwQXk1NXdieS1RNUgyNlk0STM0bm1UWlZOTk1fV0tmRERRYmJjejNxRUpFU0dOSUtnclp4WlhPdzJXckFZdUF1NmhPYzQzS04zMGhMUzFZazFubG1IQQ?oc=5",
+   "yayin_tarihi": "Thu, 17 Dec 2026 07:15:38 GMT"
   },
   {
    "baslik": "25 yabancı kurumdan 2027 altın tahminleri: Altının ons fiyatı kaç dolar olacak? - Ekonomim",
@@ -262,34 +268,28 @@
    "yayin_tarihi": "Thu, 17 Dec 2026 04:27:00 GMT"
   },
   {
-   "baslik": "Altın fiyatları yükseldi! 17 Aralık 2026 gram, çeyrek, yarım ve Cumhuriyet altını bugün ne kadar? - BirGün Gazetesi",
-   "kaynak": "Google News · altın",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUhIVUJKd3NiQkF5R21BT0VEbXJTcHlVRDRoalk1cWMtWFh3WEx5c0toMjJTaVUyUFFBUmdFdEhBTWtJclVsaDZDR1Y2bHN6YmFkZkt3QnNha2ZfdGNJNE5NR29Jbk53ZjlSMEJwNWUyczExMUVTZS0xVU9rNXJtN3dGUEw3Y2tPdVg2M3gyaUxnQTM1T0hVV1c2RHlqTnNfUE9nUGZpTWdYaFFMYldDTXVXcldZa1BBZHl2NUpuQ2t0eDE4NVNQUA?oc=5",
-   "yayin_tarihi": "Thu, 17 Dec 2026 06:22:00 GMT"
-  },
-  {
    "baslik": "Güncel altın fiyatları: 15 Aralık 2026 Salı gram ve çeyrek altın ne kadar oldu? - Bloomberght",
    "kaynak": "Google News · altın",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd01ad1NDQ3RkY2VJOTRTOGM4clZNRGdUMW9tMnNHaFZiOVR4bHQzb19CZy1UWmZqRm1CeG5UUGNHWEcwd0NyWUVUUHlua3Y0UDRGTFViWGNnOENfTHdWNGFRbndpblZyN1dwbE5ENldOdnpwb2NxUU9yRXp4XzUzNnNXeldzRkNHMTljX3JTNU5XS3FxUkNqbWNCVUlBcnQ0SnJNcG1vN0pwcDNxWFVGNGRZTzl2eWRsQnc?oc=5",
    "yayin_tarihi": "Tue, 15 Dec 2026 07:00:01 GMT"
   },
   {
-   "baslik": "Altın yükselişte: 17 Aralık gram, çeyrek, ons altın fiyatları - Platin Dergisi",
+   "baslik": "Altın fiyatları yükseldi! 17 Aralık 2026 gram, çeyrek, yarım ve Cumhuriyet altını bugün ne kadar? - BirGün Gazetesi",
    "kaynak": "Google News · altın",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGpiLW4zaE1JeVFXck9uR1dXa0xtZlpIWndZN3FTdUpISE1Ebk11a192V2FrZlhkbHFCWDY0RVlMeUFkQml5R3hrU01MRnJDSG11NEFkR3J0UWZIQk80Z3g4MUM5a0tFUXdXazV0emZIVjFKMkpJa19ULVBPXzhjRV9kd3hjeXN1OE5Za0FBTElHcTBLOS1xX1U3RXlOWjZMdW5B?oc=5",
-   "yayin_tarihi": "Thu, 17 Dec 2026 07:22:26 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUhIVUJKd3NiQkF5R21BT0VEbXJTcHlVRDRoalk1cWMtWFh3WEx5c0toMjJTaVUyUFFBUmdFdEhBTWtJclVsaDZDR1Y2bHN6YmFkZkt3QnNha2ZfdGNJNE5NR29Jbk53ZjlSMEJwNWUyczExMUVTZS0xVU9rNXJtN3dGUEw3Y2tPdVg2M3gyaUxnQTM1T0hVV1c2RHlqTnNfUE9nUGZpTWdYaFFMYldDTXVXcldZa1BBZHl2NUpuQ2t0eDE4NVNQUA?oc=5",
+   "yayin_tarihi": "Thu, 17 Dec 2026 06:22:00 GMT"
+  },
+  {
+   "baslik": "Altın fiyatları 17 Aralık 2026 Perşembe: Gram altın yükselişte, çeyrek altın kaç lira? - Nirvana Haber",
+   "kaynak": "Google News · altın",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Oa1ZXVzlLWmJpYk4zVFhLMmdySEJlY1FSc21CeEZJUEx2bEl1ZkZrQW55YWRfanl4TWI3RTNYeEdQeFlCUW9lZ2E4RXFuWjBHQVNiWjVDd2ktOG1kdDBmRlRscE5TR0tKVTFzWHBn?oc=5",
+   "yayin_tarihi": "Thu, 17 Dec 2026 07:00:43 GMT"
   },
   {
    "baslik": "Dev bankadan altın için 2027'de iki farklı fiyat tahmini - Sözcü Gazetesi",
    "kaynak": "Google News · altın",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSDRQRzBGRnFNRDVvaXVSY0t6OE9yY1FNSmg1eUFCbEFKdDBHa2p1c2ltYlF6U1ZhR1B5RXpCQU1UTkhwX3Z5OF9nTkE2RGxITC1maUduR196aGdPR3NXT3pZRGljOXhFYkJOY1BjQ3hBSW5lWmJBNTdrdlc5MWJISXcwWFAyYk1HMTUxMU5Sbi1wclE?oc=5",
    "yayin_tarihi": "Wed, 16 Dec 2026 03:27:00 GMT"
-  },
-  {
-   "baslik": "Gram altın güne nasıl başladı? – 17 Aralık 2026 - Diken",
-   "kaynak": "Google News · altın",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WLURiTXdlNVJyQ2FEWWttNWdwa096c19WSzhZUGFReHYwa0RLVkNEdUF2SHltZFpzOFUwdnZ6Nk00TEZfanp0eF9Cd0tFbWdPVlVwckRmbzR3eUV5Uzk3ZTVFYWcyeTlQcFNoVmsxVnBqSmp0SC1mN1d3?oc=5",
-   "yayin_tarihi": "Thu, 17 Dec 2026 06:04:31 GMT"
   },
   {
    "baslik": "Gold gains as dollar softens; Fed rate concerns linger - Reuters",
@@ -317,7 +317,7 @@
   }
  ],
  "makro": {
-  "uretildi": "2026-12-17T11:45:59+00:00",
+  "uretildi": "2026-12-17T13:16:01+00:00",
   "seriler": {
    "DGS2": {
     "son": 4.67,
@@ -361,20 +361,20 @@
    },
    "DFEDTARU": {
     "son": 4.25,
-    "tarih": "2026-12-16",
+    "tarih": "2026-12-17",
     "degisim_5g": 0.0,
     "degisim_20g": 0.25,
-    "korelasyon_60g": -0.343,
+    "korelasyon_60g": -0.368,
     "korelasyon_gun": 60,
     "degisim_20g_pct": 6.25,
     "ad": "Fed üst bant"
    },
    "DFEDTARL": {
     "son": 4.0,
-    "tarih": "2026-12-16",
+    "tarih": "2026-12-17",
     "degisim_5g": 0.0,
     "degisim_20g": 0.25,
-    "korelasyon_60g": -0.343,
+    "korelasyon_60g": -0.368,
     "korelasyon_gun": 60,
     "degisim_20g_pct": 6.667,
     "ad": "Fed alt bant"
@@ -382,24 +382,24 @@
   },
   "piyasa": {
    "dxy": {
-    "son": 106.273,
+    "son": 106.145,
     "tarih": "2026-12-17",
-    "degisim_5g": 0.603,
-    "degisim_20g": 2.413,
-    "korelasyon_60g": -0.839,
+    "degisim_5g": 0.475,
+    "degisim_20g": 2.285,
+    "korelasyon_60g": -0.838,
     "korelasyon_gun": 60,
-    "degisim_20g_pct": 2.323,
+    "degisim_20g_pct": 2.2,
     "ad": "DXY · dolar endeksi",
     "sembol": "DX-Y.NYB"
    },
    "brent": {
-    "son": 86.44,
+    "son": 87.03,
     "tarih": "2026-12-17",
-    "degisim_5g": -3.74,
-    "degisim_20g": -5.51,
-    "korelasyon_60g": 0.664,
+    "degisim_5g": -3.15,
+    "degisim_20g": -4.92,
+    "korelasyon_60g": 0.663,
     "korelasyon_gun": 60,
-    "degisim_20g_pct": -5.992,
+    "degisim_20g_pct": -5.351,
     "ad": "Brent (ICE, BZ=F)",
     "sembol": "BZ=F",
     "not": "BZ=F Brent vadeli; WTI ayrı seridir, karıştırılmaz."
@@ -409,7 +409,7 @@
    "ust": 4.25,
    "alt": 4.0,
    "orta": 4.125,
-   "tarih": "2026-12-16"
+   "tarih": "2026-12-17"
   },
   "dot_plot": {
    "medyan": {
@@ -435,25 +435,25 @@
    "kaynak": "FRED FEDTARMD (SEP medyan fed funds projeksiyonu)",
    "piyasa_ima": {
     "yillar": {
-     "2026": 4.065,
-     "2027": 4.575,
+     "2026": 4.0675,
+     "2027": 4.58,
      "2028": 4.485
     },
     "kontratlar": [
      {
       "ay": "2026-12",
-      "fiyat": 95.935,
-      "ima": 4.065
+      "fiyat": 95.9325,
+      "ima": 4.0675
      },
      {
       "ay": "2027-01",
-      "fiyat": 95.835,
-      "ima": 4.165
+      "fiyat": 95.83,
+      "ima": 4.17
      },
      {
       "ay": "2027-02",
-      "fiyat": 95.655,
-      "ima": 4.345
+      "fiyat": 95.65,
+      "ima": 4.35
      },
      {
       "ay": "2027-03",
@@ -467,8 +467,8 @@
      },
      {
       "ay": "2027-05",
-      "fiyat": 95.405,
-      "ima": 4.595
+      "fiyat": 95.4,
+      "ima": 4.6
      },
      {
       "ay": "2027-06",
@@ -477,33 +477,33 @@
      },
      {
       "ay": "2027-07",
-      "fiyat": 95.325,
-      "ima": 4.675
+      "fiyat": 95.32,
+      "ima": 4.68
      },
      {
       "ay": "2027-08",
+      "fiyat": 95.315,
+      "ima": 4.685
+     },
+     {
+      "ay": "2027-09",
       "fiyat": 95.325,
       "ima": 4.675
      },
      {
-      "ay": "2027-09",
-      "fiyat": 95.33,
-      "ima": 4.67
-     },
-     {
       "ay": "2027-10",
-      "fiyat": 95.34,
-      "ima": 4.66
+      "fiyat": 95.335,
+      "ima": 4.665
      },
      {
       "ay": "2027-11",
-      "fiyat": 95.38,
-      "ima": 4.62
+      "fiyat": 95.37,
+      "ima": 4.63
      },
      {
       "ay": "2027-12",
-      "fiyat": 95.425,
-      "ima": 4.575
+      "fiyat": 95.42,
+      "ima": 4.58
      },
      {
       "ay": "2028-01",
@@ -526,7 +526,7 @@
    "tarih": "27.01.2027",
    "saat_tsi": "22:00",
    "kalan_gun": 41,
-   "kalan_saat": 991.2,
+   "kalan_saat": 989.7,
    "sep": false,
    "epok": 1801076400,
    "metin": "Sonraki FOMC: 27.01.2027 22:00 TSİ · 41 gün · SEP/dot plot YOK",
@@ -566,7 +566,7 @@
   }
  },
  "skorlar": {
-  "teknik": -4,
+  "teknik": -3,
   "teknik_yorum": "AYI",
   "makro": 0,
   "makro_maks": 4,
@@ -580,7 +580,7 @@
     "kaynak": "FRED DFII10 20g"
    },
    "dxy": {
-    "deger": 2.32,
+    "deger": 2.2,
     "birim": "%",
     "puan": -1,
     "esik": 1.0,
@@ -594,7 +594,7 @@
     "kaynak": "dot plot makası"
    },
    "brent": {
-    "deger": -5.99,
+    "deger": -5.35,
     "birim": "%",
     "puan": 0,
     "esik": 10.0,
@@ -612,8 +612,8 @@
     "kosul": "FOMC piyasa beklentisi kadar hareket eder ve dot medyanı piyasa ima patikasına ±25 bp yakın (makas -2 bp)",
     "tetik": "makas ±25 bp içinde",
     "bant": [
-     3454.8,
-     3934.2
+     3471.7,
+     3953.3
     ],
     "k": 1.0,
     "vurgu": null,
@@ -627,8 +627,8 @@
     "kosul": "Beklentiden büyük artırım VEYA 2027 dot medyanı +25 bp ve üstü yukarı revize (son SEP revizyonu +50 bp)",
     "tetik": "dot revizyonu ≥ +25 bp",
     "bant": [
-     3454.8,
-     3934.2
+     3471.7,
+     3953.3
     ],
     "k": -1.0,
     "vurgu": "alt",
@@ -642,8 +642,8 @@
     "kosul": "Artırım beklentinin altında VEYA 2027 dot medyanı ≥25 bp aşağı revize (son SEP revizyonu +50 bp)",
     "tetik": "dot revizyonu ≤ −25 bp",
     "bant": [
-     3454.8,
-     3934.2
+     3471.7,
+     3953.3
     ],
     "k": 1.0,
     "vurgu": "üst",
@@ -654,15 +654,15 @@
    },
    {
     "ad": "Jeopolitik şok",
-    "kosul": "Brent 5 günde ≥%15 VE reel faiz düşüyor (Brent 5g -4.15%, reel 10Y 20g -15.0 bp)",
+    "kosul": "Brent 5 günde ≥%15 VE reel faiz düşüyor (Brent 5g -3.49%, reel 10Y 20g -15.0 bp)",
     "tetik": "Brent 5g ≥ +%15 + reel faiz ↓",
     "bant": [
-     3215.1,
-     4173.9
+     3230.9,
+     4194.1
     ],
     "bant_gosterim": [
-     4173.9,
-     4173.9
+     4194.1,
+     4194.1
     ],
     "k": 2.0,
     "vurgu": "üst",
@@ -676,8 +676,8 @@
     "kosul": "Şahin sürpriz ile jeopolitik şok aynı anda — ikisi birleştirilmez, ayrı izlenir",
     "tetik": "dot ↑ ≥25 bp VE Brent 5g ≥ +%15",
     "bant": [
-     3454.8,
-     3934.2
+     3471.7,
+     3953.3
     ],
     "k": 1.0,
     "vurgu": null,
@@ -691,17 +691,17 @@
   "olasilik_kaynagi": "ZQ vadeli",
   "olasilik_goster": false,
   "not": "Olasılık sütunu yalnız vadeli fiyatlamadan türetilebiliyorsa gösterilir; şu an ZQ kontratlarından senaryo olasılığı türetilemiyor, sütun gizlendi.",
-  "atr": 107.2,
+  "atr": 107.68,
   "katsayi": "ATR×√5"
  },
  "gram_ayrisim": {
   "donemler": {
    "1g": {
-    "ons_pct": 1.531,
-    "kur_pct": 0.132,
-    "gram_pct": 1.663,
-    "ons_pay": 92.1,
-    "kur_pay": 7.9,
+    "ons_pct": 2.025,
+    "kur_pct": 0.135,
+    "gram_pct": 2.16,
+    "ons_pay": 93.7,
+    "kur_pay": 6.3,
     "bas_tarih": "2026-12-16",
     "son_tarih": "2026-12-17",
     "bar": 1,
@@ -709,11 +709,11 @@
     "not": null
    },
    "1h": {
-    "ons_pct": -1.37,
-    "kur_pct": 0.589,
-    "gram_pct": -0.781,
-    "ons_pay": 175.4,
-    "kur_pay": -75.4,
+    "ons_pct": -0.889,
+    "kur_pct": 0.591,
+    "gram_pct": -0.298,
+    "ons_pay": 298.3,
+    "kur_pay": -198.3,
     "bas_tarih": "2026-12-10",
     "son_tarih": "2026-12-17",
     "bar": 5,
@@ -721,11 +721,11 @@
     "not": null
    },
    "1a": {
-    "ons_pct": -1.267,
-    "kur_pct": 1.714,
-    "gram_pct": 0.447,
-    "ons_pay": -283.4,
-    "kur_pay": 383.4,
+    "ons_pct": -0.786,
+    "kur_pct": 1.716,
+    "gram_pct": 0.93,
+    "ons_pay": -84.5,
+    "kur_pay": 184.5,
     "bas_tarih": "2026-11-18",
     "son_tarih": "2026-12-17",
     "bar": 21,
@@ -734,8 +734,8 @@
    }
   },
   "kur_trend": {
-   "aylik_kayip_pct": 1.704,
-   "toplam_pct": 5.113,
+   "aylik_kayip_pct": 1.705,
+   "toplam_pct": 5.115,
    "gun": 63,
    "ilk_tarih": "2026-09-22",
    "son_tarih": "2026-12-17"
@@ -751,26 +751,26 @@
   "kur_tutarlilik": {
    "var": false,
    "uyarilar": [],
-   "aylik_pct": 1.704,
+   "aylik_pct": 1.705,
    "kat": 3.0,
-   "esik_pct": 5.112
+   "esik_pct": 5.115
   },
   "gercek_kontrol": {
-   "gercek_pct": 0.425,
-   "yaklasik_pct": 0.447,
-   "sapma_pct": 0.0217,
+   "gercek_pct": 0.917,
+   "yaklasik_pct": 0.93,
+   "sapma_pct": 0.0135,
    "tolerans_pct": 0.2,
-   "capraz_pct": 0.0217,
+   "capraz_pct": 0.0135,
    "kabul": true,
    "bar": 21,
    "bas_tarih": "2026-11-18",
    "son_tarih": "2026-12-17",
    "gram_bas": 6067.97,
-   "gram_son": 6093.77,
+   "gram_son": 6123.62,
    "ons_bas": 3741.9,
-   "ons_son": 3694.5,
+   "ons_son": 3712.5,
    "kur_bas": 50.4383,
-   "kur_son": 51.3026
+   "kur_son": 51.3039
   }
  },
  "karne": {
