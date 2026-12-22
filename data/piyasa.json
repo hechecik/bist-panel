@@ -1,5 +1,5 @@
 {
- "uretildi": "2026-12-22T15:51:20+00:00",
+ "uretildi": "2026-12-22T20:13:02+00:00",
  "kaynak": "borsapy-tv",
  "saglik": {
   "durum": "OK",
@@ -1115,13 +1115,13 @@
    "gram-altin": {
     "ad": "GRAM ALTIN",
     "birim": "TL/gram",
-    "fiyat": 5966.69,
+    "fiyat": 5941.2,
     "capraz": 5982.355,
-    "fark_yuzde": 0.26,
+    "fark_yuzde": 0.69,
     "uyari": false,
     "kaynak": "ons/31,1034768 × USD/TL",
     "ons_kaynak": "spot",
-    "degisim": -0.18
+    "degisim": -0.64
    },
    "USD": {
     "ad": "DOLAR/TL",
@@ -1150,37 +1150,37 @@
    "ons-altin": {
     "ad": "ONS ALTIN",
     "birim": "USD/ons",
-    "fiyat": 3607.09,
-    "degisim": -0.19,
+    "fiyat": 3591.68,
+    "degisim": -0.65,
     "kaynak": "spot",
-    "vadeli_fiyat": 3629.0
+    "vadeli_fiyat": 3612.1
    },
    "^VIX": {
     "ad": "VIX KORKU",
     "birim": "seviye",
-    "fiyat": 17.34,
-    "degisim": 2.0,
+    "fiyat": 17.61,
+    "degisim": 3.59,
     "ters": true
    },
    "NG=F": {
     "ad": "DOĞALGAZ",
     "birim": "USD",
-    "fiyat": 3.59,
-    "degisim": 2.66,
+    "fiyat": 3.6,
+    "degisim": 2.94,
     "ters": false
    },
    "HG=F": {
     "ad": "BAKIR",
     "birim": "USD/lb",
-    "fiyat": 5.48,
-    "degisim": 1.17,
+    "fiyat": 5.47,
+    "degisim": 1.05,
     "ters": false
    },
    "ZW=F": {
     "ad": "BUĞDAY",
     "birim": "USc/buşel",
-    "fiyat": 552.75,
-    "degisim": -0.85,
+    "fiyat": 548.75,
+    "degisim": -1.57,
     "ters": false
    }
   },
@@ -3211,7 +3211,7 @@
    ],
    [
     "2026-12-22",
-    212.3826
+    212.383
    ]
   ],
   "altin": [
@@ -4217,7 +4217,7 @@
    ],
    [
     "2026-12-22",
-    1.8203
+    1.8286
    ]
   ],
   "bas": "2025-12-22",
@@ -4237,9 +4237,9 @@
      "not": "1y için 252 bar ≈ takvim yılı",
      "tl": 0.303,
      "tl_bas_tarih": "2026-12-15",
-     "usd": -0.291,
+     "usd": -0.29,
      "usd_bas_tarih": "2026-12-15",
-     "altin": 2.708,
+     "altin": 3.177,
      "altin_bas_tarih": "2026-12-15",
      "bas_tarih": "2026-12-15"
     },
@@ -4251,7 +4251,7 @@
      "tl_bas_tarih": "2026-11-20",
      "usd": -3.528,
      "usd_bas_tarih": "2026-11-20",
-     "altin": -6.546,
+     "altin": -6.12,
      "altin_bas_tarih": "2026-11-20",
      "bas_tarih": "2026-11-20"
     },
@@ -4263,7 +4263,7 @@
      "tl_bas_tarih": "2026-09-24",
      "usd": -19.5,
      "usd_bas_tarih": "2026-09-24",
-     "altin": -4.661,
+     "altin": -4.227,
      "altin_bas_tarih": "2026-09-24",
      "bas_tarih": "2026-09-24"
     },
@@ -4275,7 +4275,7 @@
      "tl_bas_tarih": "2026-01-02",
      "usd": -20.587,
      "usd_bas_tarih": "2026-01-02",
-     "altin": -5.257,
+     "altin": -4.825,
      "altin_bas_tarih": "2026-01-02",
      "bas_tarih": "2026-01-02"
     },
@@ -4288,7 +4288,7 @@
      "tl_bas_tarih": "2026-01-02",
      "usd": -20.587,
      "usd_bas_tarih": "2026-01-02",
-     "altin": -5.257,
+     "altin": -4.825,
      "altin_bas_tarih": "2026-01-02",
      "yilbasi_str": "2026-01-02"
     }
@@ -4297,8 +4297,8 @@
     {
      "donem": "1h",
      "beklenen_usd_pct": -0.29,
-     "usd_pct": -0.291,
-     "fark_pct": 0.0006,
+     "usd_pct": -0.29,
+     "fark_pct": -0.0002,
      "esik_pct": 0.1,
      "ok": true
     },
@@ -4306,7 +4306,7 @@
      "donem": "1a",
      "beklenen_usd_pct": -3.528,
      "usd_pct": -3.528,
-     "fark_pct": -0.0002,
+     "fark_pct": 0.0,
      "esik_pct": 0.1,
      "ok": true
     },
@@ -4314,23 +4314,23 @@
      "donem": "3a",
      "beklenen_usd_pct": -19.5,
      "usd_pct": -19.5,
-     "fark_pct": -0.0004,
+     "fark_pct": -0.0002,
      "esik_pct": 0.1,
      "ok": true
     },
     {
      "donem": "1y",
-     "beklenen_usd_pct": -20.588,
+     "beklenen_usd_pct": -20.587,
      "usd_pct": -20.587,
-     "fark_pct": -0.0005,
+     "fark_pct": -0.0004,
      "esik_pct": 0.1,
      "ok": true
     },
     {
      "donem": "ybb",
-     "beklenen_usd_pct": -20.588,
+     "beklenen_usd_pct": -20.587,
      "usd_pct": -20.587,
-     "fark_pct": -0.0005,
+     "fark_pct": -0.0004,
      "esik_pct": 0.1,
      "ok": true
     }
@@ -4338,7 +4338,7 @@
   }
  },
  "tr_risk": {
-  "uretildi": "2026-12-22T15:46:28+00:00",
+  "uretildi": "2026-12-22T20:08:06+00:00",
   "tahvil": {
    "2Y": 41.9,
    "10Y": 37.53,
@@ -6858,7 +6858,7 @@
   },
   "toplam": 100,
   "durum": "kesin",
-  "hesap_tarihi": "22.12.2026 15:46",
+  "hesap_tarihi": "22.12.2026 20:08",
   "filtre_esikleri": {
    "kilit_pct": 9.5,
    "likidite_tl": 50000000,
@@ -8687,6 +8687,546 @@
  },
  "haberler": [
   {
+   "baslik": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+   "yayin_tarihi": "2026-12-22T19:59:33+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "BofA’nın satış litesindeki Astor Enerji (ASTOR) taban oldu",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/bofanin-satis-litesindeki-astor-enerji-astor-taban-oldu/",
+   "yayin_tarihi": "2026-12-22T19:56:17+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+   "yayin_tarihi": "2026-12-22T19:55:42+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Dollar slips ahead of PCE inflation data",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+   "yayin_tarihi": "2026-12-22T19:54:16+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "yayin_tarihi": "2026-12-22T19:53:29+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "SpaceX catches Starship orbiter at launch tower in historic flight",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-catches-starship-orbiter-at-launch-tower-in-historic-flight-5100894",
+   "yayin_tarihi": "2026-12-22T19:51:47+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "US CDC sets out plan to regain measles elimination status",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/stock-market-news/us-cdc-sets-out-plan-to-regain-measles-elimination-status-5100891",
+   "yayin_tarihi": "2026-12-22T19:48:49+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/stock-market-news/mexico-watchdog-backs-vivavolaris-merger-with-conditions-to-shield-domestic-flights-pricing-5100471",
+   "yayin_tarihi": "2026-12-22T19:48:33+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Nuveen Dividend Advantage Municipal stock hits 52-week low at $9.52",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "pozitif",
+   "etiket": "🟢 Pozitif",
+   "sembol": "",
+   "link": "https://www.investing.com/news/company-news/nuveen-dividend-advantage-municipal-stock-hits-52week-low-at-952-93CH-5100890",
+   "yayin_tarihi": "2026-12-22T19:48:26+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "SpaceX’s Starship lands in Texas, completing first full recovery of orbital rocket",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
+   "yayin_tarihi": "2026-12-22T19:48:20+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "XAI floating rate VP buys $14,330 in trust shares",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/insider-trading-news/xai-floating-rate-vp-buys-14330-in-trust-shares-93CH-5100887",
+   "yayin_tarihi": "2026-12-22T19:45:47+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Bakan Bolat'tan asgari ücret sonrası fahiş fiyat uyarısı",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/bakan-bolat-tan-asgari-ucret-sonrasi-fahis-fiyat-uyarisi-3798546",
+   "yayin_tarihi": "2026-12-22T19:42:59+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "KIZILELMA sayısı 5'e yükseldi",
+   "kaynak": "Habertürk",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "pozitif",
+   "etiket": "🟢 Pozitif",
+   "sembol": "",
+   "link": "https://www.haberturk.com/ekonomi/kabul-testlerini-tamamlayan-iki-kizilelma-daha-guvenlik-guclerine-teslim-edildi-3937067",
+   "yayin_tarihi": "2026-12-22T19:37:57+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
+   "yayin_tarihi": "2026-12-22T19:37:05+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Exclusive-States must act ’right now’ to protect ICC from US sanctions, top court official says",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
+   "yayin_tarihi": "2026-12-22T19:36:52+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "kaynak": "Investing.com",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849",
+   "yayin_tarihi": "2026-12-22T19:36:37+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Asgari ücretin işverene aylık maliyeti 51 bin liranın üzerinde",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/asgari-ucretin-isverene-aylik-maliyeti-51-bin-liranin-uzerinde-3798545",
+   "yayin_tarihi": "2026-12-22T19:36:22+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Yeni asgari ücretin işverene maliyeti ne kadar?",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/yeni-asgari-ucretin-isverene-maliyeti-ne-kadar/",
+   "yayin_tarihi": "2026-12-22T19:35:55+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "yayin_tarihi": "2026-12-22T19:14:27+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "TÜRK-İŞ’ten 2027 asgari ücretine tepki: Kabul etmiyoruz",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/turk-isten-2027-asgari-ucretine-tepki-kabul-etmiyoruz/",
+   "yayin_tarihi": "2026-12-22T19:07:24+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "\"Genel ücret artışları yüzde 20-25 civarında olabilir\"",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/genel-ucret-artislari-yuzde-20-25-civarinda-olabilir-3798544",
+   "yayin_tarihi": "2026-12-22T19:05:04+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Asgari ücret toplantısı sona erdi! Bakan Işıkhan'dan açıklama",
+   "kaynak": "Habertürk",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.haberturk.com/ekonomi/son-dakika-2027-yili-asgari-ucreti-aciklandi-3936992",
+   "yayin_tarihi": "2026-12-22T18:48:12+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Astor Enerji’nin Borsa İstanbul’a yaptığı başvuru reddedildi",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/astor-enerjinin-borsa-istanbula-yaptigi-basvuru-reddedildi/",
+   "yayin_tarihi": "2026-12-22T18:45:08+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+   "yayin_tarihi": "2026-12-22T18:44:50+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Net asgari ücret ilk kez 700 doları aştı",
+   "kaynak": "Habertürk",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.haberturk.com/ekonomi/net-asgari-ucret-ilk-kez-700-dolari-asti-3937045",
+   "yayin_tarihi": "2026-12-22T18:29:02+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "S&P, Nvidia'nın kredi notunu düşürdü",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "negatif",
+   "etiket": "🔴 Negatif",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/s-p-nvidia-nin-kredi-notunu-dusurdu-3798539",
+   "yayin_tarihi": "2026-12-22T18:24:38+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+   "kaynak": "Motley Fool",
+   "kategori": "altin-maden",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "GC=F",
+   "link": "",
+   "yayin_tarihi": "2026-12-22T18:24:03+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "yayin_tarihi": "2026-12-22T18:18:48+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "İş Bankası 15 milyar liralık hisse geri alım programını başlattı",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/is-bankasi-15-milyar-liralik-hisse-geri-alim-programini-baslatti-3798537",
+   "yayin_tarihi": "2026-12-22T18:06:52+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Caprock Mining Raises CA$450,000 in a Private Placement of $hare Units",
+   "kaynak": "MT Newswires",
+   "kategori": "altin-maden",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "GC=F",
+   "link": "",
+   "yayin_tarihi": "2026-12-22T17:48:03+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Asgari ücret açıklandı: 2027’de ne kadar olacak?",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/asgari-ucret-aciklandi-2027de-ne-kadar-olacak/",
+   "yayin_tarihi": "2026-12-22T17:42:37+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Sırbistan'da eski Başbakan Vucevic gözaltına alındı",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/sirbistan-da-eski-basbakan-vucevic-gozaltina-alindi-3798527",
+   "yayin_tarihi": "2026-12-22T17:24:55+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+   "yayin_tarihi": "2026-12-22T17:22:19+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Altında rekor beklentisi 2027’nin ikinci yarısına kaldı",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "pozitif",
+   "etiket": "🟢 Pozitif",
+   "sembol": "",
+   "link": "https://paratic.com/altinda-rekor-beklentisi-2027nin-ikinci-yarisina-kaldi/",
+   "yayin_tarihi": "2026-12-22T17:07:15+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "pozitif",
+   "etiket": "🟢 Pozitif",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+   "yayin_tarihi": "2026-12-22T17:03:30+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "The Hidden Tax Trap of Precious Metals Investing You Need To Know",
+   "kaynak": "MoneyLion",
+   "kategori": "altin-maden",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "SI=F",
+   "link": "",
+   "yayin_tarihi": "2026-12-22T17:00:40+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Ethereum için kuantum sonrası güvenlik ittifakı kuruldu",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/ethereum-icin-kuantum-sonrasi-guvenlik-ittifaki-kuruldu-3798526",
+   "yayin_tarihi": "2026-12-22T16:54:19+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+   "kaynak": "CNBC Dünya",
+   "kategori": "global",
+   "dil": "en",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+   "yayin_tarihi": "2026-12-22T16:46:50+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "ABD'de tüketici güveni beklentilerin altında kaldı",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/abd-de-tuketici-guveni-beklentilerin-altinda-kaldi-3798525",
+   "yayin_tarihi": "2026-12-22T16:29:16+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Borsa İstanbul’da gün sonu: Tavan ve tabanda bekleyen lotlar - Borsa Gundem",
+   "kaynak": "Google News · TR Borsa",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSi1QVTRBM3Q1OEpqZmg4RFkzOUNCSnVxUXlYbU1rb0ZyS3NLdDNSOS0xOGdVTlFPZ0dWNU1nLXJ3c1VfTk5MZmZCOEE0VnBicndGWm5McF8xWHc2M2Y1RmxOdDR1Zi0zM0tndmt1VXZNeFBFbWhtWTdXblEtRTlwSmFrNzhnU1ZyU0hrOWNaUnBJOGVrT1E?oc=5",
+   "yayin_tarihi": "2026-12-22T16:29:00+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Alkim Kağıt’tan yüzde 37,5 bedelli sermaye artırımı başvurusu",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/alkim-kagittan-yuzde-37-5-bedelli-sermaye-artirimi-basvurusu/",
+   "yayin_tarihi": "2026-12-22T16:26:55+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Huang'dan ABD için yapay zekada yüzde 90 pay hedefi",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/huang-dan-abd-icin-yapay-zekada-yuzde-90-pay-hedefi-3798524",
+   "yayin_tarihi": "2026-12-22T16:15:02+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Asgari ücrette üçüncü toplantı başladı",
+   "kaynak": "Habertürk",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.haberturk.com/ekonomi/asgari-ucrette-ucuncu-toplanti-bugun-3936925",
+   "yayin_tarihi": "2026-12-22T16:13:45+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Yüzde 64 yükselen Özyaşar Tel (OZYSR) için tedbir kararı alındı",
+   "kaynak": "Paratic",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://paratic.com/yuzde-64-yukselen-ozyasar-tel-ozysr-icin-tedbir-karari-alindi/",
+   "yayin_tarihi": "2026-12-22T16:04:05+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
+   "baslik": "Fransa'da siber saldırı: Binlerce gazetecinin verileri çalındı",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/fransa-da-siber-saldiri-binlerce-gazetecinin-verileri-calindi-3798523",
+   "yayin_tarihi": "2026-12-22T15:54:44+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
    "baslik": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
    "kaynak": "CNBC Ekonomi",
    "kategori": "makro",
@@ -8708,114 +9248,6 @@
    "sembol": "",
    "link": "https://paratic.com/mkkdan-odeme-aciklamasi-uc-yatirim-aracinda-sorun-yasandi/",
    "yayin_tarihi": "2026-12-22T15:45:47+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-5100560",
-   "yayin_tarihi": "2026-12-22T15:43:59+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
-   "yayin_tarihi": "2026-12-22T15:43:30+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Argentine court convicts members of Maradona’s medical team in homicide trial",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/economy-news/argentine-court-convicts-members-of-maradonas-medical-team-in-homicide-trial-5100610",
-   "yayin_tarihi": "2026-12-22T15:43:14+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Ukraine claims first successful FP-7 ballistic missile strike",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286",
-   "yayin_tarihi": "2026-12-22T15:42:59+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Gilead shares gain as FDA approves CAR-T therapy for blood cancer",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215",
-   "yayin_tarihi": "2026-12-22T15:42:47+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Collective Acquisition receives Nasdaq notice for minimum holders deficiency",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/sec-filings/collective-acquisition-receives-nasdaq-notice-for-minimum-holders-deficiency-93CH-5100609",
-   "yayin_tarihi": "2026-12-22T15:42:40+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Exclusive-States must act ’right now’ to protect ICC from US sanctions, top court official says",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
-   "yayin_tarihi": "2026-12-22T15:42:28+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Mexico antitrust body approves Volaris-Viva airline merger",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/company-news/mexico-antitrust-body-approves-volarisviva-airline-merger-93CH-5100602",
-   "yayin_tarihi": "2026-12-22T15:40:27+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "First Internet Bancorp names Michael Langellier to board of directors",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/company-news/first-internet-bancorp-names-michael-langellier-to-board-of-directors-93CH-5100601",
-   "yayin_tarihi": "2026-12-22T15:40:26+00:00",
    "tarih": "2026-12-22"
   },
   {
@@ -8843,30 +9275,6 @@
    "tarih": "2026-12-22"
   },
   {
-   "baslik": "Cullinan Oncology stock price target cut to $31 by BTIG on safety data",
-   "kaynak": "Investing.com",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.investing.com/news/analyst-ratings/cullinan-oncology-stock-price-target-cut-to-31-by-btig-on-safety-data-93CH-5100600",
-   "yayin_tarihi": "2026-12-22T15:39:03+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "kaynak": "CNBC Dünya",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "yayin_tarihi": "2026-12-22T15:37:27+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
    "baslik": "Suudi Arabistan'dan enerji piyasalarında istikrar mesajı",
    "kaynak": "Bloomberg HT",
    "kategori": "bist",
@@ -8876,30 +9284,6 @@
    "sembol": "",
    "link": "https://www.bloomberght.com/suudi-arabistan-dan-enerji-piyasalarinda-istikrar-mesaji-3798522",
    "yayin_tarihi": "2026-12-22T15:36:38+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Hegseth, İran saldırıları hakkında ifade vermek üzere Senato'ya çağrıldı",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/hegseth-iran-saldirilari-hakkinda-ifade-vermek-uzere-senato-ya-cagrildi-3798514",
-   "yayin_tarihi": "2026-12-22T15:28:44+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Christmas tree indicator points to cautious consumer spending",
-   "kaynak": "CNBC Dünya",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "yayin_tarihi": "2026-12-22T15:27:35+00:00",
    "tarih": "2026-12-22"
   },
   {
@@ -8915,87 +9299,15 @@
    "tarih": "2026-12-22"
   },
   {
-   "baslik": "ABD’de tüketici güveni aralıkta 10,2 puan geriledi",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/abdde-tuketici-guveni-aralikta-10-2-puan-geriledi/",
-   "yayin_tarihi": "2026-12-22T15:22:56+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Kamu görevlileri ve yakınlarına borsa yasağı gündemde",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/kamu-gorevlileri-ve-yakinlarina-borsa-yasagi-gundemde/",
-   "yayin_tarihi": "2026-12-22T15:20:01+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Borsa İstanbul ve VİOP günü düşüşle tamamladı - Borsa Gundem",
+   "baslik": "Borsa günü düşüşle tamamladı - Anadolu Ajansı",
    "kaynak": "Google News · TR Borsa",
    "kategori": "bist",
    "dil": "tr",
    "yon": "negatif",
    "etiket": "🔴 Negatif",
    "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3RMR001VDVsYkNXVjFGRTNNVjRybHBQZlJwRS05ek83VUJoNzFvREw2bFhhbGNhWmJYa2lIeXR1WkRCNlBfcWhiR0RoOHRqRTRaZHBqOXhubzBlNjZpMktjY21IbFJfekdGZHlsX2hUcmxYQzNjOWRmdTU2RWo3M2g5NFU?oc=5",
-   "yayin_tarihi": "2026-12-22T15:10:00+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Deutsche Bank’tan 2027 dolar/TL tahmini: 63 TL’yi aşabilir",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/deutsche-banktan-2027-dolar-tl-tahmini-63-tlyi-asabilir/",
-   "yayin_tarihi": "2026-12-22T15:04:51+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Chip stocks fall after House passes bill tightening AI export controls",
-   "kaynak": "CNBC Dünya",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "yayin_tarihi": "2026-12-22T15:04:08+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Gold ETF or Gold IRA? A $100,000 Side-by-Side for a 63-Year-Old",
-   "kaynak": "24/7 Wall St.",
-   "kategori": "altin-maden",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "GC=F",
-   "link": "",
-   "yayin_tarihi": "2026-12-22T15:00:50+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "BC-Gold Futures",
-   "kaynak": "Associated Press",
-   "kategori": "altin-maden",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "GC=F",
-   "link": "",
-   "yayin_tarihi": "2026-12-22T15:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DeUE3emJvRk1pdGYzSlhZZVQ2eVV6UnZqOG9WX3lfMFo5T3k1YUMwUVhwQWRuZ0dRYkowSUxOMGZ6YXc1cm9vUEhOaFZFejFlZFJldER5ZUI4eVN4RGVJZHhRcE9sUm53T2pJSDFnX0NuTjg?oc=5",
+   "yayin_tarihi": "2026-12-22T15:23:21+00:00",
    "tarih": "2026-12-22"
   },
   {
@@ -9011,78 +9323,6 @@
    "tarih": "2026-12-22"
   },
   {
-   "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "kaynak": "CNBC Dünya",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "yayin_tarihi": "2026-12-22T14:56:38+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Does gold go up during a recession? Here's what history shows",
-   "kaynak": "USA TODAY",
-   "kategori": "altin-maden",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "GC=F",
-   "link": "",
-   "yayin_tarihi": "2026-12-22T14:49:04+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "CVK Maden’den 500 milyon TL’lik pay geri alım programı",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/cvk-madenden-500-milyon-tllik-pay-geri-alim-programi/",
-   "yayin_tarihi": "2026-12-22T14:43:11+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Netcad (NETCD) TEDAŞ ile yazılım lisans sözleşmesi imzaladı",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "pozitif",
-   "etiket": "🟢 Pozitif",
-   "sembol": "",
-   "link": "https://paratic.com/netcad-netcd-tedas-ile-yazilim-lisans-sozlesmesi-imzaladi/",
-   "yayin_tarihi": "2026-12-22T14:42:58+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Şimşek’ten emekli maaşı zammında yaş ve prim mesajı",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/simsekten-emekli-maasi-zamminda-yas-ve-prim-mesaji/",
-   "yayin_tarihi": "2026-12-22T14:28:45+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Ons altında satış baskısı sürüyor: 3.568 dolar seviyesi öne çıktı",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://paratic.com/ons-altinda-satis-baskisi-suruyor-3-568-dolar-seviyesi-one-cikti/",
-   "yayin_tarihi": "2026-12-22T14:25:34+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
    "baslik": "Rio Tinto Nearly Doubles Stake in McEwen Copper With $228M Deal",
    "kaynak": "Zacks",
    "kategori": "altin-maden",
@@ -9092,30 +9332,6 @@
    "sembol": "SI=F",
    "link": "",
    "yayin_tarihi": "2026-12-22T14:23:00+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Beta Enerji, 81,9 milyon TL tutarında iki sözleşme imzaladı",
-   "kaynak": "Paratic",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "pozitif",
-   "etiket": "🟢 Pozitif",
-   "sembol": "",
-   "link": "https://paratic.com/beta-enerji-81-9-milyon-tl-tutarinda-iki-sozlesme-imzaladi/",
-   "yayin_tarihi": "2026-12-22T14:20:43+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Asgari ücrette üçüncü toplantı başladı",
-   "kaynak": "Habertürk",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.haberturk.com/ekonomi/asgari-ucrette-ucuncu-toplanti-bugun-3936925",
-   "yayin_tarihi": "2026-12-22T13:54:36+00:00",
    "tarih": "2026-12-22"
   },
   {
@@ -9203,6 +9419,18 @@
    "tarih": "2026-12-22"
   },
   {
+   "baslik": "Asgari ücret belli oldu",
+   "kaynak": "Bloomberg HT",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.bloomberght.com/asgari-ucret-belli-oldu-3798507",
+   "yayin_tarihi": "2026-12-22T13:02:45+00:00",
+   "tarih": "2026-12-22"
+  },
+  {
    "baslik": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
    "kaynak": "CNBC Dünya",
    "kategori": "global",
@@ -9215,18 +9443,6 @@
    "tarih": "2026-12-22"
   },
   {
-   "baslik": "TİM Başkanı Gültepe'den Made in EU çıkışı: Adil rekabet istiyoruz",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/tim-baskani-gultepe-den-made-in-eu-degerlendirmesi-adil-rekabet-istiyoruz-3798506",
-   "yayin_tarihi": "2026-12-22T12:45:36+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
    "baslik": "Silver prices today, Tuesday, December 22, 2026: Silver prices down nearly 37% compared to last year",
    "kaynak": "Yahoo Personal Finance",
    "kategori": "altin-maden",
@@ -9236,18 +9452,6 @@
    "sembol": "SI=F",
    "link": "",
    "yayin_tarihi": "2026-12-22T12:38:06+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Yapay zekada işlem gücü hırsızlığı büyüyor",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/yapay-zekada-islem-gucu-hirsizligi-buyuyor-3798503",
-   "yayin_tarihi": "2026-12-22T12:37:22+00:00",
    "tarih": "2026-12-22"
   },
   {
@@ -9275,27 +9479,15 @@
    "tarih": "2026-12-22"
   },
   {
-   "baslik": "TEB sendikasyon kredisini yükseltti",
-   "kaynak": "Bloomberg HT",
+   "baslik": "Borsa İstanbul üç şirketin fiili dolaşım oranını güncelledi - Borsa Gundem",
+   "kaynak": "Google News · TR Borsa",
    "kategori": "bist",
    "dil": "tr",
    "yon": "notr",
    "etiket": "⚪ Nötr",
    "sembol": "",
-   "link": "https://www.bloomberght.com/teb-sendikasyon-kredisini-yukseltti-3798502",
-   "yayin_tarihi": "2026-12-22T12:22:08+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Gelişen piyasa tahvil ihraçlarında son 4 yılın en kötüsü",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/gelisen-piyasa-tahvil-ihraclarinda-son-4-yilin-en-kotusu-3798501",
-   "yayin_tarihi": "2026-12-22T12:09:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREdCZUdUYlF0NGNRUHlWb1N3ZmlJRFVHaGNfLXFVQlVGRks5RS1rX1BuNUM1Z2lhSU5YU0c0Uzl2eDdQbVd0LW9Bek9NWWdnc3VGTVNNMF95b3J1WUowTmpWa1lLckpvQVA0TEU1TjFkN2toazgyYkw4QXRnUmtjd1F2ai1UbGNfc3RHaXFfMGxkS3hw?oc=5",
+   "yayin_tarihi": "2026-12-22T12:23:00+00:00",
    "tarih": "2026-12-22"
   },
   {
@@ -9311,42 +9503,6 @@
    "tarih": "2026-12-22"
   },
   {
-   "baslik": "Küresel ham çelik üretiminde düşüş",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "negatif",
-   "etiket": "🔴 Negatif",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/kuresel-ham-celik-uretiminde-dusus-3798500",
-   "yayin_tarihi": "2026-12-22T12:03:39+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Panoro Minerals Ltd. (TSXV: PML) Reports Significant Assay Results from Cotabambas Project Drill Hole CB-238",
-   "kaynak": "CanadianMarkets.news",
-   "kategori": "altin-maden",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "SI=F",
-   "link": "",
-   "yayin_tarihi": "2026-12-22T12:02:28+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "ABD'den Suudilerin mühimmat talebine onay",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/abd-den-suudilerin-muhimmat-talebine-onay-3798499",
-   "yayin_tarihi": "2026-12-22T11:43:08+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
    "baslik": "Antalya dünyanın sayılı turizm merkezlerinden haline geldi",
    "kaynak": "Habertürk",
    "kategori": "makro",
@@ -9356,114 +9512,6 @@
    "sembol": "",
    "link": "https://www.haberturk.com/ekonomi/antalya-dunyanin-sayili-turizm-merkezlerinden-haline-geldi-3936954",
    "yayin_tarihi": "2026-12-22T11:41:28+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Reel sektörün döviz açığında gerileme",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/reel-sektorun-doviz-aciginda-gerileme-3798498",
-   "yayin_tarihi": "2026-12-22T11:35:39+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Restoranda ortalama harcama yükseldi",
-   "kaynak": "Habertürk",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "pozitif",
-   "etiket": "🟢 Pozitif",
-   "sembol": "",
-   "link": "https://www.haberturk.com/ekonomi/restoranda-ortalama-harcama-yukseldi-3936949",
-   "yayin_tarihi": "2026-12-22T11:34:57+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Antalya'da 3 yeni kavşak hizmete girdi",
-   "kaynak": "Habertürk",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.haberturk.com/ekonomi/antalya-da-3-yeni-kavsak-hizmete-girdi-3936940",
-   "yayin_tarihi": "2026-12-22T11:33:09+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "DenizLeasing'den sendikasyon kredisi",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/denizleasingden-sendikasyon-kredisi-3798496",
-   "yayin_tarihi": "2026-12-22T11:30:42+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Asgari ücret komisyonu toplanıyor",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/asgari-ucret-komisyonu-toplaniyor-3798495",
-   "yayin_tarihi": "2026-12-22T10:16:59+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Bitcoin'de son dört yılın en büyük satış dalgası",
-   "kaynak": "Bloomberg HT",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.bloomberght.com/bitcoinde-son-dort-yilin-en-buyuk-satis-dalgasi-3798493",
-   "yayin_tarihi": "2026-12-22T09:53:22+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-   "kaynak": "CNBC Dünya",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "yayin_tarihi": "2026-12-22T09:23:27+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Türkiye ile İngiltere'den elektrikli araç anlaşması",
-   "kaynak": "Habertürk",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "pozitif",
-   "etiket": "🟢 Pozitif",
-   "sembol": "",
-   "link": "https://www.haberturk.com/ekonomi/turkiye-ile-ingiltere-den-elektrikli-arac-anlasmasi-3936896",
-   "yayin_tarihi": "2026-12-22T09:01:26+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
-   "baslik": "Eral Karayazıcı’dan Borsa İstanbul için beklenen açıklama geldi - Gazete Pencere",
-   "kaynak": "Google News · TR Borsa",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVF1V2ljQmg1amlkUUY0ZkdhTWRBVktXand2NWwxR0lGQWFoaXB4dlp2XzRyV28tc3NHeVo3SEV2dnVoV3R5aXlaOHhYeU9JT0tYd1lYUjlwVmdQWGhVWlYtQWIzNWJjam4xWHJxMjZKbFNRTFBhMkJjVnowVFlTeVY5Mms2TkpxZVVHeDNPSEw5dnFYYTFBS0M5M0FPN1U4bGg0WXo2eVpHQ29s?oc=5",
-   "yayin_tarihi": "2026-12-22T08:36:26+00:00",
    "tarih": "2026-12-22"
   },
   {
@@ -9503,18 +9551,6 @@
    "tarih": "2026-12-22"
   },
   {
-   "baslik": "KAP duyurusu - Afyon Star Haber",
-   "kaynak": "Google News · KAP",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IRTZ5Q3R4R3dhcllHaEt2ZmtSLUJmOGd1eTNBY0x1VDN2cXktZ3RxNTBoaDA2QnFxZjduZ0lTcEVaRHhTSFJuSzUwb0ZyekUtU0N4WGZaOUVTMlpNLTVTdA?oc=5",
-   "yayin_tarihi": "2026-12-22T06:15:02+00:00",
-   "tarih": "2026-12-22"
-  },
-  {
    "baslik": "KAP duyurusu - hibya.com",
    "kaynak": "Google News · KAP",
    "kategori": "bist",
@@ -9551,15 +9587,15 @@
    "tarih": "2026-12-22"
   },
   {
-   "baslik": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-   "kaynak": "CNBC Dünya",
-   "kategori": "global",
-   "dil": "en",
+   "baslik": "22 Aralık borsa ve ekonomi gündemi: Pay alım satımlar ve... - Hisse.net",
+   "kaynak": "Google News · TR Borsa",
+   "kategori": "bist",
+   "dil": "tr",
    "yon": "notr",
    "etiket": "⚪ Nötr",
    "sembol": "",
-   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "yayin_tarihi": "2026-12-22T03:10:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlRrZVVGS2pRb1FQXzNTMmtiZnUzRzBHSTdMOXVha3RSRVlBNF9RQ3dmN1dTblY2T3JFdkFLNjd6X0RqX3A5ZkxFUlRYcDY2LXdtcF91MzVpMElWRmxJRk42d2FNS2lvaGp2Z0dnbmltNmhDSnh5YU5UV1RVOUZGeVBFYmRJZjZ3VkVoQkVCR21wTGxNT2xwQTRwdExHQ244ME5tRmN4M0ZzS2_SAbABQVVfeXFMTWpwa0hUeEJOam1wQ3BvYlVndVB2M2VsTDhzQTB6N3VsVkhOMnZScG5iVHBWQ3JjRWZQUWQtQnBsWF9Ia2tXQ09lTUJmbGVIRmFOamhiMUd1QTZ2Wk9xUnRkbUtVbE5UZ3djaUoxV1JvSmswTG84eG1OSkJhZ0ppSjBmSzI3Q2tBOHZWYUI3Rl80anBYVGI3N1RoM3o3Q19Wd1BrUjRmak5PQ3Y4bnlZblY?oc=5",
+   "yayin_tarihi": "2026-12-22T05:05:34+00:00",
    "tarih": "2026-12-22"
   },
   {
@@ -9575,42 +9611,6 @@
    "tarih": "2026-12-21"
   },
   {
-   "baslik": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "kaynak": "CNBC Dünya",
-   "kategori": "global",
-   "dil": "en",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-   "yayin_tarihi": "2026-12-21T20:09:14+00:00",
-   "tarih": "2026-12-21"
-  },
-  {
-   "baslik": "Borsa İstanbul’da yeni iş ilişkisi açıklayan şirketler - Borsa Gundem",
-   "kaynak": "Google News · TR Borsa",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU1VJMmZZSzNUbXB5Vk0wLUhQRnJtVWw1djZ4RnVIUWJ4ZWRDNU1jRHhwNlNKckZiNWRVeDM0aXZSYVhsX3JBLWx4MmJNaXFzcTNpdUpMcmRscVgwenhTM2ZiWFhfajNOU1RzS2xia1VudzdnMlprcHV6R05vdXNxZUxHb2hBODlwV2tTRG1SOA?oc=5",
-   "yayin_tarihi": "2026-12-21T19:22:00+00:00",
-   "tarih": "2026-12-21"
-  },
-  {
-   "baslik": "Borsa İstanbul’da gün sonu: Tavan ve tabanda bekleyen lotlar - Borsa Gundem",
-   "kaynak": "Google News · TR Borsa",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV29hMFhDLWNOeFoxQ0JiRTJBNDdJTTdsNmdsUVR5d0VDS2xrWjAtaG9CNEtpSERNZm13LWJPSFNjRUs5VF96VjFHdU43SGMyeWFIMWZ3bzE2b2ExWlRHSWdwUlBscUF3dkxDZlBvRElkT0N1SU90TnJuZXJRV19iVlIteDdFbWt1bmoxcXB2RXhLOXZsRFE?oc=5",
-   "yayin_tarihi": "2026-12-21T16:32:00+00:00",
-   "tarih": "2026-12-21"
-  },
-  {
    "baslik": "Borsa İstanbul’da 4 Hisseye Tedbir Kararı - Borsa Gundem",
    "kaynak": "Google News · TR Borsa",
    "kategori": "bist",
@@ -9620,6 +9620,18 @@
    "sembol": "",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ScnREaWxNMFQwMERTVWkzcXJzTHU2V1Z4R0VwdDEtNGlJYm1GWWhVRGF3OUVydjk2aVJLWGphTy13dDlaSnU5bDA5RHNyWU5jdEkxYjZZa0dqbkN2S2tkQldPUWNMZlQyYjQyc3JhN0VVYjRuWkx2UXhsN0VvQQ?oc=5",
    "yayin_tarihi": "2026-12-21T15:37:00+00:00",
+   "tarih": "2026-12-21"
+  },
+  {
+   "baslik": "Borsa günü yükselişle tamamladı! İşte en çok kazandıran - Haber 7",
+   "kaynak": "Google News · TR Borsa",
+   "kategori": "bist",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZERNME15M1VaYkhCSGVwaW10OFNEazQweXlaRnluZDF1QzB6ODlJZ3hZRWJ6dG1sSnFwNTBnMENOR2FibVlyMmhlMTZwNXhVVTlxNVVJMWUtOWFNODR4R21VcjJmdjBVaVlzZmFVMFNOT08xaDkxbEI2WEdET3JGbHlFQS1zVnVWaWJPZmxqVWZKWXlMYWhFRWpoVjJSbVB2UVh0UzV30gGoAUFVX3lxTE9fQ3ZIVU9ISklobTEwT0RabGFTTDZmdFd2QkZ6YmJXN21MUDRjSFZwYkdCTmtFSEVPLU13bG56THNFZTJoT3pPeHFKc1lRTzhlQldnaHd5WllKVzlCekkwOTBudTFrb0pwRlJzWnc0cjdOVDBzYXZuRWlTWmlYekgyTGUycVZMbzJYSkpJVGIzMUJqOHRDYkRtX2RZLUxuaWZyVDlraDhJMQ?oc=5",
+   "yayin_tarihi": "2026-12-21T15:28:00+00:00",
    "tarih": "2026-12-21"
   },
   {
@@ -9693,18 +9705,6 @@
    "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
    "yayin_tarihi": "2026-12-20T13:07:37+00:00",
    "tarih": "2026-12-20"
-  },
-  {
-   "baslik": "Eral Karayazıcı: 2027 Borsa İstanbul için fırsat yılı olacak - Ekonomim",
-   "kaynak": "Google News · TR Borsa",
-   "kategori": "bist",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR3VSR1NEdmNaamhsSFhtZTllQU5jYkkzR0pIOXpZbG5YQWhfUEYzbkhEeGt4b05nRG9zV05tbXQta1FSNmFwWmpwcDR3QktoTXJPV3pRX0JxWEpGVjZENmM4MEFIU3Y2SDNtN25MNnNlSUhpQWVTS0dsb2pnTG9vRGdyQ3owSnh3bFJnM3kydXlqd2M2Q05SeHVkSzZMTksxU3NVNEhWTng5QnBhVUxiem1Kc1l1RjZCVmFqUA?oc=5",
-   "yayin_tarihi": "2026-12-19T05:56:00+00:00",
-   "tarih": "2026-12-19"
   },
   {
    "baslik": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -12202,7 +12202,7 @@
   "pozitif": 16
  },
  "gece_analizi": {
-  "tarih": "22.12.2026 15:51",
+  "tarih": "22.12.2026 20:13",
   "guclu_al": [
    {
     "sembol": "ALARK",
@@ -13165,7 +13165,7 @@
   "islenen": 100,
   "al_sayisi": 2,
   "sat_sayisi": 27,
-  "hesap_tarihi": "22.12.2026 15:51",
+  "hesap_tarihi": "22.12.2026 20:13",
   "kural": "MSS ±2, displacement ±1, fiyat FVG/OB bölgesi içinde ±1, likidite süpürmesi ±1, değer alanı dışı ±1. Skor ≥3 AL, ≤-3 SAT."
  },
  "genislik": {
