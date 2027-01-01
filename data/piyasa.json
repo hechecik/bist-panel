@@ -1,27 +1,20 @@
 {
- "uretildi": "2027-01-01T14:49:22+00:00",
+ "uretildi": "2027-01-01T14:55:14+00:00",
  "kaynak": "yfinance",
  "saglik": {
-  "durum": "UYARI",
+  "durum": "OK",
   "kaynak": "yfinance",
-  "hisse": 99,
+  "hisse": 100,
   "beklenen": 100,
-  "yeterli_bar": 99,
+  "yeterli_bar": 100,
   "bozuk_fiyat": 0,
   "endeks_ok": true,
   "kaynak_dagilim": {
-   "bilinmiyor": 99
+   "bilinmiyor": 100
   },
-  "eksik_hisseler": [
-   "BTCIM"
-  ],
-  "eksik_nedenler": {
-   "BTCIM": "bilinmiyor"
-  },
-  "sorunlar": [
-   "99/100 hisse",
-   "1 hisse çekilemedi: BTCIM(bilinmiyor)"
-  ],
+  "eksik_hisseler": [],
+  "eksik_nedenler": {},
+  "sorunlar": [],
   "bolunme_duzeltme": [
    {
     "sembol": "CVKMD",
@@ -4332,7 +4325,7 @@
   }
  },
  "tr_risk": {
-  "uretildi": "2027-01-01T14:46:13+00:00",
+  "uretildi": "2027-01-01T14:52:03+00:00",
   "tahvil": {
    "2Y": 41.59,
    "10Y": 37.57,
@@ -7113,9 +7106,9 @@
     }
    ]
   },
-  "toplam": 99,
+  "toplam": 100,
   "durum": "kesin",
-  "hesap_tarihi": "01.01.2027 14:46",
+  "hesap_tarihi": "01.01.2027 14:52",
   "filtre_esikleri": {
    "kilit_pct": 9.5,
    "likidite_tl": 50000000,
@@ -7123,18 +7116,18 @@
    "taban_10g": 3
   },
   "skor_istatistik": {
-   "kapsam": 97,
+   "kapsam": 98,
    "haric": 2,
-   "ort_skor": 0.69
+   "ort_skor": 0.68
   }
  },
  "test_senaryolari": {
   "pazartesi_acilis": {
    "ad": "Pazartesi sinyalleri (yeni kurallar)",
-   "islem": 206,
-   "ortalama": -1.0,
+   "islem": 208,
+   "ortalama": -1.1,
    "kazanan": 74,
-   "kaybeden": 132,
+   "kaybeden": 134,
    "en_iyi": {
     "sembol": "PASEU",
     "tarih": "2026-08-17",
@@ -7565,10 +7558,10 @@
   },
   "ertesi_gun_acilis": {
    "ad": "Sinyal ertesi gün açılışında al",
-   "islem": 886,
+   "islem": 891,
    "ortalama": -0.4,
-   "kazanan": 388,
-   "kaybeden": 498,
+   "kazanan": 390,
+   "kaybeden": 501,
    "en_iyi": {
     "sembol": "PASEU",
     "tarih": "2026-08-17",
@@ -7999,10 +7992,10 @@
   },
   "stop_losslu": {
    "ad": "ATR stop ile kapanan işlemler",
-   "islem": 171,
+   "islem": 172,
    "ortalama": -8.8,
    "kazanan": 0,
-   "kaybeden": 171,
+   "kaybeden": 172,
    "en_iyi": {
     "sembol": "DOAS",
     "tarih": "2026-08-10",
@@ -8596,28 +8589,28 @@
   "sermaye": {
    "pazartesi": {
     "baslangic": 100000.0,
-    "sonuc": 81440.0,
-    "kar_zarar": -18560.0,
-    "islem": 187,
-    "atlanan": 19,
+    "sonuc": 80350.0,
+    "kar_zarar": -19650.0,
+    "islem": 188,
+    "atlanan": 20,
     "tahsis": 10000.0,
-    "gerceklesen_max_dd_yuzde": 23.0,
-    "max_drawdown_yuzde": 23.0,
-    "beklenen_kar": -18560.0,
+    "gerceklesen_max_dd_yuzde": 24.0,
+    "max_drawdown_yuzde": 24.0,
+    "beklenen_kar": -19650.0,
     "mutabakat_fark": 0.0,
     "mutabakat_fark_yuzde": 0.0,
     "strateji": "kronolojik"
    },
    "ertesi": {
     "baslangic": 100000.0,
-    "sonuc": 88740.0,
-    "kar_zarar": -11260.0,
-    "islem": 428,
-    "atlanan": 458,
+    "sonuc": 87720.0,
+    "kar_zarar": -12280.0,
+    "islem": 427,
+    "atlanan": 464,
     "tahsis": 10000.0,
-    "gerceklesen_max_dd_yuzde": 33.2,
-    "max_drawdown_yuzde": 33.2,
-    "beklenen_kar": -11260.0,
+    "gerceklesen_max_dd_yuzde": 33.8,
+    "max_drawdown_yuzde": 33.8,
+    "beklenen_kar": -12280.0,
     "mutabakat_fark": 0.0,
     "mutabakat_fark_yuzde": 0.0,
     "strateji": "kronolojik"
@@ -8627,7 +8620,7 @@
     "sonuc": 9870.0,
     "kar_zarar": -90130.0,
     "islem": 99,
-    "atlanan": 72,
+    "atlanan": 73,
     "tahsis": 10000.0,
     "gerceklesen_max_dd_yuzde": 89.4,
     "max_drawdown_yuzde": 89.4,
@@ -8638,33 +8631,33 @@
    }
   },
   "metrik": {
-   "islem": 886,
+   "islem": 891,
    "isabet": 0.438,
    "ortalama": -0.43,
    "ortalama_alfa": -0.2,
    "profit_factor": 0.86,
-   "max_drawdown": 33.2,
+   "max_drawdown": 33.8,
    "devir": 53.5
   },
   "skor_tablosu": [
    {
-    "islem": 370,
-    "isabet": 0.449,
-    "ortalama": -0.54,
+    "islem": 373,
+    "isabet": 0.45,
+    "ortalama": -0.5,
     "ortalama_alfa": -0.2,
-    "profit_factor": 0.82,
-    "max_drawdown": 31.4,
+    "profit_factor": 0.83,
+    "max_drawdown": 31.8,
     "devir": 54.1,
     "skor": "2"
    },
    {
-    "islem": 398,
-    "isabet": 0.427,
-    "ortalama": -0.43,
+    "islem": 400,
+    "isabet": 0.425,
+    "ortalama": -0.47,
     "ortalama_alfa": -0.3,
-    "profit_factor": 0.86,
-    "max_drawdown": 35.2,
-    "devir": 52.8,
+    "profit_factor": 0.85,
+    "max_drawdown": 36.3,
+    "devir": 52.7,
     "skor": "3"
    },
    {
@@ -8721,12 +8714,12 @@
     "anahtar": "referans",
     "ad": "Varsayılan: ertesi gün açılış + 2×ATR stop + 3×ATR hedef + 5/10/20 vade",
     "kural": {},
-    "islem": 886,
+    "islem": 891,
     "isabet": 0.438,
     "ortalama": -0.43,
     "ortalama_alfa": -0.2,
     "profit_factor": 0.86,
-    "max_drawdown": 33.2,
+    "max_drawdown": 33.8,
     "devir": 53.5
    },
    {
@@ -8735,13 +8728,13 @@
     "kural": {
      "stop": false
     },
-    "islem": 870,
+    "islem": 875,
     "isabet": 0.449,
-    "ortalama": -0.66,
-    "ortalama_alfa": -0.3,
+    "ortalama": -0.67,
+    "ortalama_alfa": -0.4,
     "profit_factor": 0.8,
-    "max_drawdown": 29.9,
-    "devir": 50.2
+    "max_drawdown": 28.4,
+    "devir": 50.1
    },
    {
     "anahtar": "hedef_yok",
@@ -8749,8 +8742,8 @@
     "kural": {
      "hedef": false
     },
-    "islem": 874,
-    "isabet": 0.442,
+    "islem": 879,
+    "isabet": 0.441,
     "ortalama": -0.29,
     "ortalama_alfa": -0.1,
     "profit_factor": 0.9,
@@ -8764,13 +8757,13 @@
      "stop": false,
      "hedef": false
     },
-    "islem": 857,
+    "islem": 862,
     "isabet": 0.447,
-    "ortalama": -0.66,
+    "ortalama": -0.67,
     "ortalama_alfa": -0.4,
-    "profit_factor": 0.81,
-    "max_drawdown": 39.2,
-    "devir": 49.2
+    "profit_factor": 0.8,
+    "max_drawdown": 40.6,
+    "devir": 49.1
    },
    {
     "anahtar": "vade_5",
@@ -8778,13 +8771,13 @@
     "kural": {
      "vade_gun": 5
     },
-    "islem": 886,
+    "islem": 891,
     "isabet": 0.438,
-    "ortalama": -0.69,
-    "ortalama_alfa": -0.4,
+    "ortalama": -0.71,
+    "ortalama_alfa": -0.5,
     "profit_factor": 0.79,
-    "max_drawdown": 41.4,
-    "devir": 53.5
+    "max_drawdown": 41.7,
+    "devir": 53.4
    },
    {
     "anahtar": "vade_10",
@@ -8792,12 +8785,12 @@
     "kural": {
      "vade_gun": 10
     },
-    "islem": 670,
-    "isabet": 0.375,
-    "ortalama": -1.5,
+    "islem": 674,
+    "isabet": 0.374,
+    "ortalama": -1.51,
     "ortalama_alfa": -0.3,
     "profit_factor": 0.68,
-    "max_drawdown": 28.6,
+    "max_drawdown": 28.7,
     "devir": 33.4
    },
    {
@@ -8806,12 +8799,12 @@
     "kural": {
      "vade_gun": 20
     },
-    "islem": 525,
+    "islem": 528,
     "isabet": 0.356,
-    "ortalama": -1.49,
+    "ortalama": -1.48,
     "ortalama_alfa": -0.0,
     "profit_factor": 0.73,
-    "max_drawdown": 25.8,
+    "max_drawdown": 25.6,
     "devir": 24.7
    },
    {
@@ -8820,12 +8813,12 @@
     "kural": {
      "giris": "kapanis"
     },
-    "islem": 1019,
+    "islem": 1025,
     "isabet": 0.436,
-    "ortalama": -0.5,
+    "ortalama": -0.49,
     "ortalama_alfa": -0.3,
     "profit_factor": 0.83,
-    "max_drawdown": 55.7,
+    "max_drawdown": 51.0,
     "devir": 52.5
    },
    {
@@ -8834,12 +8827,12 @@
     "kural": {
      "min_skor": 3
     },
-    "islem": 647,
+    "islem": 650,
     "isabet": 0.423,
-    "ortalama": -0.59,
+    "ortalama": -0.61,
     "ortalama_alfa": -0.1,
-    "profit_factor": 0.82,
-    "max_drawdown": 38.5,
+    "profit_factor": 0.81,
+    "max_drawdown": 39.6,
     "devir": 53.4
    },
    {
@@ -8853,7 +8846,7 @@
     "ortalama": -0.43,
     "ortalama_alfa": -0.1,
     "profit_factor": 0.86,
-    "max_drawdown": 21.8,
+    "max_drawdown": 21.4,
     "devir": 53.8
    },
    {
@@ -8862,12 +8855,12 @@
     "kural": {
      "endeks_rejim": 50
     },
-    "islem": 558,
-    "isabet": 0.43,
-    "ortalama": -0.44,
+    "islem": 561,
+    "isabet": 0.431,
+    "ortalama": -0.43,
     "ortalama_alfa": 0.1,
     "profit_factor": 0.86,
-    "max_drawdown": 15.4,
+    "max_drawdown": 15.3,
     "devir": 54.1
    },
    {
@@ -8885,12 +8878,12 @@
      "min_skor": 3,
      "endeks_rejim": 50
     },
-    "islem": 416,
-    "isabet": 0.401,
+    "islem": 418,
+    "isabet": 0.402,
     "ortalama": -1.1,
     "ortalama_alfa": -0.3,
     "profit_factor": 0.7,
-    "max_drawdown": 24.8,
+    "max_drawdown": 24.7,
     "devir": 54.0
    },
    {
@@ -8905,7 +8898,7 @@
     "ortalama": -0.08,
     "ortalama_alfa": 0.5,
     "profit_factor": 0.97,
-    "max_drawdown": 7.1,
+    "max_drawdown": 6.6,
     "devir": 56.0
    }
   ],
@@ -8921,19 +8914,19 @@
    "ortalama": -0.08,
    "ortalama_alfa": 0.5,
    "profit_factor": 0.97,
-   "max_drawdown": 7.1,
+   "max_drawdown": 6.6,
    "devir": 56.0
   },
   "referans": {
    "anahtar": "referans",
    "ad": "Varsayılan: ertesi gün açılış + 2×ATR stop + 3×ATR hedef + 5/10/20 vade",
    "kural": {},
-   "islem": 886,
+   "islem": 891,
    "isabet": 0.438,
    "ortalama": -0.43,
    "ortalama_alfa": -0.2,
    "profit_factor": 0.86,
-   "max_drawdown": 33.2,
+   "max_drawdown": 33.8,
    "devir": 53.5
   },
   "en_az_islem": 100,
@@ -8944,6 +8937,18 @@
   }
  },
  "haberler": [
+  {
+   "baslik": "Marketten restorana gıdada yeni kurallar",
+   "kaynak": "Habertürk",
+   "kategori": "makro",
+   "dil": "tr",
+   "yon": "notr",
+   "etiket": "⚪ Nötr",
+   "sembol": "",
+   "link": "https://www.haberturk.com/ekonomi/gida-etiketlerinde-tadinda-donemi-bitti-3939456",
+   "yayin_tarihi": "2027-01-01T14:41:48+00:00",
+   "tarih": "2027-01-01"
+  },
   {
    "baslik": "Anthropic to audit data practices, vendor ties after privacy incidents",
    "kaynak": "Investing.com",
@@ -9338,18 +9343,6 @@
    "sembol": "",
    "link": "https://www.haberturk.com/ekonomi/gumus-2026-yi-son-45-yilin-en-sert-dususuyle-kapatti-3939381",
    "yayin_tarihi": "2027-01-01T09:19:11+00:00",
-   "tarih": "2027-01-01"
-  },
-  {
-   "baslik": "Gözler 4 Ocak'ta",
-   "kaynak": "Habertürk",
-   "kategori": "makro",
-   "dil": "tr",
-   "yon": "notr",
-   "etiket": "⚪ Nötr",
-   "sembol": "",
-   "link": "https://www.haberturk.com/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda-3939376",
-   "yayin_tarihi": "2027-01-01T09:13:56+00:00",
    "tarih": "2027-01-01"
   },
   {
@@ -12097,8 +12090,8 @@
   },
   {
    "sektor": "Basic Materials",
-   "hisse_sayisi": 16,
-   "ort_skor": 0.38,
+   "hisse_sayisi": 17,
+   "ort_skor": 0.35,
    "al": 6,
    "sat": 4
   },
@@ -12641,7 +12634,7 @@
   "pozitif": 53
  },
  "gece_analizi": {
-  "tarih": "01.01.2027 14:49",
+  "tarih": "01.01.2027 14:55",
   "guclu_al": [
    {
     "sembol": "THYAO",
@@ -13006,6 +12999,14 @@
     "fiyat": 406.75
    },
    {
+    "sembol": "BTCIM",
+    "yon": "BULLISH",
+    "alt": 1.53,
+    "ust": 1.64,
+    "konum": "ÜSTÜNDE",
+    "fiyat": 1.65
+   },
+   {
     "sembol": "BSOKE",
     "yon": "BULLISH",
     "alt": 4.65,
@@ -13092,14 +13093,6 @@
     "ust": 103.3,
     "konum": "ÜSTÜNDE",
     "fiyat": 108.7
-   },
-   {
-    "sembol": "DOHOL",
-    "yon": "BULLISH",
-    "alt": 18.87,
-    "ust": 18.98,
-    "konum": "ÜSTÜNDE",
-    "fiyat": 19.22
    }
   ],
   "ob_ici": [
@@ -13559,16 +13552,16 @@
     ]
    }
   ],
-  "islenen": 99,
+  "islenen": 100,
   "al_sayisi": 14,
   "sat_sayisi": 3,
-  "hesap_tarihi": "01.01.2027 14:49",
+  "hesap_tarihi": "01.01.2027 14:55",
   "kural": "MSS ±2, displacement ±1, fiyat FVG/OB bölgesi içinde ±1, likidite süpürmesi ±1, değer alanı dışı ±1. Skor ≥3 AL, ≤-3 SAT."
  },
  "genislik": {
-  "hisse": 99,
+  "hisse": 100,
   "ma50_ustu": 46,
-  "ma50_ustu_yuzde": 46.5,
+  "ma50_ustu_yuzde": 46.0,
   "yukselen": 84,
   "dusen": 14,
   "yeni_zirve_52h": 1,
